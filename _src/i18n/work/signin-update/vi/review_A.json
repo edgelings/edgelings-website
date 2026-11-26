@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct meaning, “Cài đặt” matches app with vi quote style, đăng nhập matches app, unchanged sentences reused."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence accurate and conditional on sign-in, fits the list style, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Đăng nhập already matches the app and the other keys. Keep as is."
+ }
+}

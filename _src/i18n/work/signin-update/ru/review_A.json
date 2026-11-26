@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate and natural. «Настройки» matches app and current guillemet style, войти через matches app Войдите, nominative слаймы correct after всё вернётся."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Elliptical sentence fits the list style of the answer, meaning matches (email only when signed in). Rest unchanged, HTML intact."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "вход в аккаунт is consistent with the other 2 keys. Kept exactly."
+ }
+}

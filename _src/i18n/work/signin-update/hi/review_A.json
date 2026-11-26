@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate and natural, \"सेटिंग्स\" matches app, साइन इन matches app, impersonal form keeps gender neutral."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence accurate, fits the list style, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "साइन इन already matches the app and the other keys. Keep as is."
+ }
+}

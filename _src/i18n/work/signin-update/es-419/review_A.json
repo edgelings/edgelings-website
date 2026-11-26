@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Configuración as in app, unquoted per glossary, usted and celular kept, meaning matches."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence correct and natural, puntajes kept, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "iniciar sesión matches, quotes on button name kept, unchanged."
+ }
+}

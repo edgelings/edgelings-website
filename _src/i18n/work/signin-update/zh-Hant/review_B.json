@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural Taiwan usage, 「設定」 exact, 登入 matches app. 帳號 kept per web glossary (app button says 帳戶, but 帳號 is the site and glossary term)."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, conditional email, rest identical to current."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Already 登入帳號, consistent. Keep exactly."
+ }
+}

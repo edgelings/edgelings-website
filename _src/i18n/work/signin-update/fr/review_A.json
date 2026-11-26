@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, « Réglages » as in app, 'se connecter' matches app 'Connectez-vous', vouvoiement and space before colon kept."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Full sentence with Edgelings as subject fits the current style, email only if signed in, HTML intact."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Unchanged. 'La connexion à un compte' already consistent."
+ }
+}

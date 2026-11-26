@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Definições as in app, formal 3rd person, iniciar sessão matches app, telemóvel kept."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence correct, email is usual PT-PT, articles a Apple/o Google consistent with app buttons, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "O início de sessão matches iniciar sessão, kept exactly."
+ }
+}

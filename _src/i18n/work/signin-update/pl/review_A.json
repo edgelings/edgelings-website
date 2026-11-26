@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct meaning, impersonal register, „Ustawienia” as in the app, logowanie consistent with app and current text."
+ },
+ "faq_data_a": {
+  "ok": false,
+  "proposed": "Edgelings zbiera anonimowe konto gracza, nazwę gracza, postępy, wyniki i zakupy. Po zalogowaniu przez Apple lub Google zbiera także adres e-mail. Statystyki i spersonalizowane reklamy działają tylko po wyrażeniu zgody. Dane są przechowywane w Unii Europejskiej. Wszystkie szczegóły zawiera <a href=\"/privacy.html\">Polityka prywatności</a>.",
+  "why": "New sentence is a verbless fragment after a full sentence with a verb. Adding 'zbiera' makes it a complete sentence, matching the first one. Meaning unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "'logowanie' already matches the app and new.json. Keep exactly."
+ }
+}

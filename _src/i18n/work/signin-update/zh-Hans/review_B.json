@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, “设置” exact with the site's quote style, 登录 and 账号 consistent with app and glossary."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, conditional email, rest identical to current."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Already 登录账号, consistent. Keep exactly."
+ }
+}

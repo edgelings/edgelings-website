@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate. Switch from 'autentificare' to 'conectare/conectați-vă' follows the app ('Conectați-vă ca să îl păstrați...'), and changing 'Fără autentificare' to 'Fără conectare' keeps the paragraph consistent. „Setări” matches app."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, mirrors the English nominal list style of the current text, 'vă conectați' consistent with faq_phone_a."
+ },
+ "faq_restore_a": {
+  "ok": false,
+  "proposed": "Întreabă Apple sau Google ce achiziții permanente are contul dvs. din magazin, precum „Eliminați reclamele”, și le activează din nou. Monedele și alte articole care se consumă nu se restaurează astfel. Acestea se păstrează prin conectare.",
+  "why": "new.json and the app now use 'conectare/conectați-vă'. Last sentence still says 'autentificare', so only that word changes to 'conectare' for consistency, as the added brief section allows."
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "faq_phone_a": "Postępy są zapisywane w telefonie i na naszym serwerze. W menu „Ustawienia” można zalogować się przez Google, a na iPhonie i iPadzie także przez Apple. Na nowym telefonie wystarczy zalogować się na to samo konto, aby odzyskać wszystko: nazwę gracza, monety, poziomy, glutki, skórki i zakupy. Bez logowania gra na nowym telefonie zaczyna się od początku.",
+ "faq_data_a": "Edgelings zbiera anonimowe konto gracza, nazwę gracza, postępy, wyniki i zakupy. Po zalogowaniu przez Apple lub Google także adres e-mail. Statystyki i spersonalizowane reklamy działają tylko po wyrażeniu zgody. Dane są przechowywane w Unii Europejskiej. Wszystkie szczegóły zawiera <a href=\"/privacy.html\">Polityka prywatności</a>.",
+ "faq_restore_a": "Ta opcja sprawdza w Apple lub Google, jakie stałe zakupy są przypisane do konta w sklepie, na przykład „Usuń reklamy”, i ponownie je włącza. Monety i inne zużywalne przedmioty nie są w ten sposób przywracane. Te zachowuje logowanie."
+}

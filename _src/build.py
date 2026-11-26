@@ -134,7 +134,7 @@ def jsonld(code, file, desc):
                 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'},
                 'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'},
                 'trailer': {'@type': 'VideoObject', 'name': 'Edgelings trailer', 'description': 'Gameplay trailer of Edgelings.', 'thumbnailUrl': SITE + '/media/trailer.webp',
-                            'contentUrl': SITE + '/media/trailer.mp4', 'uploadDate': '2026-11-18', 'duration': 'PT38S'}}
+                            'contentUrl': SITE + '/media/trailer.mp4', 'uploadDate': '2026-11-19T12:00:00+01:00', 'duration': 'PT36S'}}
         same = [u for u in STORES.values() if u]
         if same:
             game['sameAs'] = same

@@ -1,0 +1,18 @@
+{
+ "faq_phone_a": {
+  "en_old": "Your progress is saved on your phone and on our server. Sign in with Google or Apple is coming, so a signed-in player can take everything to a new phone: name, coins, levels, slimes, skins and purchases. Without signing in, a new phone starts from the beginning.",
+  "en_new": "Your progress is saved on your phone and on our server. In Settings, you can sign in with Google, or with Apple on iPhone and iPad. On a new phone, sign in with the same account to get everything back: name, coins, levels, slimes, skins and purchases. Without signing in, a new phone starts from the beginning.",
+  "current": "ความคืบหน้าของคุณถูกบันทึกไว้ทั้งในโทรศัพท์และบนเซิร์ฟเวอร์ของเรา เร็วๆ นี้จะรองรับการลงชื่อเข้าใช้ด้วย Google หรือ Apple ผู้เล่นที่ลงชื่อเข้าใช้จะย้ายทุกอย่างไปยังโทรศัพท์เครื่องใหม่ได้ ทั้งชื่อ เหรียญ ด่าน สไลม์ สกิน และรายการที่ซื้อ หากไม่ได้ลงชื่อเข้าใช้ โทรศัพท์เครื่องใหม่จะเริ่มต้นใหม่ทั้งหมด"
+ },
+ "faq_data_a": {
+  "en_old": "An anonymous player account, your player name, progress, scores and purchases. Statistics and personalised ads only run if you accept. Data is stored in the European Union. The full details are in the <a href=\"/privacy.html\">Privacy Policy</a>.",
+  "en_new": "An anonymous player account, your player name, progress, scores and purchases. If you sign in with Apple or Google, also your email address. Statistics and personalised ads only run if you accept. Data is stored in the European Union. The full details are in the <a href=\"/privacy.html\">Privacy Policy</a>.",
+  "current": "Edgelings เก็บบัญชีผู้เล่นแบบไม่ระบุตัวตน ชื่อผู้เล่น ความคืบหน้า คะแนน และรายการที่ซื้อ สถิติและโฆษณาที่ปรับให้เหมาะกับคุณจะทำงานก็ต่อเมื่อคุณยอมรับเท่านั้น ข้อมูลถูกจัดเก็บในสหภาพยุโรป ดูรายละเอียดทั้งหมดได้ใน<a href=\"/privacy.html\">นโยบายความเป็นส่วนตัว</a>"
+ },
+ "faq_restore_a": {
+  "en_old": "It asks Apple or Google which permanent purchases your store account has, such as Remove ads, and switches them on again. Coins and other items that are used up are not restored this way. Signing in keeps those.",
+  "en_new": "It asks Apple or Google which permanent purchases your store account has, such as Remove ads, and switches them on again. Coins and other items that are used up are not restored this way. Signing in keeps those.",
+  "current": "ระบบจะสอบถาม Apple หรือ Google ว่าบัญชีสโตร์ของคุณมีรายการซื้อถาวรอะไรบ้าง เช่น \"ลบโฆษณา\" แล้วเปิดใช้งานให้อีกครั้ง เหรียญและไอเทมอื่นที่ใช้หมดไปแล้วจะไม่ถูกกู้คืนด้วยวิธีนี้ การลงชื่อเข้าใช้จะช่วยเก็บรายการเหล่านั้นไว้",
+  "note": "English unchanged. Change only if needed so the word for sign in matches new.json and the app. Otherwise keep current exactly."
+ }
+}

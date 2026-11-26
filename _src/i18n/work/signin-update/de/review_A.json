@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate to en_new, 'Einstellungen' as in app with German quotes as in current site, Sie register, unchanged sentences reused."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Email sentence correct and conditional on sign-in, rest unchanged, HTML intact."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Unchanged. 'Anmeldung' already matches 'anmelden' in the other keys and the app."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, 'Instellingen' in straight quotes per web glossary, 'inloggen' matches app 'Log in', u register kept."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Fragment mirrors the list style of the first fragment and the English, conditional email correct, HTML intact."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Unchanged. 'inlogt' already consistent."
+ }
+}

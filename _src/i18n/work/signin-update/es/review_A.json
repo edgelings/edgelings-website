@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Ajustes as in app, usted kept, móvil and unchanged sentences reused, meaning matches en_new."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence natural as list continuation, correo electrónico fine, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "iniciar sesión already matches the other keys and app, kept exactly."
+ }
+}

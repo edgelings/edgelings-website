@@ -1,0 +1,18 @@
+{
+ "faq_phone_a": {
+  "en_old": "Your progress is saved on your phone and on our server. Sign in with Google or Apple is coming, so a signed-in player can take everything to a new phone: name, coins, levels, slimes, skins and purchases. Without signing in, a new phone starts from the beginning.",
+  "en_new": "Your progress is saved on your phone and on our server. In Settings, you can sign in with Google, or with Apple on iPhone and iPad. On a new phone, sign in with the same account to get everything back: name, coins, levels, slimes, skins and purchases. Without signing in, a new phone starts from the beginning.",
+  "current": "आपकी प्रोग्रेस आपके फ़ोन और हमारे सर्वर, दोनों पर सेव होती है। Google या Apple से साइन इन की सुविधा जल्द आ रही है, जिससे साइन इन करने पर सब कुछ नए फ़ोन पर ले जाया जा सकेगा: नाम, कॉइन, लेवल, स्लाइम, स्किन और ख़रीदारी। साइन इन के बिना नए फ़ोन पर गेम फिर से शुरू से खेलना होता है।"
+ },
+ "faq_data_a": {
+  "en_old": "An anonymous player account, your player name, progress, scores and purchases. Statistics and personalised ads only run if you accept. Data is stored in the European Union. The full details are in the <a href=\"/privacy.html\">Privacy Policy</a>.",
+  "en_new": "An anonymous player account, your player name, progress, scores and purchases. If you sign in with Apple or Google, also your email address. Statistics and personalised ads only run if you accept. Data is stored in the European Union. The full details are in the <a href=\"/privacy.html\">Privacy Policy</a>.",
+  "current": "एक गुमनाम प्लेयर अकाउंट, आपका प्लेयर नाम, प्रोग्रेस, स्कोर और ख़रीदारी। आँकड़े और पर्सनलाइज़्ड विज्ञापन सिर्फ़ आपकी सहमति मिलने पर चलते हैं। डेटा यूरोपीय संघ में स्टोर होता है। पूरी जानकारी <a href=\"/privacy.html\">प्राइवेसी पॉलिसी</a> में है।"
+ },
+ "faq_restore_a": {
+  "en_old": "It asks Apple or Google which permanent purchases your store account has, such as Remove ads, and switches them on again. Coins and other items that are used up are not restored this way. Signing in keeps those.",
+  "en_new": "It asks Apple or Google which permanent purchases your store account has, such as Remove ads, and switches them on again. Coins and other items that are used up are not restored this way. Signing in keeps those.",
+  "current": "यह Apple या Google से पूछता है कि आपके स्टोर अकाउंट में कौन-सी स्थायी ख़रीदारियाँ हैं, जैसे \"विज्ञापन हटाएँ\", और उन्हें फिर से चालू कर देता है। कॉइन और इस्तेमाल होकर ख़त्म होने वाली दूसरी चीज़ें इस तरह वापस नहीं आतीं। साइन इन करने पर वे सुरक्षित रहती हैं।",
+  "note": "English unchanged. Change only if needed so the word for sign in matches new.json and the app. Otherwise keep current exactly."
+ }
+}

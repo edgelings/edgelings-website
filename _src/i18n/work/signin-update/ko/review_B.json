@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 해요체, 설정 exact and unquoted as in other live keys, 로그인 matches app, Apple limited to iPhone and iPad."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, email only if signed in, rest identical to current."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Already uses 로그인, consistent. Keep exactly."
+ }
+}

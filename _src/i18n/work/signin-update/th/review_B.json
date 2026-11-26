@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": false,
+  "proposed": "ความคืบหน้าของคุณถูกบันทึกไว้ทั้งในโทรศัพท์และบนเซิร์ฟเวอร์ของเรา ใน \"ตั้งค่า\" คุณเข้าสู่ระบบด้วย Google ได้ และบน iPhone กับ iPad ยังเข้าสู่ระบบด้วย Apple ได้ด้วย เมื่อใช้โทรศัพท์เครื่องใหม่ ให้เข้าสู่ระบบด้วยบัญชีเดิมเพื่อให้ได้ทุกอย่างกลับมา ทั้งชื่อ เหรียญ ด่าน สไลม์ สกิน และรายการที่ซื้อ หากไม่ได้เข้าสู่ระบบ โทรศัพท์เครื่องใหม่จะเริ่มต้นใหม่ทั้งหมด",
+  "why": "Thai has no comma here, so 'ด้วย Google หรือด้วย Apple บน iPhone และ iPad' reads as if Google is also limited to iPhone and iPad. Rephrased so only Apple is tied to iPhone and iPad. Rest unchanged and good: \"ตั้งค่า\" exact, เข้าสู่ระบบ matches the app."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence accurate, เข้าสู่ระบบ matches the app, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": false,
+  "proposed": "ระบบจะสอบถาม Apple หรือ Google ว่าบัญชีสโตร์ของคุณมีรายการซื้อถาวรอะไรบ้าง เช่น \"ลบโฆษณา\" แล้วเปิดใช้งานให้อีกครั้ง เหรียญและไอเทมอื่นที่ใช้หมดไปแล้วจะไม่ถูกกู้คืนด้วยวิธีนี้ การเข้าสู่ระบบจะช่วยเก็บรายการเหล่านั้นไว้",
+  "why": "New texts and the app use เข้าสู่ระบบ, this key still says ลงชื่อเข้าใช้. Only that word changed, rest kept exactly."
+ }
+}

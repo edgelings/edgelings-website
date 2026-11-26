@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate and natural. Налаштування as in app, no quotes per uk web rule, увійти matches app Увійдіть."
+ },
+ "faq_data_a": {
+  "ok": false,
+  "proposed": "Анонімний акаунт гравця, ваше ім'я гравця, прогрес, результати і покупки. Якщо ви увійдете через Apple або Google, також ваша адреса електронної пошти. Статистика і персоналізована реклама працюють, лише якщо ви погодитеся. Дані зберігаються в Європейському Союзі. Усі подробиці в <a href=\"/privacy.html\">Політиці конфіденційності</a>.",
+  "why": "Minor: perfective увійдете reads more natural for a condition and parallels погодитеся in the same answer. Otherwise fine."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "вхід в акаунт consistent with the other keys. Kept exactly."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning matches en_new. “Cài đặt” exact app word in the site's “ ” quotes, đăng nhập matches the app line. Unchanged sentences reuse current."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence is accurate (email only if signed in) and fits the list style. HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Already uses Đăng nhập, same as new.json and the app. Kept exactly."
+ }
+}

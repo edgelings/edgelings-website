@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, vikanje kept, „Nastavitve“ matches app, 'prijava z računom' matches current wording and app 'Prijavite se'."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate and natural, email clearly only if signed in."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "'s prijavo' already matches. Keep exactly."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate and natural. «Настройки» matches the app and the «» style, вы register kept, list correctly in nominative after всё вернётся, unchanged last sentence reused."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence correct and reads as a continuation of the list, rest identical to current, HTML intact."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Kept exactly. вход в аккаунт is consistent with вход/войти in the other 2 keys and the app."
+ }
+}

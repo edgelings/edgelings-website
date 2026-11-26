@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, “设置” matches app, 登录 consistent, meaning complete."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, email only if signed in, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Already uses 登录, consistent. Keep as is."
+ }
+}

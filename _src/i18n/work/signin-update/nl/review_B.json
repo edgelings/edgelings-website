@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning matches en_new, u register, \"Instellingen\" in straight quotes as in glossary, inloggen consistent with app (Log in) and current text."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added fragment mirrors the list style of the first sentence, email only if signed in, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "inlogt already matches. Kept exactly."
+ }
+}

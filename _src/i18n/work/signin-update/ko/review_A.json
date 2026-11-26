@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 해요체, 설정 matches app, 로그인 matches app, meaning complete."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, email only if signed in, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Already uses 로그인, consistent. Keep as is."
+ }
+}

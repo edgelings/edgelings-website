@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, „Postavke” matches app, 'prijava/prijaviti se' consistent with app, unchanged sentences reused."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, conditional clearly limits email to signed-in players."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "'prijava' already matches. Keep exactly."
+ }
+}

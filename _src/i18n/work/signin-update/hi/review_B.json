@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, \"सेटिंग्स\" exact app word in quotes, साइन इन as in the app, impersonal form avoids gender, Apple correctly tied to iPhone and iPad."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence accurate and fits the list style. HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Already uses साइन इन, consistent. Kept exactly."
+ }
+}

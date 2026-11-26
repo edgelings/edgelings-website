@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": false,
+  "proposed": "Votre progression est enregistrée sur votre téléphone et sur notre serveur. Dans « Réglages », vous pouvez vous connecter avec Google, ou avec Apple sur iPhone et iPad. Sur un nouveau téléphone, connectez-vous avec le même compte pour tout retrouver : pseudo, pièces, niveaux, slimes, skins et achats. Sans connexion à un compte, la progression repart de zéro sur un nouveau téléphone.",
+  "why": "Only fix: « Réglages » needs non-breaking spaces inside the guillemets, as the glossary requires and as faq_restore_a already does (« Supprimer les pubs »). Wording otherwise correct, vous, se connecter consistent with app."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence correct, email only if signed in, rest and HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "La connexion à un compte already matches se connecter. Kept exactly."
+ }
+}

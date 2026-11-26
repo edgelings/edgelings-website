@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning matches en_new, Lei register (può, acceda), “Impostazioni” as in app, accedere consistent with app (Acceda) and current text."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added fragment mirrors the list style of the first sentence, email only if signed in, HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Con l'accesso already matches. Kept exactly."
+ }
+}

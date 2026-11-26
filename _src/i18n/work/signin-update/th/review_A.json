@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, \"ตั้งค่า\" matches app and web quote rule, เข้าสู่ระบบ matches app sign-in text. Switch from ลงชื่อเข้าใช้ is right."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence accurate, email only if signed in, HTML unchanged, no full stops."
+ },
+ "faq_restore_a": {
+  "ok": false,
+  "proposed": "ระบบจะสอบถาม Apple หรือ Google ว่าบัญชีสโตร์ของคุณมีรายการซื้อถาวรอะไรบ้าง เช่น \"ลบโฆษณา\" แล้วเปิดใช้งานให้อีกครั้ง เหรียญและไอเทมอื่นที่ใช้หมดไปแล้วจะไม่ถูกกู้คืนด้วยวิธีนี้ การเข้าสู่ระบบจะช่วยเก็บรายการเหล่านั้นไว้",
+  "why": "Uses การลงชื่อเข้าใช้, but the app and the other 2 keys now use เข้าสู่ระบบ. Only that word changed."
+ }
+}

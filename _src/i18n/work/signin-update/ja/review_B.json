@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": false,
+  "proposed": "進行状況はスマホ本体とサーバーに保存されます。「設定」からGoogleで、iPhoneとiPadではAppleでもログインできます。新しいスマホで同じアカウントにログインすると、名前、コイン、レベル、スライム、スキン、購入アイテムをすべて取り戻せます。ログインしない場合、新しいスマホでは最初からのスタートになります。",
+  "why": "Meaning and ログイン (app wording) are right. Only the 2nd sentence reads stiff with 「Googleで、または…Appleで」. Smoother word order, same meaning."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, ログイン matches app, rest identical to current."
+ },
+ "faq_restore_a": {
+  "ok": false,
+  "proposed": "ストアのアカウントで購入済みの永続アイテム（「広告を削除」など）をAppleまたはGoogleに確認し、もう一度有効にする機能です。コインなど、使うとなくなるアイテムはこの方法では復元されません。それらはログインすることで保持されます。",
+  "why": "Must change: new.json and the app use ログイン, this key still says サインイン. Only that word changed."
+ }
+}

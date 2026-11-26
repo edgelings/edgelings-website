@@ -101,7 +101,7 @@ Yes. A small banner shows on menu screens, never during a level. You can also ch
 
 ### Is my progress saved if I change phones?
 
-Your progress is saved on your phone and on our server. Sign in with Google or Apple is coming, so a signed-in player can take everything to a new phone: name, coins, levels, slimes, skins and purchases. Without signing in, a new phone starts from the beginning.
+Your progress is saved on your phone and on our server. In Settings, you can sign in with Google, or with Apple on iPhone and iPad. On a new phone, sign in with the same account to get everything back: name, coins, levels, slimes, skins and purchases. Without signing in, a new phone starts from the beginning.
 
 ### What does Restore purchases do?
 
@@ -113,7 +113,7 @@ Edgelings is made for players aged 13 and over. It has no violence and no chat. 
 
 ### What data does Edgelings collect?
 
-An anonymous player account, your player name, progress, scores and purchases. Statistics and personalised ads only run if you accept. Data is stored in the European Union. The full details are in the Privacy Policy .
+An anonymous player account, your player name, progress, scores and purchases. If you sign in with Apple or Google, also your email address. Statistics and personalised ads only run if you accept. Data is stored in the European Union. The full details are in the Privacy Policy .
 
 ### How do I delete my account?
 

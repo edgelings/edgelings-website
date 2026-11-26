@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate and natural. Pengaturan bare as a single word per glossary, masuk consistent with the app, Anda register, rest reused."
+ },
+ "faq_data_a": {
+  "ok": false,
+  "proposed": "Akun pemain anonim, nama pemain, progres, skor, dan pembelian Anda. Jika Anda masuk dengan Apple atau Google, alamat email Anda juga disimpan. Statistik dan iklan yang dipersonalisasi hanya berjalan jika Anda menyetujuinya. Data disimpan di Uni Eropa. Detail lengkapnya ada di <a href=\"/privacy.html\">Kebijakan Privasi</a>.",
+  "why": "'..., juga alamat email Anda.' is an awkward fragment in Indonesian. A full clause with disimpan reads naturally and keeps the meaning (email stored only if signed in). Minor, style only."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Kept exactly. masuk akun matches masuk in the other keys and the glossary."
+ }
+}

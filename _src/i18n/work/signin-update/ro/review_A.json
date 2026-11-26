@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct meaning, polite plural, „Setări” as in the app. Switch from 'autentificare' to 'conectare' is right: the app says 'Conectați-vă'."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Verbless list style matches the first sentence of the current text. 'vă conectați' matches the app. HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": false,
+  "proposed": "Întreabă Apple sau Google ce achiziții permanente are contul dvs. din magazin, precum „Eliminați reclamele”, și le activează din nou. Monedele și alte articole care se consumă nu se restaurează astfel. Acestea se păstrează prin conectare.",
+  "why": "Last sentence still says 'autentificare', while faq_phone_a, faq_data_a and the app ('Conectați-vă') use 'conectare'. Only that word changed, as the brief allows."
+ }
+}

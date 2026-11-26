@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, “Impostazioni” as in app, 'accedere/acceda' matches app 'Acceda', Lei register kept."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Conditional email fragment mirrors the list style, Lei register, HTML intact."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Unchanged. 'accesso' already consistent."
+ }
+}

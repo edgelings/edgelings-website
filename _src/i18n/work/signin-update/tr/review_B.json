@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate. \"Ayarlar\" in double quotes per glossary, giriş yap consistent with the app, siz register, unchanged sentences reused."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence correct, fits the existing 'Edgelings şu verileri toplar' framing, HTML intact."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Kept exactly. giriş yaparak matches giriş yap in the other keys."
+ }
+}

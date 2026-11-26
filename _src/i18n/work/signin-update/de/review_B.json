@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning matches en_new, Sie register, Einstellungen as in app with „ “ quotes, sich anmelden consistent with app. Google for all, Apple on iPhone and iPad correctly rendered."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Added sentence correct and natural, email only if signed in, rest and HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Anmeldung already matches anmelden in the other keys and the app. Kept exactly."
+ }
+}

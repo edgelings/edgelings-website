@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct meaning, vikanje, „Nastavitve“ as in the app, 'prijava z računom Google/Apple' consistent with current text and app 'Prijavite se'."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, complete, email only if signed in. HTML unchanged."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "'prijavo' matches. Keep exactly."
+ }
+}

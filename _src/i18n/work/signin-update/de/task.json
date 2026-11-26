@@ -1,0 +1,18 @@
+{
+ "faq_phone_a": {
+  "en_old": "Your progress is saved on your phone and on our server. Sign in with Google or Apple is coming, so a signed-in player can take everything to a new phone: name, coins, levels, slimes, skins and purchases. Without signing in, a new phone starts from the beginning.",
+  "en_new": "Your progress is saved on your phone and on our server. In Settings, you can sign in with Google, or with Apple on iPhone and iPad. On a new phone, sign in with the same account to get everything back: name, coins, levels, slimes, skins and purchases. Without signing in, a new phone starts from the beginning.",
+  "current": "Ihr Spielstand wird auf Ihrem Handy und auf unserem Server gespeichert. Die Anmeldung mit Google oder Apple kommt bald. Wer angemeldet ist, kann dann alles auf ein neues Handy mitnehmen: Name, Münzen, Level, Slimes, Skins und Käufe. Ohne Anmeldung beginnt das Spiel auf einem neuen Handy wieder von vorn."
+ },
+ "faq_data_a": {
+  "en_old": "An anonymous player account, your player name, progress, scores and purchases. Statistics and personalised ads only run if you accept. Data is stored in the European Union. The full details are in the <a href=\"/privacy.html\">Privacy Policy</a>.",
+  "en_new": "An anonymous player account, your player name, progress, scores and purchases. If you sign in with Apple or Google, also your email address. Statistics and personalised ads only run if you accept. Data is stored in the European Union. The full details are in the <a href=\"/privacy.html\">Privacy Policy</a>.",
+  "current": "Edgelings erhebt ein anonymes Spielkonto, Ihren Spielernamen, Ihren Spielstand, Ihre Punktzahlen und Ihre Käufe. Statistiken und personalisierte Werbung laufen nur, wenn Sie zustimmen. Die Daten werden in der Europäischen Union gespeichert. Alle Details finden Sie in der <a href=\"/privacy.html\">Datenschutzerklärung</a>."
+ },
+ "faq_restore_a": {
+  "en_old": "It asks Apple or Google which permanent purchases your store account has, such as Remove ads, and switches them on again. Coins and other items that are used up are not restored this way. Signing in keeps those.",
+  "en_new": "It asks Apple or Google which permanent purchases your store account has, such as Remove ads, and switches them on again. Coins and other items that are used up are not restored this way. Signing in keeps those.",
+  "current": "Die Funktion fragt bei Apple oder Google nach, welche dauerhaften Käufe zu Ihrem Store-Konto gehören, zum Beispiel „Werbung entfernen“, und schaltet sie wieder frei. Münzen und andere verbrauchte Inhalte werden so nicht wiederhergestellt. Diese bleiben mit einer Anmeldung erhalten.",
+  "note": "English unchanged. Change only if needed so the word for sign in matches new.json and the app. Otherwise keep current exactly."
+ }
+}

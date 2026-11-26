@@ -1,0 +1,17 @@
+{
+ "faq_phone_a": {
+  "ok": false,
+  "proposed": "İlerlemeniz telefonunuzda ve sunucumuzda kaydedilir. \"Ayarlar\" bölümünde Google ile, iPhone ve iPad'de ise Apple ile de giriş yapabilirsiniz. Yeni bir telefonda aynı hesapla giriş yapın, her şey geri gelsin: ad, jeton, seviyeler, jöleler, kostümler ve satın alımlar. Giriş yapmadan yeni bir telefonda oyun baştan başlar.",
+  "why": "\"her şeyi geri alın\" can read as undo. \"giriş yapın, her şey geri gelsin\" is clearer and mirrors the app line \"Giriş yapın, ... oyununuz kalsın\". Sentence 2 is good."
+ },
+ "faq_data_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, toplanır consistent with current intro \"Edgelings şu verileri toplar\", email only when signed in. HTML intact."
+ },
+ "faq_restore_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "giriş yaparak matches giriş yapın in the other keys and app. Kept exactly."
+ }
+}
