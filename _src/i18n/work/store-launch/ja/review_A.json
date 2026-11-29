@@ -1,0 +1,30 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "why": "配信中 is the standard store and game site phrase for out now. 近日配信 and 基本プレイ無料です reused from live text."
+ },
+ "band_p_all": {
+  "ok": true,
+  "why": "Matches old wording with 配信中. Natural."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Polite です/ます, 近日配信予定 reused, 最初の5レベル kept. ブラウザでも renders also correctly."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Correct and complete, no added facts."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "why": "Concise fact value, no final full stop, mid 。 mirrors the English full stop."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "why": "Correct, no final full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "why": "Same as press value with final 。. Fine."
+ }
+}

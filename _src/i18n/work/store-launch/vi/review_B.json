@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"Đã có mặt trên\" is the natural VN launch phrase. Rest reuses live wording."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, keeps live \"Chơi miễn phí\"."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete, correct meaning. \"Trò chơi\" avoids repeating the name. Reuses \"ngay trên trình duyệt\"."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct and natural."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches band style, no final full stop."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no final full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, keeps full stop like live text."
+ }
+}

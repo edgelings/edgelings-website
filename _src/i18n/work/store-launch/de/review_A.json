@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural banner line, reuses Bald für and Gratis spielbar from live text."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Ab sofort für matches the ios variant, live wording kept."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Formal Sie, im App Store and bei Google Play as in live text, meaning exact."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete answer, consistent with ios variant."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Compact table value, no final full stop."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct prepositions, no final full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches press value with full stop as English."
+ }
+}

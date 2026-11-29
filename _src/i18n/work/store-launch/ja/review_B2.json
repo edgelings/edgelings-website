@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "または、<a href=\"{base}/#play\">ブラウザで最初の5レベルを遊んでみましょう</a>。",
+    "why": "Natural UI phrasing, live wording kept, link intact"
+  }
+}

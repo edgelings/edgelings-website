@@ -1,0 +1,10 @@
+{
+  "band_p_ios": "iPhone、iPadで配信中。Androidは近日配信。基本プレイ無料です。",
+  "band_p_all": "iPhone、iPad、Androidで配信中。基本プレイ無料です。",
+  "faq_release_a_ios": "EdgelingsはiPhone、iPad向けにApp Storeで配信中です。Androidのスマートフォンとタブレット向けには、Google Playで近日配信予定です。ブラウザでも最初の5レベルを遊べます。",
+  "faq_release_a_all": "EdgelingsはApp StoreとGoogle Playで配信中です。ブラウザでも最初の5レベルを遊べます。",
+  "press_release_v_ios": "App Storeで配信中。Google Playは近日配信",
+  "press_release_v_all": "App StoreとGoogle Playで配信中",
+  "get_soon_ios": "App Storeで配信中。Google Playは近日配信。",
+  "get_demo_live": "または、<a href=\"{base}/#play\">ブラウザで最初の5レベルを遊んでみましょう</a>。"
+}

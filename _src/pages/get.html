@@ -11,5 +11,5 @@
 var ios=/iPhone|iPad|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),and=/Android/.test(u);
 var to=ios?s.ios:and?s.android:'';
 if(to){m.textContent=m.getAttribute('data-opening');setTimeout(function(){if(window.edgTrack)edgTrack('get_redirect',{store:ios?'ios':'android'});location.replace(to)},150)}
-else if(s.ios||s.android){m.textContent=m.getAttribute('data-choose')}})();
+else if((s.ios||s.android)&&!(and&&!s.android)&&!(ios&&!s.ios)){m.textContent=m.getAttribute('data-choose')}})();
 </script>

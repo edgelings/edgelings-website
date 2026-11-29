@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Já disponível é a fórmula natural em Portugal. Brevemente e Grátis para jogar seguem o texto atual"
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural e coerente"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Telemóveis e tablets Android igual a faq_devices_a. Chega brevemente reutiliza o texto atual. Registo formal correto"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correto, no seu browser como no resto do site"
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Sem ponto final, na App Store e no Google Play com o género certo"
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Igual ao texto atual com Já disponível"
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Coerente com press_release_v"
+ }
+}

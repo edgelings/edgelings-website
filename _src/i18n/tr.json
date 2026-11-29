@@ -257,5 +257,13 @@
   "dm_first": "İlk {n} seviyeyi oyna",
   "dm_level": "{n}. seviyeyi oyna",
   "dm_again": "Tekrar oyna",
-  "dm_get": "Tam oyunu indir"
+  "dm_get": "Tam oyunu indir",
+  "band_p_ios": "Artık iPhone ve iPad'de. Çok yakında Android'de. Oynaması ücretsiz.",
+  "band_p_all": "Artık iPhone, iPad ve Android'de. Oynaması ücretsiz.",
+  "faq_release_a_ios": "Edgelings artık iPhone ve iPad için App Store'da. Android telefon ve tabletler için de çok yakında Google Play'de. İlk 5 seviyeyi tarayıcınızda da oynayabilirsiniz.",
+  "faq_release_a_all": "Edgelings artık App Store ve Google Play'de. İlk 5 seviyeyi tarayıcınızda da oynayabilirsiniz.",
+  "press_release_v_ios": "Artık App Store'da. Çok yakında Google Play'de",
+  "press_release_v_all": "Artık App Store ve Google Play'de",
+  "get_soon_ios": "Artık App Store'da. Çok yakında Google Play'de.",
+  "get_demo_live": "Ya da <a href=\"{base}/#play\">ilk 5 seviyeyi tarayıcınızda oynayın</a>."
 }

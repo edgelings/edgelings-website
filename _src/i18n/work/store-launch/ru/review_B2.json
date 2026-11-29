@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "Или <a href=\"{base}/#play\">пройдите первые 5 уровней в браузере</a>.",
+    "why": "Natural, formal imperative as live text, link intact"
+  }
+}

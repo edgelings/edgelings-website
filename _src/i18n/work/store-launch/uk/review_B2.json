@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "Або <a href=\"{base}/#play\">зіграйте перші 5 рівнів у браузері</a>.",
+    "why": "Natural, live wording kept, link intact"
+  }
+}

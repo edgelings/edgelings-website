@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "或者<a href=\"{base}/#play\">先在浏览器里试玩前 5 关</a>。",
+    "why": "Natural, 先 still reads as try first before downloading, spacing per glossary"
+  }
+}

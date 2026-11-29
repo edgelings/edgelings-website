@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"Disponibil acum\" is the usual Romanian store phrase, \"pe iPhone\" and \"Gratuit\" reused from the live text. Comma-below diacritics verified."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, consistent with the live text."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Polite plural kept, \"apare în curând\" reused from the live text, \"și\" correctly marks Google Play as an additional store. Complete answer."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct and complete."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no full stop, \"în App Store\" and \"În curând în\" as in the live value."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, matches the press value with full stop."
+ }
+}

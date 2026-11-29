@@ -1,0 +1,10 @@
+{
+  "band_p_ios": "iPhone, iPad에 출시됐어요. Android에는 곧 출시돼요. 무료로 즐길 수 있어요.",
+  "band_p_all": "iPhone, iPad, Android에 출시됐어요. 무료로 즐길 수 있어요.",
+  "faq_release_a_ios": "Edgelings는 App Store에 iPhone, iPad용으로 출시됐어요. Android 휴대폰과 태블릿용은 Google Play에 곧 출시돼요. 브라우저에서도 처음 5개 레벨을 플레이할 수 있어요.",
+  "faq_release_a_all": "Edgelings는 App Store와 Google Play에 출시됐어요. 브라우저에서도 처음 5개 레벨을 플레이할 수 있어요.",
+  "press_release_v_ios": "App Store에 출시 완료. Google Play에 곧 출시",
+  "press_release_v_all": "App Store와 Google Play에 출시 완료",
+  "get_soon_ios": "App Store에 출시됐어요. Google Play에는 곧 출시돼요.",
+  "get_demo_live": "또는 <a href=\"{base}/#play\">브라우저에서 처음 5개 레벨을 플레이해 보세요</a>."
+}

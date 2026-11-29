@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "अब ... पर उपलब्ध is the natural Indian store phrase, reuses जल्द ही ... पर and खेलना मुफ़्त"
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, consistent with the _ios version"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, आ रहा है matches live gender for Edgelings, impersonal खेले जा सकते हैं keeps reader gender neutral"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, matches _ios wording"
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no final danda"
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no final danda"
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, final danda like the live text"
+ }
+}

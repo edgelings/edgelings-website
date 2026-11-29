@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "Ou <a href=\"{base}/#play\">jogue as 5 primeiras fases no seu navegador</a>.",
+    "why": "Natural, fases and navegador as live text, link intact"
+  }
+}

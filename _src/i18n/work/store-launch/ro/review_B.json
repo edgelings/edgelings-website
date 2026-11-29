@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reuses live 'pe iPhone, iPad și Android' and 'Gratuit'."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Disponibil acum' / 'În curând', keeps live 'în App Store și Google Play', polite plural kept."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete answer, 'În curând apare și în Google Play' adds no date, 'puteți' polite plural as live."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Disponibil acum' / 'În curând', keeps live 'în App Store și Google Play', polite plural kept."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Disponibil acum' / 'În curând', keeps live 'în App Store și Google Play', polite plural kept."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Disponibil acum' / 'În curând', keeps live 'în App Store și Google Play', polite plural kept."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Disponibil acum' / 'În curând', keeps live 'în App Store și Google Play', polite plural kept."
+ }
+}

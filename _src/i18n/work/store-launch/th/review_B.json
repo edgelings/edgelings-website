@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"ดาวน์โหลดได้แล้ว\" is the usual Thai \"out now\". Keeps live \"เร็วๆ นี้บน\" and \"เล่นฟรี\", no full stops per Thai rule."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct and natural."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete answer, reuses live \"จะเปิดตัว ... เร็วๆ นี้\". Spaces around 5 correct."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct and natural."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, consistent with band_p."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no full stop as in live Thai text."
+ }
+}

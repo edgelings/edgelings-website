@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, reuses live 'za iPhone, iPad i Android' and 'Besplatna igra'."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, reuses live wording."
+ },
+ "faq_release_a_ios": {
+  "ok": false,
+  "proposed": "Igra Edgelings već je dostupna na App Storeu za iPhone i iPad. Uskoro stiže i na Google Play za Android mobitele i tablete. Prvih 5 razina možete igrati i u pregledniku.",
+  "why": "The live hr site always says 'na App Storeu i Google Playu' (press_release_v, get_soon, meta_get_desc, faq_devices_a 'putem App Storea'). The new 'u trgovini App Store' breaks that convention. Reuse the live form as the brief asks. Also 'U trgovinu Google Play uskoro stiže' has a stilted word order, 'Uskoro stiže i na Google Play' follows the live 'uskoro stiže na'."
+ },
+ "faq_release_a_all": {
+  "ok": false,
+  "proposed": "Igra Edgelings već je dostupna na App Storeu i Google Playu. Prvih 5 razina možete igrati i u pregledniku.",
+  "why": "The live hr site always says 'na App Storeu i Google Playu' (press_release_v, get_soon, meta_get_desc, faq_devices_a 'putem App Storea'). The new 'u trgovini App Store' breaks that convention. Reuse the live form as the brief asks."
+ },
+ "press_release_v_ios": {
+  "ok": false,
+  "proposed": "Već dostupno na App Storeu. Uskoro na Google Playu",
+  "why": "The live hr site always says 'na App Storeu i Google Playu' (press_release_v, get_soon, meta_get_desc, faq_devices_a 'putem App Storea'). The new 'u trgovini App Store' breaks that convention. Reuse the live form as the brief asks. Old live value was 'Uskoro na App Storeu i Google Playu'."
+ },
+ "press_release_v_all": {
+  "ok": false,
+  "proposed": "Već dostupno na App Storeu i Google Playu",
+  "why": "The live hr site always says 'na App Storeu i Google Playu' (press_release_v, get_soon, meta_get_desc, faq_devices_a 'putem App Storea'). The new 'u trgovini App Store' breaks that convention. Reuse the live form as the brief asks."
+ },
+ "get_soon_ios": {
+  "ok": false,
+  "proposed": "Već dostupno na App Storeu. Uskoro na Google Playu.",
+  "why": "The live hr site always says 'na App Storeu i Google Playu' (press_release_v, get_soon, meta_get_desc, faq_devices_a 'putem App Storea'). The new 'u trgovini App Store' breaks that convention. Reuse the live form as the brief asks. Old live value was 'Uskoro na App Storeu i Google Playu.'"
+ }
+}

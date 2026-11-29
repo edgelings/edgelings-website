@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Ya disponible es la fórmula habitual de tienda en España. Muy pronto y Gratis siguen el texto actual"
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, conserva Gratis del texto actual"
+ },
+ "faq_release_a_ios": {
+  "ok": false,
+  "proposed": "Edgelings ya está disponible en el App Store para iPhone y iPad. Llegará muy pronto a Google Play para móviles y tabletas Android. También puede jugar los 5 primeros niveles en su navegador.",
+  "why": "Teléfonos no es el término de la web ni de la app. faq_devices_a y press_platforms_v dicen móviles y tabletas Android"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correcto, registro de usted y orden 5 primeros niveles como en la web"
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Sin punto final, el App Store en masculino como el distintivo de Apple"
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Igual que el texto actual con Ya disponible"
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Coherente con band_p y press_release_v"
+ }
+}

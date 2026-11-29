@@ -1,0 +1,42 @@
+{
+ "band_p_ios": {
+  "en_new": "Out now on iPhone and iPad. Coming soon to Android. Free to play.",
+  "en_old_version": "Coming soon to iPhone, iPad and Android. Free to play.",
+  "current_old_version": "Kmalu za iPhone, iPad in Android. Igranje je brezplačno."
+ },
+ "band_p_all": {
+  "en_new": "Out now on iPhone, iPad and Android. Free to play.",
+  "en_old_version": "Coming soon to iPhone, iPad and Android. Free to play.",
+  "current_old_version": "Kmalu za iPhone, iPad in Android. Igranje je brezplačno."
+ },
+ "faq_release_a_ios": {
+  "en_new": "Edgelings is out now on the App Store for iPhone and iPad. It is coming soon to Google Play for Android phones and tablets. You can also play the first 5 levels in your browser.",
+  "en_old_version": "Edgelings is coming soon to the App Store and Google Play. The store buttons on this site switch on the day it launches. Until then you can play the first 5 levels in your browser.",
+  "current_old_version": "Igra Edgelings bo kmalu na voljo v trgovinah App Store in Google Play. Gumbi za trgovine na tej strani se vklopijo na dan izida. Do takrat lahko prvih 5 stopenj igrate v brskalniku."
+ },
+ "faq_release_a_all": {
+  "en_new": "Edgelings is out now on the App Store and Google Play. You can also play the first 5 levels in your browser.",
+  "en_old_version": "Edgelings is coming soon to the App Store and Google Play. The store buttons on this site switch on the day it launches. Until then you can play the first 5 levels in your browser.",
+  "current_old_version": "Igra Edgelings bo kmalu na voljo v trgovinah App Store in Google Play. Gumbi za trgovine na tej strani se vklopijo na dan izida. Do takrat lahko prvih 5 stopenj igrate v brskalniku."
+ },
+ "press_release_v_ios": {
+  "en_new": "Out now on the App Store. Coming soon to Google Play",
+  "en_old_version": "Coming soon to the App Store and Google Play",
+  "current_old_version": "Kmalu v trgovinah App Store in Google Play"
+ },
+ "press_release_v_all": {
+  "en_new": "Out now on the App Store and Google Play",
+  "en_old_version": "Coming soon to the App Store and Google Play",
+  "current_old_version": "Kmalu v trgovinah App Store in Google Play"
+ },
+ "get_soon_ios": {
+  "en_new": "Out now on the App Store. Coming soon to Google Play.",
+  "en_old_version": "Coming soon to the App Store and Google Play.",
+  "current_old_version": "Kmalu v trgovinah App Store in Google Play."
+ },
+ "get_demo_live": {
+  "en_new": "Or <a href=\"{base}/#play\">play the first 5 levels in your browser</a>.",
+  "en_old_version": "Until then, <a href=\"{base}/#play\">play the first 5 levels in your browser</a>.",
+  "current_old_version": "Do takrat <a href=\"{base}/#play\">igrajte prvih 5 stopenj v brskalniku</a>."
+ }
+}

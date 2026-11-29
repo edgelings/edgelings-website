@@ -1,0 +1,31 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "why": "해요체 kept, 곧 출시돼요 and 무료로 즐길 수 있어요 reused from the live text. 출시됐어요 is natural for out now."
+ },
+ "band_p_all": {
+  "ok": true,
+  "why": "Correct, consistent with band_p_ios."
+ },
+ "faq_release_a_ios": {
+  "ok": false,
+  "why": "Minor: 태블릿용은 alone reads clipped. 태블릿용 버전은 is the natural subject for a sentence about a version coming later.",
+  "proposed": "Edgelings는 App Store에 iPhone, iPad용으로 출시됐어요. Android 휴대폰과 태블릿용 버전은 Google Play에 곧 출시돼요. 브라우저에서도 처음 5개 레벨을 플레이할 수 있어요."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Correct, old terms reused."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "why": "출시 완료 is a common status phrase in Korean game press, 곧 출시 reused from the live value. No final full stop."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "why": "Correct, no final full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "why": "해요체 full sentences, matches the live get_soon style."
+ }
+}

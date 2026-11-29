@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "หรือ <a href=\"{base}/#play\">เล่น 5 ด่านแรกบนเบราว์เซอร์ได้เลย</a>",
+    "why": "Natural, no final punctuation as in live text"
+  }
+}

@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural BR, keeps live 'Em breve' and 'Grátis para jogar.'"
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, consistent"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, celulares per glossary, você register, 'fases' as in live text"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, matches live wording"
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct genders, no final full stop"
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no final full stop"
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches live wording"
+ }
+}

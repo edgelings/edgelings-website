@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Nu beschikbaar is the usual Dutch store phrase, live terms kept."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Consistent with ios variant."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Formal u and uw, in de App Store and op Google Play as in live text, game is neutral."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete answer, consistent wording."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Short table value fits, no final full stop."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Consistent with ios value, no final full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches press value with full stop."
+ }
+}

@@ -126,7 +126,7 @@
     if (!d || d.source !== 'edgelings-demo') return;
     if (d.type === 'level') { levels = Math.max(levels, d.level || 0); track('demo_level', { level: d.level }); }
     if (d.type === 'end') { track('demo_end', { levels: levels }); showEnd(); }
-    if (d.type === 'get') { track('get_click', { placement: 'demo' }); location.href = (C.base || '') + '/get'; }
+    if (d.type === 'get') { track('get_click', { placement: 'demo' }); location.href = C.get || '/get'; }
   });
   if (frameBox && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (es) {

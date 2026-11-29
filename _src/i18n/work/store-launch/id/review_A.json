@@ -1,0 +1,30 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "why": "«Kini hadir» is a common Indonesian store and game phrase for out now, parallel to live «Segera hadir»."
+ },
+ "band_p_all": {
+  "ok": true,
+  "why": "Natural, serial comma as in live text."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Natural, Anda register, «Game ini» avoids repeating the name. No added facts."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Correct and natural."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "why": "Correct, no final full stop."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "why": "Correct, no final full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "why": "Consistent with press value."
+ }
+}

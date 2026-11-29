@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reuses live 'za iPhone, iPad in Android' and 'Igranje je brezplačno'."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Že na voljo' / 'Kmalu', keeps live 'v trgovini/trgovinah App Store in Google Play', vikanje kept."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete, 'Kmalu bo na voljo tudi' carries coming soon without a date, vikanje 'igrate' kept."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Že na voljo' / 'Kmalu', keeps live 'v trgovini/trgovinah App Store in Google Play', vikanje kept."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Že na voljo' / 'Kmalu', keeps live 'v trgovini/trgovinah App Store in Google Play', vikanje kept."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Že na voljo' / 'Kmalu', keeps live 'v trgovini/trgovinah App Store in Google Play', vikanje kept."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural 'Že na voljo' / 'Kmalu', keeps live 'v trgovini/trgovinah App Store in Google Play', vikanje kept."
+ }
+}

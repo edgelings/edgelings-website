@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Disponible dès maintenant is the standard French store phrase, reuses Bientôt sur and Gratuit."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct."
+ },
+ "faq_release_a_ios": {
+  "ok": false,
+  "proposed": "Edgelings est disponible dès maintenant sur l'App Store pour iPhone et iPad. Le jeu arrive bientôt sur Google Play pour les téléphones et tablettes Android. Vous pouvez aussi jouer aux 5 premiers niveaux dans votre navigateur.",
+  "why": "Minor: use téléphones et tablettes Android as in live press_platforms_v instead of smartphones. Rest correct, vous kept."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, same construction as live text (sur l'App Store et Google Play)."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no full stop."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, full stop kept."
+ }
+}

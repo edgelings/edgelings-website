@@ -65,8 +65,19 @@ def base_of(code):
     return '/' + folder if folder else ''
 
 
+# Store launch stage: some texts have a version for "App Store live" (ios) and for "both stores live" (all).
+STAGE = 'all' if STORES.get('ios') and STORES.get('android') else ('ios' if STORES.get('ios') else '')
+VARIANTS = {
+    'ios': {'band_p': 'band_p_ios', 'faq_release_a': 'faq_release_a_ios', 'press_release_v': 'press_release_v_ios',
+            'get_soon': 'get_soon_ios', 'get_demo': 'get_demo_live'},
+    'all': {'band_p': 'band_p_all', 'faq_release_a': 'faq_release_a_all', 'press_release_v': 'press_release_v_all',
+            'get_soon': 'get_choose', 'get_demo': 'get_demo_live'},
+}
+
+
 def t(code, key):
     """Text for a key. Translated strings may hold {base} for language-relative links."""
+    key = VARIANTS.get(STAGE, {}).get(key, key)
     s = TEXTS[code].get(key)
     if not s:
         if code != 'en':
@@ -138,6 +149,7 @@ def jsonld(code, file, desc):
         same = [u for u in STORES.values() if u]
         if same:
             game['sameAs'] = same
+            game['installUrl'] = same[0] if len(same) == 1 else SITE + '/get'
         graph.append(game)
     if file in ('index.html', 'support.html'):
         graph.append({'@type': 'FAQPage', 'inLanguage': hl, 'mainEntity': [{'@type': 'Question', 'name': plain(t(code, f'faq_{i}_q')),
@@ -178,7 +190,7 @@ def shell(code, file, title, desc, key, body, translated):
         head += '\n<link rel="preload" href="/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>'
     app_banner = f'<meta name="apple-itunes-app" content="app-id={CFG["appStoreId"]}">' if CFG.get('appStoreId') and CFG.get('smartBanner') else ''
     edg = json.dumps({'sb': CFG['supabaseUrl'], 'sbKey': CFG['supabaseKey'], 'ph': CFG['posthogKey'], 'phHost': CFG['posthogHost'],
-                      'lang': code, 'base': b, 'suggest': SUGGEST if translated else {}}, ensure_ascii=False)
+                      'lang': code, 'get': b + '/get', 'suggest': SUGGEST if translated else {}}, ensure_ascii=False)
     # Language menu: same page in every language. English-only pages offer the home page of each language.
     target = file if translated else 'index.html'
     menu = ''.join(f'<a href="{url_of(l[0], target).replace(SITE, "")}" hreflang="{l[2]}" lang="{l[2]}" data-setlang="{l[0]}"{cur if l[0] == code else ""}>{l[3]}</a>' for l in LANGS)

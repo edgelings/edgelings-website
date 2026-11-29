@@ -257,5 +257,13 @@
   "dm_first": "Chơi {n} màn đầu",
   "dm_level": "Chơi màn {n}",
   "dm_again": "Chơi lại",
-  "dm_get": "Tải bản đầy đủ"
+  "dm_get": "Tải bản đầy đủ",
+  "band_p_ios": "Đã có mặt trên iPhone và iPad. Sắp ra mắt trên Android. Chơi miễn phí.",
+  "band_p_all": "Đã có mặt trên iPhone, iPad và Android. Chơi miễn phí.",
+  "faq_release_a_ios": "Edgelings đã có mặt trên App Store cho iPhone và iPad. Trò chơi sắp ra mắt trên Google Play cho điện thoại và máy tính bảng Android. Bạn cũng có thể chơi 5 màn đầu tiên ngay trên trình duyệt.",
+  "faq_release_a_all": "Edgelings đã có mặt trên App Store và Google Play. Bạn cũng có thể chơi 5 màn đầu tiên ngay trên trình duyệt.",
+  "press_release_v_ios": "Đã có mặt trên App Store. Sắp ra mắt trên Google Play",
+  "press_release_v_all": "Đã có mặt trên App Store và Google Play",
+  "get_soon_ios": "Đã có mặt trên App Store. Sắp ra mắt trên Google Play.",
+  "get_demo_live": "Hoặc <a href=\"{base}/#play\">chơi 5 màn đầu tiên ngay trên trình duyệt</a>."
 }

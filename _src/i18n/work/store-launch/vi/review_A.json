@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural store phrasing (Đã có mặt trên), reuses old Sắp ra mắt and Chơi miễn phí"
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, consistent with the _ios version"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate and natural, Trò chơi avoids repeating the name, browser sentence reuses live wording"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, matches _ios wording"
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no final full stop"
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no final full stop"
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, keeps full stop like the old version"
+ }
+}

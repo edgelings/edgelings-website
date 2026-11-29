@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"अब ... पर उपलब्ध\" is the standard Indian store phrase. Reuses live \"जल्द ही\" and \"खेलना मुफ़्त\". Danda correct."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct and natural."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete, natural. Impersonal passive keeps the reader gender neutral as the glossary requires."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct and natural."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no final danda."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no final danda."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, final danda as in live text."
+ }
+}

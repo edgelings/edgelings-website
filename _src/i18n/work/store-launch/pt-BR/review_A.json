@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Já disponível é a fórmula natural no Brasil. Em breve e Grátis para jogar seguem o texto atual"
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural e coerente"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Celulares e tablets Android igual a faq_devices_a. Você e fases corretos"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correto, 5 primeiras fases como no resto do site"
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Sem ponto final, na App Store e no Google Play com o gênero certo"
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Igual ao texto atual com Já disponível"
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Coerente com press_release_v"
+ }
+}

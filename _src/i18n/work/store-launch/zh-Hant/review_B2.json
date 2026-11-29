@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "或者<a href=\"{base}/#play\">先在瀏覽器裡玩前5關</a>。",
+    "why": "Natural, 關 and no space before digit per glossary, link intact"
+  }
+}

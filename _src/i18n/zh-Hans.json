@@ -257,5 +257,13 @@
   "dm_first": "试玩前 {n} 关",
   "dm_level": "开始第 {n} 关",
   "dm_again": "再玩一次",
-  "dm_get": "下载完整版"
+  "dm_get": "下载完整版",
+  "band_p_ios": "现已登陆 iPhone 和 iPad，Android 版即将上线，免费畅玩。",
+  "band_p_all": "现已登陆 iPhone、iPad 和 Android，免费畅玩。",
+  "faq_release_a_ios": "Edgelings 现已登陆 App Store，支持 iPhone 和 iPad。Android 手机和平板版即将登陆 Google Play。您也可以在浏览器中试玩前 5 关。",
+  "faq_release_a_all": "Edgelings 现已登陆 App Store 和 Google Play。您也可以在浏览器中试玩前 5 关。",
+  "press_release_v_ios": "现已登陆 App Store，即将登陆 Google Play",
+  "press_release_v_all": "现已登陆 App Store 和 Google Play",
+  "get_soon_ios": "现已登陆 App Store，即将登陆 Google Play。",
+  "get_demo_live": "或者<a href=\"{base}/#play\">先在浏览器里试玩前 5 关</a>。"
 }

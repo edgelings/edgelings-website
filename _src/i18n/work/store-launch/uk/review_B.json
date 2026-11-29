@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches old wording and register, brand names exact."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches old wording and register, brand names exact."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches old wording and register, brand names exact."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches old wording and register, brand names exact."
+ },
+ "press_release_v_ios": {
+  "ok": false,
+  "proposed": "Уже в App Store. Незабаром у Google Play",
+  "why": "Euphony rule: after consonant (Незабаром) and before consonant (G) use у, not в. Old text had в only because App Store starts with a vowel."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches old wording and register, brand names exact."
+ },
+ "get_soon_ios": {
+  "ok": false,
+  "proposed": "Уже в App Store. Незабаром у Google Play.",
+  "why": "Same euphony fix: Незабаром у Google Play."
+ }
+}

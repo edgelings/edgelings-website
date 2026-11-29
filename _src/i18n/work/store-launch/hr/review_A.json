@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"Već dostupno\" is natural, \"za iPhone\" and \"Besplatna igra\" reused from the live text."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, consistent with the live text."
+ },
+ "faq_release_a_ios": {
+  "ok": false,
+  "proposed": "Igra Edgelings već je dostupna na App Storeu za iPhone i iPad. Uskoro stiže i na Google Play za Android mobitele i tablete. Prvih 5 razina možete igrati i u pregledniku.",
+  "why": "The live site says \"stiže na App Store\" and \"na App Storeu ili Google Playu\" (also on /get), so reuse that instead of \"u trgovini\". The fronted \"U trgovinu Google Play uskoro stiže\" sounds marked; \"Uskoro stiže i na\" reads more naturally."
+ },
+ "faq_release_a_all": {
+  "ok": false,
+  "proposed": "Igra Edgelings već je dostupna na App Storeu i Google Playu. Prvih 5 razina možete igrati i u pregledniku.",
+  "why": "Reuse the live declined forms \"na App Storeu i Google Playu\" used across the site."
+ },
+ "press_release_v_ios": {
+  "ok": false,
+  "proposed": "Već dostupno na App Storeu. Uskoro na Google Playu",
+  "why": "The live value is \"Uskoro na App Storeu i Google Playu\". Keep that pattern, shorter for the fact table. No full stop."
+ },
+ "press_release_v_all": {
+  "ok": false,
+  "proposed": "Već dostupno na App Storeu i Google Playu",
+  "why": "Reuse the live \"na App Storeu i Google Playu\". No full stop."
+ },
+ "get_soon_ios": {
+  "ok": false,
+  "proposed": "Već dostupno na App Storeu. Uskoro na Google Playu.",
+  "why": "Same /get page already says \"Preuzmite Edgelings na App Storeu ili Google Playu.\" so \"u trgovini\" would be inconsistent there. Reuse live wording."
+ }
+}

@@ -257,5 +257,13 @@
   "dm_first": "Gioca i primi {n} livelli",
   "dm_level": "Gioca il livello {n}",
   "dm_again": "Gioca ancora",
-  "dm_get": "Scarica il gioco completo"
+  "dm_get": "Scarica il gioco completo",
+  "band_p_ios": "Ora disponibile su iPhone e iPad. Presto su Android. Si gioca gratis.",
+  "band_p_all": "Ora disponibile su iPhone, iPad e Android. Si gioca gratis.",
+  "faq_release_a_ios": "Edgelings è ora disponibile su App Store per iPhone e iPad. Arriverà presto su Google Play per telefoni e tablet Android. Può anche giocare i primi 5 livelli nel browser.",
+  "faq_release_a_all": "Edgelings è ora disponibile su App Store e Google Play. Può anche giocare i primi 5 livelli nel browser.",
+  "press_release_v_ios": "Ora disponibile su App Store. Presto su Google Play",
+  "press_release_v_all": "Ora disponibile su App Store e Google Play",
+  "get_soon_ios": "Ora disponibile su App Store. Presto su Google Play.",
+  "get_demo_live": "Oppure <a href=\"{base}/#play\">giochi i primi 5 livelli nel browser</a>."
 }

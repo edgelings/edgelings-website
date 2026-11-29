@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Neuter 'dostępne' agrees with Edgelings as per glossary, reuses live 'na iPhone, iPad i Android' and 'Za darmo'."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches live wording (Już/Wkrótce, undeclined iPhone/iPad/Android, w App Store), impersonal register kept."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete answer, impersonal 'Można też', matches live faq_devices wording 'telefony i tablety z systemem Android'."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches live wording (Już/Wkrótce, undeclined iPhone/iPad/Android, w App Store), impersonal register kept."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches live wording (Już/Wkrótce, undeclined iPhone/iPad/Android, w App Store), impersonal register kept."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches live wording (Już/Wkrótce, undeclined iPhone/iPad/Android, w App Store), impersonal register kept."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches live wording (Już/Wkrótce, undeclined iPhone/iPad/Android, w App Store), impersonal register kept."
+ }
+}

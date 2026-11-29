@@ -1,0 +1,42 @@
+{
+ "band_p_ios": {
+  "en_new": "Out now on iPhone and iPad. Coming soon to Android. Free to play.",
+  "en_old_version": "Coming soon to iPhone, iPad and Android. Free to play.",
+  "current_old_version": "Bientôt sur iPhone, iPad et Android. Gratuit."
+ },
+ "band_p_all": {
+  "en_new": "Out now on iPhone, iPad and Android. Free to play.",
+  "en_old_version": "Coming soon to iPhone, iPad and Android. Free to play.",
+  "current_old_version": "Bientôt sur iPhone, iPad et Android. Gratuit."
+ },
+ "faq_release_a_ios": {
+  "en_new": "Edgelings is out now on the App Store for iPhone and iPad. It is coming soon to Google Play for Android phones and tablets. You can also play the first 5 levels in your browser.",
+  "en_old_version": "Edgelings is coming soon to the App Store and Google Play. The store buttons on this site switch on the day it launches. Until then you can play the first 5 levels in your browser.",
+  "current_old_version": "Edgelings sortira bientôt sur l'App Store et Google Play. Les boutons des stores de ce site s'activeront le jour du lancement. En attendant, vous pouvez jouer aux 5 premiers niveaux dans votre navigateur."
+ },
+ "faq_release_a_all": {
+  "en_new": "Edgelings is out now on the App Store and Google Play. You can also play the first 5 levels in your browser.",
+  "en_old_version": "Edgelings is coming soon to the App Store and Google Play. The store buttons on this site switch on the day it launches. Until then you can play the first 5 levels in your browser.",
+  "current_old_version": "Edgelings sortira bientôt sur l'App Store et Google Play. Les boutons des stores de ce site s'activeront le jour du lancement. En attendant, vous pouvez jouer aux 5 premiers niveaux dans votre navigateur."
+ },
+ "press_release_v_ios": {
+  "en_new": "Out now on the App Store. Coming soon to Google Play",
+  "en_old_version": "Coming soon to the App Store and Google Play",
+  "current_old_version": "Bientôt sur l'App Store et Google Play"
+ },
+ "press_release_v_all": {
+  "en_new": "Out now on the App Store and Google Play",
+  "en_old_version": "Coming soon to the App Store and Google Play",
+  "current_old_version": "Bientôt sur l'App Store et Google Play"
+ },
+ "get_soon_ios": {
+  "en_new": "Out now on the App Store. Coming soon to Google Play.",
+  "en_old_version": "Coming soon to the App Store and Google Play.",
+  "current_old_version": "Bientôt sur l'App Store et Google Play."
+ },
+ "get_demo_live": {
+  "en_new": "Or <a href=\"{base}/#play\">play the first 5 levels in your browser</a>.",
+  "en_old_version": "Until then, <a href=\"{base}/#play\">play the first 5 levels in your browser</a>.",
+  "current_old_version": "En attendant, <a href=\"{base}/#play\">jouez aux 5 premiers niveaux dans votre navigateur</a>."
+ }
+}

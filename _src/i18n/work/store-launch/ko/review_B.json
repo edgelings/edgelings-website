@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "해요체 as in app, 출시됐어요 / 곧 출시 consistent with live wording, particles after brand names as in old text, brands exact"
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "해요체 as in app, 출시됐어요 / 곧 출시 consistent with live wording, particles after brand names as in old text, brands exact"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "해요체 as in app, 출시됐어요 / 곧 출시 consistent with live wording, particles after brand names as in old text, brands exact"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "해요체 as in app, 출시됐어요 / 곧 출시 consistent with live wording, particles after brand names as in old text, brands exact"
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "출시 완료 is a clear, common fact-table form for out now, no final full stop, fine"
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "출시 완료 fits fact table, no final full stop"
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "해요체 as in app, 출시됐어요 / 곧 출시 consistent with live wording, particles after brand names as in old text, brands exact"
+ }
+}

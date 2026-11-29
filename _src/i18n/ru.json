@@ -257,5 +257,13 @@
   "dm_first": "Пройдите первые {n} уровней",
   "dm_level": "Уровень {n}",
   "dm_again": "Ещё раз",
-  "dm_get": "Скачать игру"
+  "dm_get": "Скачать игру",
+  "band_p_ios": "Уже на iPhone и iPad. Скоро на Android. Играть можно бесплатно.",
+  "band_p_all": "Уже на iPhone, iPad и Android. Играть можно бесплатно.",
+  "faq_release_a_ios": "Игра Edgelings уже доступна в App Store для iPhone и iPad. Скоро она появится в Google Play для телефонов и планшетов на Android. А ещё первые 5 уровней можно пройти в браузере.",
+  "faq_release_a_all": "Игра Edgelings уже доступна в App Store и Google Play. А ещё первые 5 уровней можно пройти в браузере.",
+  "press_release_v_ios": "Уже в App Store. Скоро в Google Play",
+  "press_release_v_all": "Уже в App Store и Google Play",
+  "get_soon_ios": "Уже в App Store. Скоро в Google Play.",
+  "get_demo_live": "Или <a href=\"{base}/#play\">пройдите первые 5 уровней в браузере</a>."
 }

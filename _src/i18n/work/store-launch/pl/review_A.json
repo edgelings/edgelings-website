@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural. \"Już dostępne\" uses the neuter agreement of Edgelings (APP_GLOSSARY), undeclined device names as in the live text."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, matches the live wording and \"Za darmo\"."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Complete, neuter agreement as in other FAQ answers, \"trafi do\" reused from the live text, impersonal \"Można\"."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct and complete, reuses the live last sentence."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Fine for the fact table, no full stop, \"Wkrótce w\" reused from the live value."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, same wording as the press value with full stop."
+ }
+}

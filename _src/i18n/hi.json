@@ -257,5 +257,13 @@
   "dm_first": "पहले {n} लेवल खेलें",
   "dm_level": "लेवल {n} खेलें",
   "dm_again": "फिर से खेलें",
-  "dm_get": "पूरा गेम पाएँ"
+  "dm_get": "पूरा गेम पाएँ",
+  "band_p_ios": "अब iPhone और iPad पर उपलब्ध। जल्द ही Android पर। खेलना मुफ़्त।",
+  "band_p_all": "अब iPhone, iPad और Android पर उपलब्ध। खेलना मुफ़्त।",
+  "faq_release_a_ios": "Edgelings अब iPhone और iPad के लिए App Store पर उपलब्ध है। Android फ़ोन और टैबलेट के लिए यह जल्द ही Google Play पर आ रहा है। पहले 5 लेवल आपके ब्राउज़र में भी खेले जा सकते हैं।",
+  "faq_release_a_all": "Edgelings अब App Store और Google Play पर उपलब्ध है। पहले 5 लेवल आपके ब्राउज़र में भी खेले जा सकते हैं।",
+  "press_release_v_ios": "अब App Store पर उपलब्ध। जल्द ही Google Play पर",
+  "press_release_v_all": "अब App Store और Google Play पर उपलब्ध",
+  "get_soon_ios": "अब App Store पर उपलब्ध। जल्द ही Google Play पर।",
+  "get_demo_live": "या <a href=\"{base}/#play\">पहले 5 लेवल अपने ब्राउज़र में खेलें</a>।"
 }

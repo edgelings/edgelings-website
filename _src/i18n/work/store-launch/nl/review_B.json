@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Nu beschikbaar is the usual Dutch store phrase, reuses Binnenkort op and Gratis te spelen."
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct."
+ },
+ "faq_release_a_ios": {
+  "ok": false,
+  "proposed": "Edgelings is nu beschikbaar in de App Store voor iPhone en iPad. Binnenkort komt de game ook op Google Play voor Android-telefoons en -tablets. Daarnaast kunt u de eerste 5 levels in uw browser spelen.",
+  "why": "Minor: use the live press kit term Android-telefoons en -tablets (press_platforms_v) for consistency. Rest natural, u kept, in de App Store / op Google Play correct."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, prepositions as in live text."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Short, mirrors live Binnenkort in de App Store en op Google Play, no full stop."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, full stop kept."
+ }
+}

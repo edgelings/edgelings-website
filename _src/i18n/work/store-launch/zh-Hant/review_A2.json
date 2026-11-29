@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "或者<a href=\"{base}/#play\">先在瀏覽器裡玩前5關</a>。",
+    "why": "Natural, keeps live wording and spacing of the live site"
+  }
+}

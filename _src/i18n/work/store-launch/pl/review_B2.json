@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "Można też <a href=\"{base}/#play\">zagrać w 5 pierwszych poziomów w przeglądarce</a>.",
+    "why": "Można też reads more natural than Lub, impersonal register as live text, link intact"
+  }
+}

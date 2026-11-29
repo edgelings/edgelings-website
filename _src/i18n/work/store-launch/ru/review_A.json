@@ -1,0 +1,30 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "why": "Parallel to the live «Скоро на», «Уже на» is how Russian game sites say out now. Register and old wording kept."
+ },
+ "band_p_all": {
+  "ok": true,
+  "why": "Natural, reuses the live second sentence."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "«Игра Edgelings» as glossary for agreement, «уже доступна» is the usual store phrase, neutral, no added facts."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Correct and natural, «А ещё» fits the new meaning (also, not until then)."
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "why": "Short fact-table style, no final full stop, matches old pattern."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "why": "Correct, no final full stop."
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "why": "Matches press value with full stop, consistent."
+ }
+}

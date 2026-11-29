@@ -1,0 +1,37 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "ดาวน์โหลดได้แล้ว is the usual Thai out now phrase, reuses เร็วๆ นี้บน and เล่นฟรี, no full stops per Thai rule"
+ },
+ "band_p_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, consistent with the _ios version"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, keeps live จะเปิดตัว ... เร็วๆ นี้ pattern, browser sentence natural with ยัง...ด้วย"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, matches _ios wording"
+ },
+ "press_release_v_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, mirrors old press value"
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct"
+ },
+ "get_soon_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, no full stop as in the live Thai text"
+ }
+}

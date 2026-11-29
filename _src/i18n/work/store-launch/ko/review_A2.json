@@ -1,0 +1,7 @@
+{
+  "get_demo_live": {
+    "ok": true,
+    "proposed": "또는 <a href=\"{base}/#play\">브라우저에서 처음 5개 레벨을 플레이해 보세요</a>.",
+    "why": "Natural, keeps live wording"
+  }
+}

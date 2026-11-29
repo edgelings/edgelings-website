@@ -1,0 +1,32 @@
+{
+ "band_p_ios": {
+  "ok": true,
+  "why": "«Уже на» parallels the live «Незабаром на». Fine."
+ },
+ "band_p_all": {
+  "ok": true,
+  "why": "Natural, live second sentence kept."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Natural, «Гра Edgelings» per glossary, в/у alternation correct here (доступна в, з'явиться в)."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Correct and natural."
+ },
+ "press_release_v_ios": {
+  "ok": false,
+  "proposed": "Уже в App Store. Незабаром у Google Play",
+  "why": "Euphony rule: between consonants Ukrainian uses у, not в (Незабаром у Google Play). The live «Незабаром в App Store» was right only because App starts with a vowel."
+ },
+ "press_release_v_all": {
+  "ok": true,
+  "why": "Уже в App Store: vowel before and after, в is correct."
+ },
+ "get_soon_ios": {
+  "ok": false,
+  "proposed": "Уже в App Store. Незабаром у Google Play.",
+  "why": "Same в/у euphony fix as press_release_v_ios."
+ }
+}
