@@ -1,0 +1,21 @@
+# MERGE_LOG pt
+
+- meta_index_title: rejected B. kept 'No iPhone e Android': mirrors English 'On', matches hero_chip, closest to current wording (only Grátis removed), 55 chars.
+- meta_index_desc: accepted translator text, both reviewers ok.
+- hero_chip: accepted translator text, both reviewers ok.
+- fact_free: accepted translator text, both reviewers ok.
+- fact_levels: accepted translator text, both reviewers ok.
+- demo_free: accepted translator text, both reviewers ok.
+- demo_end_p: accepted translator text, both reviewers ok.
+- feat1_h: accepted translator text, both reviewers ok.
+- band_p: accepted translator text, both reviewers ok.
+- faq_free_q: accepted translator text, both reviewers ok.
+- faq_free_a: accepted translator text, both reviewers ok.
+- faq_levels_a: accepted translator text, both reviewers ok.
+- faq_ads_a: accepted translator text, both reviewers ok.
+- press_meta: accepted translator text, both reviewers ok.
+- press_price_v: accepted translator text, both reviewers ok.
+- press_content_v: accepted translator text, both reviewers ok.
+- press_long3: accepted translator text, both reviewers ok.
+- band_p_ios: accepted translator text, both reviewers ok.
+- band_p_all: accepted translator text, both reviewers ok.

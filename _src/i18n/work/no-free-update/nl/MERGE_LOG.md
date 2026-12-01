@@ -1,0 +1,22 @@
+# nl merge log
+
+- meta_index_title: accepted translator text, both reviewers ok.
+- meta_index_desc: accepted translator text, both reviewers ok.
+- hero_chip: accepted translator text, both reviewers ok.
+- fact_free: accepted translator text, both reviewers ok.
+- fact_levels: accepted translator text, both reviewers ok.
+- demo_free: accepted translator text, both reviewers ok.
+- demo_end_p: accepted translator text, both reviewers ok.
+- feat1_h: accepted translator text, both reviewers ok.
+- band_p: accepted translator text, both reviewers ok.
+- faq_free_q: accepted translator text, both reviewers ok.
+- faq_free_a: accepted translator text, both reviewers ok.
+- faq_levels_a: accepted translator text, both reviewers ok.
+- faq_ads_a: accepted B (includes A's fix): last sentence back to the live "Vrijwillig reclame kijken blijft wel mogelijk" since the English is unchanged there, and "Eén keer per 10 levels" placed first reads more natural than a trailing "eens per 10 levels".
+- press_meta: accepted translator text, both reviewers ok.
+- press_price_v: accepted A and B (identical): noun phrase "Downloaden zonder kosten" fits the fact sheet style, a full clause before "met" was ungrammatical.
+- press_content_v: accepted translator text, both reviewers ok.
+- press_long3: accepted translator text, both reviewers ok.
+- band_p_ios: accepted translator text, both reviewers ok.
+- band_p_all: accepted translator text, both reviewers ok.
+- faq_ads_a: A's proposal not used as such, its last-sentence fix is contained in B's accepted version (B differs only in moving the frequency to the front).

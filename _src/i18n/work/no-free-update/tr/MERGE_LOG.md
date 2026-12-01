@@ -1,0 +1,21 @@
+# Merge log: tr
+
+- meta_index_title: kept new.json, both reviewers ok.
+- meta_index_desc: kept new.json, both reviewers ok.
+- hero_chip: kept new.json, both reviewers ok.
+- fact_free: kept new.json, both reviewers ok.
+- fact_levels: kept new.json, both reviewers ok.
+- demo_free: kept new.json, both reviewers ok.
+- demo_end_p: kept new.json, both reviewers ok.
+- feat1_h: kept new.json, both reviewers ok.
+- band_p: kept new.json, both reviewers ok.
+- faq_free_q: kept new.json, both reviewers ok.
+- faq_free_a: kept new.json, both reviewers ok.
+- faq_levels_a: kept new.json, both reviewers ok.
+- faq_ads_a: adapted (B). Took B's order and "gösterilir" (usual verb for ads). Both A and B fixed the double "bir". B's version keeps the frequency clear and reads more naturally. A's proposal not used.
+- press_meta: kept new.json, both reviewers ok.
+- press_price_v: kept new.json, both reviewers ok.
+- press_content_v: kept new.json, both reviewers ok.
+- press_long3: kept new.json, both reviewers ok.
+- band_p_ios: kept new.json, both reviewers ok.
+- band_p_all: kept new.json, both reviewers ok.

@@ -1,18 +1,18 @@
 # Edgelings
 
-> A free casual game for iPhone, iPad and Android. Flick glossy slimes across the table. The closer they stop to the edge, the more they score. Over the edge scores nothing.
+> A casual game for iPhone, iPad and Android. Flick glossy slimes across the table. The closer they stop to the edge, the more they score. Over the edge scores nothing.
 
 Edgelings is a casual mobile game for iPhone, iPad and Android, made by Matej Mesko in Slovenia. Players pull a slime back in a sling and let go. Slimes that stop close to the far edge of the table score the most. A slime that goes over the edge scores nothing. 2 slimes of the same kind merge into a bigger one: Blip, Mossy, Sunny, Pomme and finally King Plum.
 
 ## Key facts
 
-- Price: free, with optional in-app purchases and ads (Remove ads available)
+- Price: no cost to download, with optional in-app purchases and ads (Remove ads takes away the ads between levels)
 - Platforms: iPhone, iPad, Android phones and tablets
-- Levels: 1,200 across 6 tiers (Easy, Medium, Hard, Extra Hard, Ultimate, Crazy)
+- Levels: 3,000 across 6 tiers (Easy, Medium, Hard, Extra Hard, Ultimate, Crazy)
 - Modes: levels, a daily table that is the same for every player, weekly leagues (Bronze, Silver, Gold), rankings
 - Offline: all levels play offline
 - Languages: English, Bahasa Indonesia, Deutsch, Español (ES), Español (LatAm), Français, Hrvatski, Italiano, Nederlands, Polski, Português (PT), Português (BR), Română, Slovenščina, Tiếng Việt, Türkçe, Русский, Українська, हिन्दी, ไทย, 日本語, 한국어, 简体中文, 繁體中文
-- Status: coming soon to the App Store and Google Play
+- Status: out now on the App Store (iPhone, iPad), coming soon to Google Play
 - Developer: Matej Mesko, Slovenia. Contact: info@edgelings.com
 
 ## Pages
@@ -59,9 +59,9 @@ Edgelings is a casual mobile game for iPhone, iPad and Android. You flick glossy
 
 Pull the slime back in the sling and let go. Aim for the gold zone near the edge, which pays 3 times the points. 2 slimes of the same kind merge into a bigger one. When you reach the target, bank your points or risk 1 more shot for a 10% bonus.
 
-### Is Edgelings free?
+### What does Edgelings cost?
 
-Yes. Edgelings is free to download and free to play. It shows ads and offers optional purchases, such as coins, a starter pack and Remove ads. You never need to buy anything to finish a level.
+Edgelings costs nothing to download or to play. It shows ads and offers optional purchases, such as coins, a starter pack and Remove ads. You never need to buy anything to finish a level.
 
 ### Which devices does it run on?
 
@@ -81,7 +81,7 @@ Yes. All levels play offline, so it works on a train or a plane. The daily table
 
 ### How many levels are there?
 
-1,200 levels in 6 tiers: Easy, Medium, Hard, Extra Hard, Ultimate and Crazy. Each tier adds new tricks, such as honey, ice, sand, trampolines, wind and special slimes. More levels arrive from the server without an app update.
+3,000 levels in 6 tiers: Easy, Medium, Hard, Extra Hard, Ultimate and Crazy. Each tier adds new tricks, such as honey, ice, sand, trampolines, wind and special slimes. More levels arrive from the server without an app update.
 
 ### Which slimes are there?
 
@@ -97,7 +97,7 @@ Your daily table results place you in a league: Bronze, Silver or Gold. Every we
 
 ### Are there ads, and can I remove them?
 
-Yes. A small banner shows on menu screens, never during a level. You can also choose to watch an ad for an extra slime or an extra try. Remove ads takes the banner away for good. Ads you choose to watch stay available.
+Yes, but never during a level. A short ad plays between levels, once every 10 levels. You can also choose to watch an ad for an extra slime or an extra try. Remove ads takes away the ads between levels for good. Ads you choose to watch stay available.
 
 ### Is my progress saved if I change phones?
 

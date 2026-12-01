@@ -1,0 +1,21 @@
+# Merge log: hi
+
+- meta_index_title: kept new.json, both reviewers ok.
+- meta_index_desc: kept new.json, both reviewers ok.
+- hero_chip: kept new.json, both reviewers ok.
+- fact_free: kept new.json, both reviewers ok.
+- fact_levels: kept new.json, both reviewers ok.
+- demo_free: kept new.json, both reviewers ok.
+- demo_end_p: kept new.json, both reviewers ok.
+- feat1_h: kept new.json, both reviewers ok.
+- band_p: kept new.json, both reviewers ok.
+- faq_free_q: kept new.json, both reviewers ok.
+- faq_free_a: kept new.json, both reviewers ok.
+- faq_levels_a: kept new.json, both reviewers ok.
+- faq_ads_a: accepted (A). "लेवल के बीच" can be read as "in the middle of a level". "दो लेवल के बीच" means between levels with no ambiguity, which matters for the never-during-a-level promise.
+- press_meta: kept new.json, both reviewers ok.
+- press_price_v: kept new.json, both reviewers ok.
+- press_content_v: kept new.json, both reviewers ok.
+- press_long3: kept new.json, both reviewers ok.
+- band_p_ios: kept new.json, both reviewers ok.
+- band_p_all: kept new.json, both reviewers ok.

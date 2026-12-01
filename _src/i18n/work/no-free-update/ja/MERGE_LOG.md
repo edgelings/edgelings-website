@@ -1,0 +1,21 @@
+# MERGE_LOG ja
+
+- meta_index_title: accepted (translator new.json, both reviewers ok).
+- meta_index_desc: accepted (translator new.json, both reviewers ok).
+- hero_chip: accepted (translator new.json, both reviewers ok).
+- fact_free: accepted (translator new.json, both reviewers ok).
+- fact_levels: accepted (translator new.json, both reviewers ok).
+- demo_free: accepted (translator new.json, both reviewers ok).
+- demo_end_p: accepted (translator new.json, both reviewers ok).
+- feat1_h: accepted (translator new.json, both reviewers ok).
+- band_p: accepted (translator new.json, both reviewers ok).
+- faq_free_q: accepted (translator new.json, both reviewers ok).
+- faq_free_a: accepted (A). A: ダウンロードにもプレイにも makes the cost relation grammatical.
+- faq_levels_a: accepted (translator new.json, both reviewers ok).
+- faq_ads_a: accepted (A). A: レベルとレベルの間 avoids reading 〜の間 as "during a level", Remove ads clearly covers only between-level ads.
+- press_meta: accepted (B). B: ぜひご活用ください keeps the inviting press tone after 自由に was dropped, no cost wording.
+- press_price_v: accepted (translator new.json, both reviewers ok).
+- press_content_v: accepted (translator new.json, both reviewers ok).
+- press_long3: accepted (translator new.json, both reviewers ok).
+- band_p_ios: accepted (translator new.json, both reviewers ok).
+- band_p_all: accepted (translator new.json, both reviewers ok).
