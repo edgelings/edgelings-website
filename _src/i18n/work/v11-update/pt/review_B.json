@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "worlds_lead": {
+  "ok": false,
+  "proposed": "Cada mundo tem a sua dificuldade, do Fácil ao Louco. Passe os níveis necessários para abrir o seguinte.",
+  "why": "'Passe níveis suficientes' sounds stiff"
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches Autarca do Prado"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "partiu-se matches app story. King Plum kept in English per brief and glossary. Note for merge editor: the app 1.1 story strings write the name translated (Rey/Rei Plum). Decide project wide."
+ },
+ "feat1_p": {
+  "ok": false,
+  "proposed": "6 mundos, do Fácil ao Louco. A água corre, a lava mexe-se e o dia dá lugar à noite ao ritmo do seu relógio.",
+  "why": "'o dia passa a noite' is ambiguous (can read as 'the day spends the night')"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "demo_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "dm_first": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_skins_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Obtém-nas correct, Autarca do Prado matches app. King Plum kept in English per brief and glossary. Note for merge editor: the app 1.1 story strings write the name translated (Rey/Rei Plum). Decide project wide."
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ }
+}

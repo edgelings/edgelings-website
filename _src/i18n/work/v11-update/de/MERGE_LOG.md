@@ -1,0 +1,47 @@
+# Merge log de
+
+- fact_worlds: kept translator text, both reviewers ok
+- worlds_h2: kept translator text, both reviewers ok
+- worlds_lead: kept translator text, both reviewers ok
+- world1_h: kept translator text, both reviewers ok
+- world1_t: kept translator text, both reviewers ok
+- world1_p: kept translator text, both reviewers ok
+- world2_h: accepted (reviewer A). both reviewers: Bonbonland echoes app title Bonbonbaron
+- world2_t: kept translator text, both reviewers ok
+- world2_p: kept translator text, both reviewers ok
+- world3_h: kept translator text, both reviewers ok
+- world3_t: kept translator text, both reviewers ok
+- world3_p: kept translator text, both reviewers ok
+- world4_h: kept translator text, both reviewers ok
+- world4_t: kept translator text, both reviewers ok
+- world4_p: kept translator text, both reviewers ok
+- world5_h: kept translator text, both reviewers ok
+- world5_t: kept translator text, both reviewers ok
+- world5_p: kept translator text, both reviewers ok
+- world6_h: kept translator text, both reviewers ok
+- world6_t: kept translator text, both reviewers ok
+- world6_p: kept translator text, both reviewers ok
+- worlds_story: kept translator text, both reviewers ok
+- feat1_p: accepted (reviewer A). both reviewers flag "mit Ihrer Uhr wird aus Tag Nacht" as awkward, took A wording "Tag und Nacht folgen Ihrer Uhr" (shorter than B, same meaning)
+- feat3_p: kept translator text, both reviewers ok
+- feat4_h: kept translator text, both reviewers ok
+- feat4_p: accepted (reviewer A). both reviewers: app button Upgrade is "Verbessern"
+- feat5_h: kept translator text, both reviewers ok
+- feat5_p: kept translator text, both reviewers ok
+- demo_free: kept translator text, both reviewers ok
+- demo_lead: kept translator text, both reviewers ok
+- demo_end_p: kept translator text, both reviewers ok
+- dm_first: kept translator text, both reviewers ok
+- dm_tour: kept translator text, both reviewers ok
+- faq_browser_a: accepted (reviewer A). both reviewers: "je 1 in jeder der" is redundant
+- faq_release_a_ios: kept translator text, both reviewers ok
+- faq_release_a_all: kept translator text, both reviewers ok
+- get_demo_live: kept translator text, both reviewers ok
+- faq_world_q: kept translator text, both reviewers ok
+- faq_world_a: accepted (reviewer A). both reviewers: Upgrade is "verbessern" as in the app
+- faq_skins_q: kept translator text, both reviewers ok
+- faq_skins_a: accepted (reviewer A). both reviewers: app title exactly "Wiesenoberhaupt", app label "Weltbelohnung". King Plum stays English per BRIEF decision
+- faq_code_q: kept translator text, both reviewers ok
+- faq_code_a: kept translator text, both reviewers ok
+
+Verification: valid JSON, all 43 keys in en_new.json order, no dashes, semicolons or exclamation marks, brand names, King Plum, HTML and placeholders exact, fact_ and dm_ keys within length. No errors.

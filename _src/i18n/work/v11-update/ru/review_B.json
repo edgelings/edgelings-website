@@ -1,0 +1,181 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Лужайка",
+  "why": "App title \"Мэр лужайки\" names the Meadow лужайка, use that word"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "Сладости is natural, title Конфетный барон does not force a noun, keep"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "Космос natural, Звёздный адмирал fits"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "King Plum kept in English per brief (app story says король Плам), ok"
+ },
+ "feat1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "36 построек в каждом мире, от домиков до лавок и садов. Улучшайте их, собирайте сердца, получайте награды.",
+  "why": "App says сердца (\"Награда за {n} сердец\"), not сердечки"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Настоящая игра прямо в браузере. Пройдите 10 уровней на Лужайке, а потом загляните в остальные 5 миров.",
+  "why": "World name as in app title (лужайка)"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Пройдите {n} уровней на Лужайке",
+  "why": "World name as in app title (лужайка)"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Да, 15 уровней: 10 на Лужайке и по 1 в каждом из остальных 5 миров. Откройте <a href=\"{base}/#play\">демоверсию</a> на этой странице. Полная игра со всеми уровнями, своим миром, столом дня и лигами доступна в приложении для телефона.",
+  "why": "World name as in app title (лужайка)"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "В каждом мире на карте есть места для строительства. Выбирайте из 36 построек, а затем улучшайте каждую в 3 этапа. Готовые постройки приносят сердца. Сердца открывают сетки, прицелы, главу истории, скин мира и титул для рейтинга.",
+  "why": "App word for hearts is сердца"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Скины меняют внешний вид ваших слаймов во время игры. Их можно получить в магазине, в награду за миры, а когда найдены все 6 частей короны, ещё и корону King Plum. У каждого мира есть и свой титул, например «Мэр лужайки». Он отображается рядом с вашим именем в рейтинге.",
+  "why": "Title must match the app exactly: «Мэр лужайки», not «Мэр Луга»"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ }
+}

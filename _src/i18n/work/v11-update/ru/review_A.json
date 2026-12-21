@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Лужайка",
+  "why": "App title is «Мэр лужайки»: world name follows the title"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_h": {
+  "ok": false,
+  "proposed": "Конфеты",
+  "why": "App title is «Конфетный барон»: Конфеты matches it"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK. King Plum kept in English per brief, app story says король Плам: merge editor may note"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "36 построек в каждом мире, от домиков до лавок и садов. Улучшайте их, собирайте сердца, получайте награды.",
+  "why": "App says сердца (Награда за {n} сердец), not сердечки"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Настоящая игра прямо в браузере. Пройдите 10 уровней на Лужайке, а потом загляните в остальные 5 миров.",
+  "why": "World name Лужайка as in app title"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Пройдите {n} уровней на Лужайке",
+  "why": "World name Лужайка as in app title"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Да, 15 уровней: 10 на Лужайке и по 1 в каждом из остальных 5 миров. Откройте <a href=\"{base}/#play\">демоверсию</a> на этой странице. Полная игра со всеми уровнями, своим миром, столом дня и лигами доступна в приложении для телефона.",
+  "why": "World name Лужайка as in app title"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "В каждом мире на карте есть места для строительства. Выбирайте из 36 построек, а затем улучшайте каждую в 3 этапа. Готовые постройки приносят сердца. Сердца открывают сетки, прицелы, главу истории, скин мира и титул для рейтинга.",
+  "why": "App term сердца, not сердечки"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Скины меняют внешний вид ваших слаймов во время игры. Их можно получить в магазине, в награду за миры, а когда найдены все 6 частей короны, ещё и корону King Plum. У каждого мира есть и свой титул, например «Мэр лужайки». Он отображается рядом с вашим именем в рейтинге.",
+  "why": "App title is «Мэр лужайки», not «Мэр Луга»"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Pré",
+  "why": "app names this world 'pré' (title 'Maire du Pré', story 'dans le pré')"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "matches English and app terms. King Plum kept in English per BRIEF slime-name rule, although the app story says 'roi Plum': merge editor to decide"
+ },
+ "feat1_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat4_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat5_p": {
+  "ok": false,
+  "proposed": "Envoyez la table du jour à un proche. Qui s'arrêtera le plus près du bord ?",
+  "why": "singular as in English and gender neutral, as the app's share texts avoid gendered nouns"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Le vrai jeu, dans votre navigateur. Jouez à 10 niveaux dans le Pré, puis visitez les 5 autres mondes.",
+  "why": "world name as in the app ('Maire du Pré')"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Jouer à {n} niveaux dans le Pré",
+  "why": "world name as in the app, also shorter"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Oui, à 15 niveaux : 10 dans le Pré, puis 1 dans chacun des 5 autres mondes. Ouvrez la <a href=\"{base}/#play\">démo jouable</a> sur cette page. Le jeu complet, avec tous les niveaux, votre propre monde, la table du jour et les ligues, se trouve dans l'app pour téléphone.",
+  "why": "world name as in the app"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Les skins changent l'apparence de vos slimes pendant la partie. Vous les obtenez dans la Boutique, comme récompenses de monde et, une fois les 6 morceaux de couronne retrouvés, sous la forme de la couronne de King Plum. Chaque monde a aussi un titre, comme « Maire du Pré ». Il s'affiche à côté de votre nom dans le classement.",
+  "why": "app title is exactly 'Maire du Pré'. King Plum kept in English per BRIEF slime-name rule, although the app story says 'roi Plum': merge editor to decide"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "matches English and app terms"
+ }
+}

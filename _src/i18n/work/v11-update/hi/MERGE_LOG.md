@@ -1,0 +1,45 @@
+# Merge log hi
+
+- fact_worlds: kept translator text, both reviewers ok
+- worlds_h2: kept translator text, both reviewers ok
+- worlds_lead: kept translator text, both reviewers ok
+- world1_h: kept translator text, both reviewers ok
+- world1_t: kept translator text, both reviewers ok
+- world1_p: kept translator text, both reviewers ok
+- world2_h: kept translator text, both reviewers ok
+- world2_t: kept translator text, both reviewers ok
+- world2_p: kept translator text, both reviewers ok
+- world3_h: kept translator text, both reviewers ok
+- world3_t: kept translator text, both reviewers ok
+- world3_p: kept translator text, both reviewers ok
+- world4_h: kept translator text, both reviewers ok
+- world4_t: kept translator text, both reviewers ok
+- world4_p: kept translator text, both reviewers ok
+- world5_h: kept translator text, both reviewers ok
+- world5_t: kept translator text, both reviewers ok
+- world5_p: kept translator text, both reviewers ok
+- world6_h: kept translator text, both reviewers ok
+- world6_t: kept translator text, both reviewers ok
+- world6_p: kept translator text, both reviewers ok
+- worlds_story: kept translator text, both reviewers ok
+- feat1_p: kept translator text, both reviewers ok
+- feat3_p: accepted reviewer A. both reviewers identical: app term उपाधि for title (feminine agreement ऐसी)
+- feat4_h: kept translator text, both reviewers ok
+- feat4_p: accepted reviewer A. both reviewers identical: app term दिल for hearts
+- feat5_h: kept translator text, both reviewers ok
+- feat5_p: kept translator text, both reviewers ok
+- demo_free: kept translator text, both reviewers ok
+- demo_lead: kept translator text, both reviewers ok
+- demo_end_p: kept translator text, both reviewers ok
+- dm_first: kept translator text, both reviewers ok
+- dm_tour: kept translator text, both reviewers ok
+- faq_browser_a: kept translator text, both reviewers ok
+- faq_release_a_ios: kept translator text, both reviewers ok
+- faq_release_a_all: kept translator text, both reviewers ok
+- get_demo_live: kept translator text, both reviewers ok
+- faq_world_q: kept translator text, both reviewers ok
+- faq_world_a: accepted reviewer A. both use दिल and उपाधि. A keeps plural verb अनलॉक होते हैं, correct for a list of several items. B singular होती है rejected
+- faq_skins_q: accepted reviewer A. both use उपाधि. A plural उपाधियाँ matches the English plural "titles". B singular rejected
+- faq_skins_a: accepted reviewer A. both reviewers identical: exact app title मैदान के मेयर, feminine दिखती. King Plum kept in English per brief decision (app story uses राजा प्लम, not adopted)
+- faq_code_q: kept translator text, both reviewers ok
+- faq_code_a: kept translator text, both reviewers ok

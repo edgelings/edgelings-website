@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "worlds_story": {
+  "ok": false,
+  "proposed": "Krona sluzka King Plum je padla čez rob in se razbila na 6 koščkov. V vsakem svetu poiščite po 1.",
+  "why": "app story: \"na 6 koščkov\""
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Prava igra kar v vašem brskalniku. Igrajte 10 stopenj na travniku, nato pa obiščite ostalih 5 svetov.",
+  "why": "lowercase as in the app (title \"Župan travnika\", story line), world name is a common noun in running text"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Igraj {n} stopenj na travniku",
+  "why": "lowercase as in the app (title \"Župan travnika\", story line), world name is a common noun in running text"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Da, 15 stopenj: 10 na travniku, nato po 1 v vsakem od ostalih 5 svetov. Na tej strani odprite <a href=\"{base}/#play\">demo različico za igranje</a>. Celotna igra z vsemi stopnjami, lastnim svetom, dnevno mizo in ligami je v aplikaciji za telefon.",
+  "why": "lowercase as in the app (title \"Župan travnika\", story line), world name is a common noun in running text"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Preobleke spremenijo videz vaših sluzkov med igro. Dobite jih v trgovini, kot nagrade svetov, ko pa najdete vseh 6 koščkov krone, tudi kot krono sluzka King Plum. Vsak svet ima tudi svoj naziv, na primer Župan travnika. Prikaže se ob vašem imenu na lestvicah.",
+  "why": "app title is \"Župan travnika\", app says \"koščkov\""
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Đồng Cỏ",
+  "why": "app title Thị trưởng Đồng Cỏ writes the world as Đồng Cỏ (proper name, capitalised)"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world2_h": {
+  "ok": false,
+  "proposed": "Kẹo Ngọt",
+  "why": "match app title Nam tước Kẹo Ngọt capitalisation"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world3_h": {
+  "ok": false,
+  "proposed": "Rừng Xanh",
+  "why": "app title Thủ lĩnh Rừng Xanh uses Rừng Xanh, not Rừng rậm"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world4_h": {
+  "ok": false,
+  "proposed": "Băng",
+  "why": "app title Thuyền trưởng Băng names the world Băng"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world5_h": {
+  "ok": false,
+  "proposed": "Dung Nham",
+  "why": "match app title Chúa tể Dung Nham capitalisation"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world6_h": {
+  "ok": false,
+  "proposed": "Vũ Trụ",
+  "why": "Vũ trụ is the natural word for Space (Vì Sao from Star Admiral reads as stars, not a place); capitalised like the other world names"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "King Plum kept per BRIEF slime-name rule; note app story uses 'Vua Plum', merge editor to decide"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok, cuộn trào is a slightly livelier 'moves' but fine"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Game thật, ngay trên trình duyệt. Chơi 10 màn ở Đồng Cỏ, rồi ghé thăm 5 thế giới còn lại.",
+  "why": "world name as in app title (Đồng Cỏ)"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Chơi {n} màn ở Đồng Cỏ",
+  "why": "world name as in app title (Đồng Cỏ)"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Có, 15 màn: 10 màn ở Đồng Cỏ, rồi 1 màn ở mỗi thế giới trong 5 thế giới còn lại. Hãy mở <a href=\"{base}/#play\">bản demo chơi được</a> trên trang này. Bản đầy đủ với tất cả các màn, thế giới riêng của bạn, bàn hằng ngày và các hạng đấu có trong ứng dụng điện thoại.",
+  "why": "world name as in app title (Đồng Cỏ)"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Trang phục thay đổi diện mạo của slime khi bạn chơi. Bạn nhận trang phục trong “Cửa hàng”, làm phần thưởng của các thế giới, và khi tìm đủ 6 mảnh vương miện, bạn nhận vương miện của King Plum. Mỗi thế giới còn có một danh hiệu, ví dụ Thị trưởng Đồng Cỏ. Danh hiệu hiển thị bên cạnh tên bạn trên bảng xếp hạng.",
+  "why": "title must be exactly the app's Thị trưởng Đồng Cỏ (capital C). King Plum kept per BRIEF slime-name rule; note app story uses 'Vua Plum', merge editor to decide"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "matches English and app terms"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Đổi mã and Khôi phục giao dịch mua match app"
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "草地",
+  "why": "App names this world 草地 (草地市长, story line 落在草地上)"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "King Plum kept in Latin per brief, although the app story uses 李子国王"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "真正的游戏，直接在浏览器里玩。先在草地玩 10 关，再去看看其余 5 个世界。",
+  "why": "World name 草地 as in app"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "在草地试玩 {n} 关",
+  "why": "World name 草地 as in app"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "可以，能玩 15 关：先在草地玩 10 关，再在其余 5 个世界各玩 1 关。打开本页面上的<a href=\"{base}/#play\">试玩 Demo</a> 即可。包含全部关卡、专属世界、每日一桌和联赛的完整版游戏，请在手机应用中体验。",
+  "why": "World name 草地 as in app"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "每个世界的地图上都有可以建造的位置。从 36 件物品中选择，再将每件分 3 步升级。建好的物品会带来爱心。爱心可以解锁安全网、瞄准辅助、1 章故事、世界皮肤，以及排行榜称号。",
+  "why": "App 1.1 term for net is 安全网 (1 张安全网, 额外安全网)"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "皮肤可以改变史莱姆在游戏中的外观。您可以在商店获得，也可以作为世界奖励获得。找齐全部 6 块王冠碎片后，还能获得 King Plum 的王冠皮肤。每个世界还有一个称号，例如“草地市长”。称号会显示在排行榜中您的昵称旁边。",
+  "why": "App title is 草地市长, not 草原镇长"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ }
+}

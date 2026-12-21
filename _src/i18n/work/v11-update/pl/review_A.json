@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "demo_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "dm_first": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "dm_tour": {
+  "ok": false,
+  "proposed": "a potem 5 kolejnych światów",
+  "why": "Shorter for the small canvas, still reads naturally after line 1."
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "faq_world_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Skórki zmieniają wygląd glutków podczas gry. Można je zdobyć w sklepie, jako nagrody za światy, a po odnalezieniu wszystkich 6 kawałków korony także jako koronę glutka King Plum. Każdy świat ma też swój tytuł, na przykład Burmistrz łąki. Jest on widoczny przy nazwie gracza w rankingu.",
+  "why": "Title must match app exactly (Burmistrz łąki). Crown pieces: app and worlds_story use kawałków, not części."
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Matches English, app terms and live wording."
+ }
+}

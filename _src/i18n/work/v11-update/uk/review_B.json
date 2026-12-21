@@ -1,0 +1,182 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Галявина",
+  "why": "App title \"Мер галявини\" and story (\"на галявину\") name the Meadow галявина"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "Солодощі natural, keep"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "Космос natural"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_story": {
+  "ok": false,
+  "proposed": "Корона King Plum упала за край і розбилася на 6 уламків. Знайдіть по 1 у кожному світі.",
+  "why": "App story and \"Усі 6 уламків корони\" use уламки, not частини"
+ },
+ "feat1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "36 споруд у кожному світі, від будиночків до магазинчиків і садів. Покращуйте їх, збирайте серця, отримуйте нагороди.",
+  "why": "App says серця (\"Нагорода за {n} сердець\"), not сердечка"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Справжня гра у вашому браузері. Пройдіть 10 рівнів на Галявині, а потім завітайте в інші 5 світів.",
+  "why": "World name as in app (галявина)"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Грати {n} рівнів на Галявині",
+  "why": "World name as in app (галявина)"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Так, 15 рівнів: 10 на Галявині і по 1 у кожному з інших 5 світів. Відкрийте <a href=\"{base}/#play\">ігрове демо</a> на цій сторінці. Повна гра з усіма рівнями, власним світом, столом дня і лігами доступна в застосунку для телефона.",
+  "why": "World name as in app (галявина)"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "У кожному світі на карті є місця для будівництва. Виберіть одну з 36 споруд, а потім покращте кожну у 3 етапи. Збудовані споруди дають серця. Серця відкривають сітки, приціли, розділ історії, скін світу і титул для рейтингу.",
+  "why": "App word for hearts is серця"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Скіни змінюють вигляд ваших слаймів під час гри. Їх можна отримати в Крамниці, як нагороди за світи, а коли знайдено всі 6 уламків корони, ще й корону King Plum. Кожен світ також має свій титул, наприклад Мер галявини. Він показується поруч із вашим ім'ям у рейтингу.",
+  "why": "Title exactly as app: Мер галявини (not Мер Лугу), crown pieces are уламки in the app"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ }
+}

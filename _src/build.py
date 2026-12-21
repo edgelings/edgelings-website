@@ -32,7 +32,7 @@ LANGS = [
 OG_LOCALE = {'en': 'en_GB', 'id': 'id_ID', 'de': 'de_DE', 'es': 'es_ES', 'es-419': 'es_MX', 'fr': 'fr_FR', 'hr': 'hr_HR', 'it': 'it_IT', 'nl': 'nl_NL', 'pl': 'pl_PL',
              'pt': 'pt_PT', 'pt-BR': 'pt_BR', 'ro': 'ro_RO', 'sl': 'sl_SI', 'vi': 'vi_VN', 'tr': 'tr_TR', 'ru': 'ru_RU', 'uk': 'uk_UA', 'hi': 'hi_IN', 'th': 'th_TH',
              'ja': 'ja_JP', 'ko': 'ko_KR', 'zh-Hans': 'zh_CN', 'zh-Hant': 'zh_TW'}
-FAQ_IDS = ['what', 'how', 'free', 'devices', 'release', 'browser', 'offline', 'levels', 'slimes', 'daily', 'leagues', 'ads', 'phone', 'restore', 'kids', 'data', 'delete', 'who']
+FAQ_IDS = ['what', 'how', 'free', 'devices', 'release', 'browser', 'offline', 'levels', 'slimes', 'world', 'skins', 'daily', 'leagues', 'ads', 'phone', 'restore', 'code', 'kids', 'data', 'delete', 'who']
 # file, title key, description key, nav key, translated
 PAGES = [
     ('index.html', 'meta_index_title', 'meta_index_desc', 'home', True),
@@ -126,7 +126,7 @@ def fill(code, tpl):
     tpl = (tpl.replace('{{BADGES_HERO}}', badges(code, 'hero')).replace('{{BADGES_DEMO}}', badges(code, 'demo'))
            .replace('{{BADGES_BAND}}', badges(code, 'band')).replace('{{BADGES}}', badges(code, 'page'))
            .replace('{{QR}}', qr(code)).replace('{{FAQ}}', faq_html(code)).replace('{{STORES_JSON}}', json.dumps(STORES))
-           .replace('{{LANG}}', code).replace('{{base}}', base_of(code)))
+           .replace('{{SHOTS}}', '/media/shots/' + code.lower()).replace('{{LANG}}', code).replace('{{base}}', base_of(code)))
     tpl = re.sub(r'\{\{PTS:(\d+)\}\}', lambda m: t(code, 'slime_points').replace('{n}', m.group(1)), tpl)
     return re.sub(r'\{\{([a-z0-9_]+)\}\}', lambda m: t(code, m.group(1)), tpl)
 
@@ -145,7 +145,7 @@ def jsonld(code, file, desc):
                 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'},
                 'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'},
                 'trailer': {'@type': 'VideoObject', 'name': 'Edgelings trailer', 'description': 'Gameplay trailer of Edgelings.', 'thumbnailUrl': SITE + '/media/trailer.webp',
-                            'contentUrl': SITE + '/media/trailer.mp4', 'uploadDate': '2026-11-19T12:00:00+01:00', 'duration': 'PT36S'}}
+                            'contentUrl': SITE + '/media/trailer.mp4', 'uploadDate': '2026-12-21T12:00:00+01:00', 'duration': 'PT44S'}}
         same = [u for u in STORES.values() if u]
         if same:
             game['sameAs'] = same
@@ -333,6 +333,7 @@ def build():
     # Press kit zip: logo, icon, key art, screenshots, trailer and slime renders.
     with zipfile.ZipFile(ROOT / 'media' / 'edgelings-press-kit.zip', 'w', zipfile.ZIP_DEFLATED) as z:
         for p in ['img/logo.webp', 'img/icon-512.png', 'og-image.png', 'media/trailer.mp4'] + [f'media/{n}.webp' for n in ('shot-edge', 'shot-merge', 'shot-honey', 'shot-ice', 'shot-king', 'shot-complete', 'shot-demo')] \
+                + [f'media/shots/en/{n}.webp' for n in ('1-home', '2-play-meadow', '3-map', '4-play-candy', '5-skins', '6-play-space')] + [f'media/world{i}.webp' for i in range(6)] \
                 + [f'img/{n}.webp' for n in ('slime1', 'slime2', 'slime3', 'slime4', 'slime5', 'mag', 'ghost', 'heavy', 'boom', 'myst')]:
             if (ROOT / p).exists():
                 z.write(ROOT / p, 'edgelings-press-kit/' + p.split('/')[-1])

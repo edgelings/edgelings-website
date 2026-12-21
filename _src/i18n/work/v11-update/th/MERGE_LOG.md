@@ -1,0 +1,45 @@
+# Merge log th
+
+- fact_worlds: kept translator text, both reviewers ok
+- worlds_h2: kept translator text, both reviewers ok
+- worlds_lead: kept translator text, both reviewers ok
+- world1_h: kept translator text, both reviewers ok
+- world1_t: kept translator text, both reviewers ok
+- world1_p: kept translator text, both reviewers ok
+- world2_h: accepted reviewer A. both reviewers: app title บารอนลูกกวาด names the world ลูกกวาด
+- world2_t: kept translator text, both reviewers ok
+- world2_p: kept translator text, both reviewers ok
+- world3_h: kept translator text, both reviewers ok
+- world3_t: kept translator text, both reviewers ok
+- world3_p: kept translator text, both reviewers ok
+- world4_h: kept translator text, both reviewers ok
+- world4_t: kept translator text, both reviewers ok
+- world4_p: kept translator text, both reviewers ok
+- world5_h: kept translator text, both reviewers ok
+- world5_t: kept translator text, both reviewers ok
+- world5_p: kept translator text, both reviewers ok
+- world6_h: kept translator text, both reviewers ok
+- world6_t: kept translator text, both reviewers ok
+- world6_p: kept translator text, both reviewers ok
+- worlds_story: kept translator text, both reviewers ok
+- feat1_p: kept translator text, both reviewers ok
+- feat3_p: kept translator text, both reviewers ok
+- feat4_h: kept translator text, both reviewers ok
+- feat4_p: accepted reviewer B. both add classifier 36 แบบ. B also drops ร้านเล็กๆ (adds "small") for ร้านรวง and uses บ้านเรือน, faithful and avoids in-app label ร้านค้า
+- feat5_h: kept translator text, both reviewers ok
+- feat5_p: kept translator text, both reviewers ok
+- demo_free: kept translator text, both reviewers ok
+- demo_lead: kept translator text, both reviewers ok
+- demo_end_p: kept translator text, both reviewers ok
+- dm_first: kept translator text, both reviewers ok
+- dm_tour: kept translator text, both reviewers ok
+- faq_browser_a: kept translator text, both reviewers ok
+- faq_release_a_ios: kept translator text, both reviewers ok
+- faq_release_a_all: kept translator text, both reviewers ok
+- get_demo_live: kept translator text, both reviewers ok
+- faq_world_q: kept translator text, both reviewers ok
+- faq_world_a: accepted reviewer A. both reviewers identical: classifier after 36 (36 แบบ)
+- faq_skins_q: kept translator text, both reviewers ok
+- faq_skins_a: accepted reviewer A. both reviewers identical: exact app title นายกทุ่งหญ้า. King Plum kept in English per brief decision (app story uses ราชาพลัม, not adopted)
+- faq_code_q: kept translator text, both reviewers ok
+- faq_code_a: kept translator text, both reviewers ok

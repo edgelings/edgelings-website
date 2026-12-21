@@ -1,0 +1,178 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_p": {
+  "ok": false,
+  "proposed": "Erba morbida e uno stagno tranquillo. Qui si impara a lanciare.",
+  "why": "'impara' reads as 3rd person statement, impersonal form is natural and register safe"
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "matches English and app terms. King Plum kept in English per BRIEF slime-name rule, although the app story says 'Re Plum': merge editor to decide"
+ },
+ "feat1_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat4_h": {
+  "ok": false,
+  "proposed": "Costruire il proprio mondo",
+  "why": "feature headings use infinitive or noun as the live headings ('Fondere e crescere'), formal imperative sounds stiff as a heading"
+ },
+ "feat4_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat5_h": {
+  "ok": false,
+  "proposed": "Sfide tra amici",
+  "why": "noun heading like the live ones, closer to 'Challenge a friend'"
+ },
+ "feat5_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_lead": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "dm_first": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_skins_a": {
+  "ok": true,
+  "why": "matches English and app terms. King Plum kept in English per BRIEF slime-name rule, although the app story says 'Re Plum': merge editor to decide"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_code_a": {
+  "ok": false,
+  "proposed": "Apra il Negozio e tocchi “Riscatta un codice”, accanto a “Ripristina acquisti”. Il codice si inserisce su App Store o Google Play. L'oggetto compare poi nel gioco.",
+  "why": "app button is exactly 'Riscatta un codice'"
+ }
+}

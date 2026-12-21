@@ -1,0 +1,180 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_h": {
+  "ok": false,
+  "proposed": "Bonbonland",
+  "why": "App title is Bonbonbaron, world name should follow it"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "King Plum kept in English per BRIEF slime rule. Note for merge: app 1.1 story says König Plum."
+ },
+ "feat1_p": {
+  "ok": false,
+  "proposed": "6 Welten, von Leicht bis Verrückt. Wasser fließt, Lava bewegt sich, und Tag und Nacht richten sich nach Ihrer Uhr.",
+  "why": "'mit Ihrer Uhr wird aus Tag Nacht' reads awkwardly"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "36 Objekte pro Welt, von Häusern bis zu Läden und Gärten. Verbessern Sie sie, sammeln Sie Herzen und gewinnen Sie Belohnungen.",
+  "why": "App button is 'Verbessern', match it for upgrade"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_lead": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_first": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Ja, 15 Level: 10 auf der Wiese, dann je 1 in den anderen 5 Welten. Öffnen Sie die <a href=\"{base}/#play\">spielbare Demo</a> auf dieser Seite. Das komplette Spiel mit allen Leveln, Ihrer eigenen Welt, dem Tagestisch und den Ligen gibt es in der App fürs Handy.",
+  "why": "'je 1 in jeder der' is redundant"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "Jede Welt hat auf ihrer Karte Plätze, an denen Sie bauen können. Wählen Sie aus 36 Objekten und verbessern Sie jedes in 3 Stufen. Gebaute Objekte bringen Herzen. Herzen schalten Netze, Zielhilfen, ein Kapitel der Geschichte, einen Welt-Skin und einen Titel für die Rangliste frei.",
+  "why": "Upgrade = app 'Verbessern'"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Skins verändern, wie Ihre Slimes beim Spielen aussehen. Sie erhalten sie im Shop, als Weltbelohnung und, sobald alle 6 Kronenteile gefunden sind, als Krone von King Plum. Jede Welt hat außerdem einen Titel, zum Beispiel „Wiesenoberhaupt“. Er steht in der Rangliste neben Ihrem Namen.",
+  "why": "App title is 'Wiesenoberhaupt', app reward term 'Weltbelohnung'"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ }
+}

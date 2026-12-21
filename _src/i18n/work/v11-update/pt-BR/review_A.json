@@ -1,0 +1,178 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world1_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "King Plum kept in English per BRIEF slime rule, but the app story says Rey/Rei Plum: merge editor to confirm."
+ },
+ "feat1_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat4_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat5_p": {
+  "ok": false,
+  "proposed": "Envie a mesa de hoje para quem quiser. Veja quem para mais perto da borda.",
+  "why": "Vejam (plural) breaks the você singular register."
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "demo_lead": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "dm_first": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "Cada mundo tem lugares no mapa onde você pode construir. Escolha entre 36 itens e melhore cada um em 3 etapas. O que você constrói dá corações. Os corações desbloqueiam redes, ajudas de mira, um capítulo da história, uma skin do mundo e um título para o ranking.",
+  "why": "pontos is ambiguous with score points."
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "As skins mudam a aparência dos seus slimes enquanto você joga. Você ganha skins na loja, como prêmios dos mundos e, quando encontra os 6 pedaços da coroa, ganha a coroa de King Plum. Cada mundo também tem um título, como Prefeito do Prado. Ele aparece ao lado do seu nome no ranking.",
+  "why": "Clearer that the crown is the reward. King Plum kept in English per BRIEF slime rule, but the app story says Rey/Rei Plum: merge editor to confirm."
+ },
+ "faq_code_q": {
+  "ok": false,
+  "proposed": "Tenho um código promocional. Onde digito o código?",
+  "why": "Onde eu digito? lacks an object and reads unfinished."
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ }
+}

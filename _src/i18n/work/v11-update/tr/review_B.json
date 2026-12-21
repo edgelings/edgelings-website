@@ -1,0 +1,175 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "Orman matches app title Orman Lideri"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "Phrased with King Plum as subject to avoid suffix on slime name (glossary rule), meaning kept, ok"
+ },
+ "feat1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_lead": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_first": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Kostümler, oynarken jölelerinizin görünüşünü değiştirir. Onları \"Market\" bölümünde, dünya ödülü olarak ve 6 taç parçasının tamamı bulununca King Plum tacı olarak kazanırsınız. Her dünyanın ayrıca bir unvanı vardır, örneğin \"Çayır Başkanı\". Unvan, sıralamada adınızın yanında görünür.",
+  "why": "Title must match the app: \"Çayır Başkanı\", not \"Çayır Muhtarı\""
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ }
+}

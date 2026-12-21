@@ -1,0 +1,181 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Prado",
+  "why": "App title Alcalde del Prado names the world Prado."
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "King Plum kept in English per BRIEF slime rule, but the app story says Rey/Rei Plum: merge editor to confirm."
+ },
+ "feat1_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat4_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "feat5_p": {
+  "ok": false,
+  "proposed": "Envíe la mesa de hoy a quien quiera. Descubra quién se detiene más cerca del borde.",
+  "why": "Vean (ustedes) breaks the usted register."
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "El juego real, en su navegador. Juegue 10 niveles en el Prado y después visite los otros 5 mundos.",
+  "why": "World name Prado as in the app."
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Jugar {n} niveles en el Prado",
+  "why": "World name Prado as in the app."
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Sí, 15 niveles: 10 en el Prado y después 1 en cada uno de los otros 5 mundos. Abra la <a href=\"{base}/#play\">demo jugable</a> en esta página. El juego completo, con todos los niveles, su propio mundo, la mesa diaria y las ligas, está en la app para celular.",
+  "why": "World name Prado as in the app."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_world_a": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Los aspectos cambian cómo se ven sus slimes mientras juega. Los obtiene en la tienda, como premios de cada mundo y, cuando encuentra los 6 pedazos de la corona, como la corona de King Plum. Cada mundo también tiene un título, como Alcalde del Prado. Aparece junto a su nombre en el ranking.",
+  "why": "Exact app title Alcalde del Prado. King Plum kept in English per BRIEF slime rule, but the app story says Rey/Rei Plum: merge editor to confirm."
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "Matches English and app terms."
+ },
+ "faq_code_a": {
+  "ok": false,
+  "proposed": "Abra la Tienda y toque \"Canjear código\", junto a \"Restaurar compras\". El código se ingresa en el App Store o en Google Play. Después, el artículo aparece en el juego.",
+  "why": "GLOSSARY_WEB: button names quoted in running text."
+ }
+}

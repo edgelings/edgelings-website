@@ -1,0 +1,177 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "matches English and app terms. King Plum kept in English per BRIEF slime-name rule, although the app story says 'Koning Plum': merge editor to decide"
+ },
+ "feat1_p": {
+  "ok": false,
+  "proposed": "6 werelden, van Makkelijk tot Waanzinnig. Water stroomt, lava beweegt en dag en nacht volgen uw klok.",
+  "why": "original reads awkwardly, this is natural Dutch"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat4_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat5_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_lead": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "dm_first": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Skins veranderen hoe uw slijmpjes eruitzien tijdens het spelen. U krijgt ze in de winkel, als wereldbeloning en, zodra alle 6 kroonstukken gevonden zijn, als de kroon van King Plum. Elke wereld heeft ook een titel, zoals \"Weideburgemeester\". Die staat in de ranglijst naast uw naam.",
+  "why": "app title is exactly 'Weideburgemeester', app label 'Wereldbeloning', web glossary puts app labels in straight double quotes. King Plum kept in English per BRIEF slime-name rule, although the app story says 'Koning Plum': merge editor to decide"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_code_a": {
+  "ok": false,
+  "proposed": "Open de winkel en tik op \"Code inwisselen\", naast \"Aankopen herstellen\". U voert de code in via de App Store of Google Play. Daarna verschijnt het item in de game.",
+  "why": "web glossary: app labels in straight double quotes, not single curly quotes"
+ }
+}

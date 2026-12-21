@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "en_new": "6 worlds",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "worlds_h2": {
+  "en_new": "6 worlds to cross",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "worlds_lead": {
+  "en_new": "Each world is a tier, from Easy to Crazy. Pass enough levels to open the next one.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world1_h": {
+  "en_new": "Meadow",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world1_t": {
+  "en_new": "Easy",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world1_p": {
+  "en_new": "Soft grass and a quiet pond. Learn the flick.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world2_h": {
+  "en_new": "Candy",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world2_t": {
+  "en_new": "Medium",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world2_p": {
+  "en_new": "Chocolate rivers and sugar hills.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world3_h": {
+  "en_new": "Jungle",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world3_t": {
+  "en_new": "Hard",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world3_p": {
+  "en_new": "Tree houses, vines and tighter tables.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world4_h": {
+  "en_new": "Ice",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world4_t": {
+  "en_new": "Extra Hard",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world4_p": {
+  "en_new": "Snow, frozen ponds and slippery edges.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world5_h": {
+  "en_new": "Lava",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world5_t": {
+  "en_new": "Ultimate",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world5_p": {
+  "en_new": "Glowing lava that never stops moving.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world6_h": {
+  "en_new": "Space",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world6_t": {
+  "en_new": "Crazy",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "world6_p": {
+  "en_new": "The last world. Only steady hands get here.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "worlds_story": {
+  "en_new": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "feat1_p": {
+  "en_new": "6 worlds, from Easy to Crazy. Water flows, lava moves, and day turns to night with your clock.",
+  "en_old_version": "6 tiers, from Easy to Crazy. Move up at your own pace.",
+  "current_old_version": "Kolay'dan Çılgın'a kadar 6 dünya. Kendi hızınızda ilerleyin."
+ },
+ "feat3_p": {
+  "en_new": "Climb from Bronze to Silver to Gold. Win a title that shows next to your name.",
+  "en_old_version": "Climb from Bronze to Silver to Gold. New week, new chance.",
+  "current_old_version": "Bronz ligden Gümüş lige, oradan Altın lige tırmanın. Yeni hafta, yeni şans."
+ },
+ "feat4_h": {
+  "en_new": "Build your world",
+  "en_old_version": "Merge and grow",
+  "current_old_version": "Birleştirin, büyütün"
+ },
+ "feat4_p": {
+  "en_new": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+  "en_old_version": "2 of a kind make a bigger slime. Bigger slimes score far more.",
+  "current_old_version": "Aynı türden 2 jöle daha büyük bir jöle olur. Büyük jöleler çok daha fazla puan getirir."
+ },
+ "feat5_h": {
+  "en_new": "Challenge a friend",
+  "en_old_version": "Tricky tables",
+  "current_old_version": "Zorlu masalar"
+ },
+ "feat5_p": {
+  "en_new": "Send today's table to a friend. See who stops closer to the edge.",
+  "en_old_version": "Honey, ice, sand, trampolines, pegs and wind from all sides.",
+  "current_old_version": "Bal, buz, kum, trambolinler, çiviler ve her yönden esen rüzgâr."
+ },
+ "demo_free": {
+  "en_new": "Browser demo. 15 levels in 6 worlds. No download.",
+  "en_old_version": "Browser demo. 5 levels. No download.",
+  "current_old_version": "Tarayıcı demosu. 5 seviye. İndirme gerekmez."
+ },
+ "demo_lead": {
+  "en_new": "The real game in your browser. Play 10 levels in the Meadow, then visit the other 5 worlds.",
+  "en_old_version": "The real game, in your browser. Play the first 5 levels, then take the rest with you.",
+  "current_old_version": "Gerçek oyun, tarayıcınızda. İlk 5 seviyeyi oynayın, gerisini cebinizde taşıyın."
+ },
+ "demo_end_p": {
+  "en_new": "2,985 more levels, your own world to build, a daily table and weekly leagues are waiting in the app.",
+  "en_old_version": "2,995 more levels, a daily table and weekly leagues are waiting in the app.",
+  "current_old_version": "Uygulamada 2.995 seviye daha, günlük masa ve haftalık ligler sizi bekliyor."
+ },
+ "dm_first": {
+  "en_new": "Play {n} levels in the Meadow",
+  "en_old_version": "Play the first {n} levels",
+  "current_old_version": "İlk {n} seviyeyi oyna"
+ },
+ "dm_tour": {
+  "en_new": "then visit 5 more worlds",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "faq_browser_a": {
+  "en_new": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+  "en_old_version": "Yes, the first 5 levels. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, the daily table and leagues is in the phone app.",
+  "current_old_version": "Evet, ilk 5 seviyeyi. Bu sayfadaki <a href=\"{base}/#play\">oynanabilir demoyu</a> açın. Tüm seviyeleri, günlük masası ve ligleriyle oyunun tamamı telefon uygulamasında."
+ },
+ "faq_release_a_ios": {
+  "en_new": "Edgelings is out now on the App Store for iPhone and iPad. It is coming soon to Google Play for Android phones and tablets. You can also play 15 levels in your browser.",
+  "en_old_version": "Edgelings is out now on the App Store for iPhone and iPad. It is coming soon to Google Play for Android phones and tablets. You can also play the first 5 levels in your browser.",
+  "current_old_version": "Edgelings artık iPhone ve iPad için App Store'da. Android telefon ve tabletler için de çok yakında Google Play'de. İlk 5 seviyeyi tarayıcınızda da oynayabilirsiniz."
+ },
+ "faq_release_a_all": {
+  "en_new": "Edgelings is out now on the App Store and Google Play. You can also play 15 levels in your browser.",
+  "en_old_version": "Edgelings is out now on the App Store and Google Play. You can also play the first 5 levels in your browser.",
+  "current_old_version": "Edgelings artık App Store ve Google Play'de. İlk 5 seviyeyi tarayıcınızda da oynayabilirsiniz."
+ },
+ "get_demo_live": {
+  "en_new": "Or <a href=\"{base}/#play\">play 15 levels in your browser</a>.",
+  "en_old_version": "Or <a href=\"{base}/#play\">play the first 5 levels in your browser</a>.",
+  "current_old_version": "Ya da <a href=\"{base}/#play\">ilk 5 seviyeyi tarayıcınızda oynayın</a>."
+ },
+ "faq_world_q": {
+  "en_new": "How do I build my own world?",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "faq_world_a": {
+  "en_new": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "faq_skins_q": {
+  "en_new": "What are costumes and titles?",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "faq_skins_a": {
+  "en_new": "Costumes change how your slimes look while you play. You get them in the shop, as world rewards, and once all 6 crown pieces are found, as King Plum's crown. Each world also has a title, such as Mayor of the Meadow. It shows next to your name in the rankings.",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "faq_code_q": {
+  "en_new": "I have a promo code. Where do I enter it?",
+  "en_old_version": null,
+  "current_old_version": null
+ },
+ "faq_code_a": {
+  "en_new": "Open the shop and tap Redeem a code, next to Restore purchases. The code is entered in the App Store or Google Play. The item then appears in the game.",
+  "en_old_version": null,
+  "current_old_version": null
+ }
+}

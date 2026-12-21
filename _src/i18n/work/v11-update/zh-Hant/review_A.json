@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat1_p": {
+  "ok": false,
+  "proposed": "6個世界，從「簡單」到「瘋狂」。水會流動，熔岩會翻湧，日夜隨您手機上的時間變換。",
+  "why": "隨您的時鐘 sounds translated. The clock is the phone time."
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "demo_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "dm_first": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_world_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "造型會改變史萊姆在遊戲中的外觀。您可以在商店取得，也可以從世界獎勵中獲得。找齊全部6塊王冠碎片後，還能獲得 King Plum 的王冠造型。每個世界也有一個稱號，例如「草原市長」。稱號會顯示在排行榜上您的暱稱旁邊。",
+  "why": "The app title is 草原市長, not 草原鎮長."
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ }
+}

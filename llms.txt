@@ -69,11 +69,11 @@ iPhone and iPad from the App Store, and Android phones and tablets from Google P
 
 ### When does Edgelings come out?
 
-Edgelings is out now on the App Store for iPhone and iPad. It is coming soon to Google Play for Android phones and tablets. You can also play the first 5 levels in your browser.
+Edgelings is out now on the App Store for iPhone and iPad. It is coming soon to Google Play for Android phones and tablets. You can also play 15 levels in your browser.
 
 ### Can I play in my browser?
 
-Yes, the first 5 levels. Open the playable demo on this page. The full game with all levels, the daily table and leagues is in the phone app.
+Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the playable demo on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.
 
 ### Does it work offline?
 
@@ -86,6 +86,14 @@ Yes. All levels play offline, so it works on a train or a plane. The daily table
 ### Which slimes are there?
 
 5 slimes merge into each other: Blip, Mossy, Sunny, Pomme and King Plum. Special slimes join later: Magnet pulls its own kind, Ghost passes through others, Heavy shoves everything and Sparkler explodes on first touch. A Mystery slime shows its kind when it stops.
+
+### How do I build my own world?
+
+Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.
+
+### What are costumes and titles?
+
+Costumes change how your slimes look while you play. You get them in the shop, as world rewards, and once all 6 crown pieces are found, as King Plum's crown. Each world also has a title, such as Mayor of the Meadow. It shows next to your name in the rankings.
 
 ### What is the daily table?
 
@@ -106,6 +114,10 @@ Your progress is saved on your phone and on our server. In Settings, you can sig
 ### What does Restore purchases do?
 
 It asks Apple or Google which permanent purchases your store account has, such as Remove ads, and switches them on again. Coins and other items that are used up are not restored this way. Signing in keeps those.
+
+### I have a promo code. Where do I enter it?
+
+Open the shop and tap Redeem a code, next to Restore purchases. The code is entered in the App Store or Google Play. The item then appears in the game.
 
 ### Is Edgelings suitable for children?
 

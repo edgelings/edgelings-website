@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "worlds_lead": {
+  "ok": false,
+  "proposed": "Cada mundo tiene su dificultad, de Fácil a Locura. Supere los niveles necesarios para abrir el siguiente.",
+  "why": "'Supere suficientes niveles' sounds clumsy"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Prado",
+  "why": "App title is Alcalde del Prado"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Golosinas kept: app title Barón del Dulce gives 'Dulce', which alone reads as an adjective. Merge editor may prefer Dulce for strict consistency"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world3_h": {
+  "ok": false,
+  "proposed": "Jungla",
+  "why": "App title is Líder de la Jungla"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "worlds_story": {
+  "ok": false,
+  "proposed": "La corona de King Plum se ha caído por el borde y se ha roto en 6 trozos. Encuentre 1 en cada mundo.",
+  "why": "App says trozos (6 trozos de corona). King Plum kept in English per brief and glossary. Note for merge editor: the app 1.1 story strings write the name translated (Rey/Rei Plum). Decide project wide."
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "36 elementos por mundo, desde casas hasta tiendas y jardines. Mejórelos, reúna corazones y gane premios.",
+  "why": "'desde... hasta' reads more natural"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Plural avoids gendered 'un amigo', acceptable"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "El juego de verdad, en su navegador. Juegue 10 niveles en el Prado y después visite los otros 5 mundos.",
+  "why": "World name Prado, as in the app title"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Juegue {n} niveles en el Prado",
+  "why": "World name Prado"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Sí, 15 niveles: 10 en el Prado y después 1 en cada uno de los otros 5 mundos. Abra la <a href=\"{base}/#play\">demo jugable</a> de esta página. El juego completo, con todos los niveles, su propio mundo, la mesa diaria y las ligas, está en la app para móvil.",
+  "why": "World name Prado"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Los aspectos cambian cómo se ven sus slimes mientras juega. Los consigue en la tienda, como premios de cada mundo y, cuando encuentra los 6 trozos de la corona, como la corona de King Plum. Cada mundo tiene además un título, como Alcalde del Prado. Aparece junto a su nombre en el ranking.",
+  "why": "App title is Alcalde del Prado, app says trozos. King Plum kept in English per brief and glossary. Note for merge editor: the app 1.1 story strings write the name translated (Rey/Rei Plum). Decide project wide."
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, app terms consistent"
+ }
+}

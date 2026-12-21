@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world4_h": {
+  "ok": false,
+  "proposed": "氷",
+  "why": "The app title is 氷のキャプテン, so the world is 氷. 氷原 is a different word."
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "1つのワールドに、家やお店、庭など36個のアイテム。アップグレードしてハートを集め、報酬を手に入れましょう。",
+  "why": "Smoother. The first 2 sentence fragments were choppy."
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "demo_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "dm_first": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_world_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_skins_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Correct, natural, consistent with app terms."
+ },
+ "faq_code_a": {
+  "ok": false,
+  "proposed": "「ショップ」を開き、「購入を復元」の横にある「コードを使う」をタップしてください。コードはApp StoreまたはGoogle Playで入力します。その後、アイテムがゲーム内に表示されます。",
+  "why": "The app button is コードを使う, not コードを引き換える."
+ }
+}

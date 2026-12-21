@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "King Plum kept in Latin per brief, although the app story uses 플럼 왕"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "feat5_p": {
+  "ok": false,
+  "proposed": "오늘의 테이블을 친구에게 보내 보세요. 누가 테이블 끝에 더 가깝게 멈추는지 겨뤄 보세요.",
+  "why": "Bare 끝 reads as 'the end'. Glossary edge = 테이블 끝"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "demo_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "dm_first": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "월드마다 지도에 건설할 수 있는 자리가 있어요. 아이템 36개 중에서 골라 짓고, 각각 3단계로 업그레이드할 수 있어요. 지은 아이템은 하트를 줘요. 하트를 모으면 그물, 조준 도우미, 스토리 챕터 1개, 월드 스킨, 랭킹 칭호가 열려요.",
+  "why": "스토리 1장 reads as 'chapter 1'. 챕터 1개 = 1 chapter"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "스킨은 플레이 중 슬라임의 모습을 바꿔 줘요. 상점에서 구하거나 월드 보상으로 받을 수 있고, 왕관 조각 6개를 모두 찾으면 King Plum의 왕관 스킨도 받을 수 있어요. 월드마다 '초원 촌장' 같은 칭호도 있어요. 칭호는 랭킹에서 이름 옆에 표시돼요.",
+  "why": "App title is 초원 촌장 (no 의)"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, app terms match"
+ }
+}

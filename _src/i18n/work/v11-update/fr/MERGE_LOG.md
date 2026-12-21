@@ -1,0 +1,47 @@
+# Merge log fr
+
+- fact_worlds: kept translator text, both reviewers ok
+- worlds_h2: kept translator text, both reviewers ok
+- worlds_lead: kept translator text, both reviewers ok
+- world1_h: accepted (reviewer A). both reviewers: app names this world "Pré" (title "Maire du Pré", story "dans le pré")
+- world1_t: kept translator text, both reviewers ok
+- world1_p: kept translator text, both reviewers ok
+- world2_h: kept translator text, both reviewers ok
+- world2_t: kept translator text, both reviewers ok
+- world2_p: kept translator text, both reviewers ok
+- world3_h: kept translator text, both reviewers ok
+- world3_t: kept translator text, both reviewers ok
+- world3_p: kept translator text, both reviewers ok
+- world4_h: accepted (reviewer B). reviewers disagree (A kept Glace). Took B "Glaces": matches app title "Capitaine des Glaces" per BRIEF rule, and plural parallels "Bonbons"
+- world4_t: kept translator text, both reviewers ok
+- world4_p: kept translator text, both reviewers ok
+- world5_h: kept translator text, both reviewers ok
+- world5_t: kept translator text, both reviewers ok
+- world5_p: accepted (reviewer B). B: "ne cesse jamais de bouger" is heavy, "ne s'arrête jamais" is lighter with same meaning
+- world6_h: kept translator text, both reviewers ok
+- world6_t: kept translator text, both reviewers ok
+- world6_p: accepted (reviewer B). B: more natural, keeps singular steady hand idea
+- worlds_story: kept translator text, both reviewers ok
+- feat1_p: kept translator text, both reviewers ok
+- feat3_p: kept translator text, both reviewers ok
+- feat4_h: kept translator text, both reviewers ok
+- feat4_p: kept translator text, both reviewers ok
+- feat5_h: kept translator text, both reviewers ok
+- feat5_p: accepted (reviewer A). both reviewers drop masculine "vos amis". Took A "un proche": singular as English "a friend"
+- demo_free: kept translator text, both reviewers ok
+- demo_lead: accepted (reviewer A). both reviewers: world name Pré, consistent with world1_h
+- demo_end_p: kept translator text, both reviewers ok
+- dm_first: accepted (reviewer A). both reviewers: world name Pré, also shorter for the canvas
+- dm_tour: kept translator text, both reviewers ok
+- faq_browser_a: accepted (reviewer A). both reviewers: world name Pré
+- faq_release_a_ios: kept translator text, both reviewers ok
+- faq_release_a_all: kept translator text, both reviewers ok
+- get_demo_live: kept translator text, both reviewers ok
+- faq_world_q: kept translator text, both reviewers ok
+- faq_world_a: kept translator text, both reviewers ok
+- faq_skins_q: kept translator text, both reviewers ok
+- faq_skins_a: accepted (reviewer A). both reviewers: app title exactly "Maire du Pré". King Plum stays English per BRIEF decision
+- faq_code_q: kept translator text, both reviewers ok
+- faq_code_a: kept translator text, both reviewers ok
+
+Verification: valid JSON, all 43 keys in en_new.json order, no dashes, semicolons or exclamation marks, brand names, King Plum, HTML and placeholders exact, fact_ and dm_ keys within length. No errors.

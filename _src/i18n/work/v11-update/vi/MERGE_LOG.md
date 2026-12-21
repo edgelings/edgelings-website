@@ -1,0 +1,45 @@
+# Merge log vi
+
+- fact_worlds: kept translator text, both reviewers ok
+- worlds_h2: kept translator text, both reviewers ok
+- worlds_lead: kept translator text, both reviewers ok
+- world1_h: accepted reviewer A. both reviewers: app title Thị trưởng Đồng Cỏ names the world Đồng Cỏ
+- world1_t: kept translator text, both reviewers ok
+- world1_p: kept translator text, both reviewers ok
+- world2_h: accepted reviewer A. both reviewers: matches app title Nam tước Kẹo Ngọt
+- world2_t: kept translator text, both reviewers ok
+- world2_p: kept translator text, both reviewers ok
+- world3_h: accepted reviewer A. both reviewers: app title Thủ lĩnh Rừng Xanh uses Rừng Xanh
+- world3_t: kept translator text, both reviewers ok
+- world3_p: kept translator text, both reviewers ok
+- world4_h: accepted reviewer B. reviewers disagree (A Băng, B Băng Giá). Băng alone reads unnatural as a standalone place name and is ambiguous (ice tile, tape), so B Băng Giá, capitalised like the other worlds and still built on the app word Băng
+- world4_t: kept translator text, both reviewers ok
+- world4_p: kept translator text, both reviewers ok
+- world5_h: accepted reviewer A. both reviewers: matches app title Chúa tể Dung Nham
+- world5_t: kept translator text, both reviewers ok
+- world5_p: kept translator text, both reviewers ok
+- world6_h: accepted reviewer A. both reviewers: Vũ Trụ, Vì Sao from Star Admiral reads as stars not a place
+- world6_t: kept translator text, both reviewers ok
+- world6_p: kept translator text, both reviewers ok
+- worlds_story: kept translator text, both reviewers ok
+- feat1_p: kept translator text, both reviewers ok
+- feat3_p: kept translator text, both reviewers ok
+- feat4_h: kept translator text, both reviewers ok
+- feat4_p: accepted reviewer B. tiệm nhỏ added "small", cửa tiệm is faithful and avoids clashing with in-app Cửa hàng
+- feat5_h: kept translator text, both reviewers ok
+- feat5_p: kept translator text, both reviewers ok
+- demo_free: kept translator text, both reviewers ok
+- demo_lead: accepted reviewer A. world name Đồng Cỏ consistent with world1_h
+- demo_end_p: kept translator text, both reviewers ok
+- dm_first: accepted reviewer A. world name Đồng Cỏ consistent, length unchanged
+- dm_tour: kept translator text, both reviewers ok
+- faq_browser_a: accepted reviewer A. world name Đồng Cỏ consistent, rest identical in both reviews
+- faq_release_a_ios: kept translator text, both reviewers ok
+- faq_release_a_all: kept translator text, both reviewers ok
+- get_demo_live: kept translator text, both reviewers ok
+- faq_world_q: kept translator text, both reviewers ok
+- faq_world_a: kept translator text, both reviewers ok
+- faq_skins_q: kept translator text, both reviewers ok
+- faq_skins_a: accepted reviewer B. both fix title to exact app form Thị trưởng Đồng Cỏ. B also uses từ phần thưởng thế giới, more natural and echoes app Thưởng thế giới. King Plum kept in English per brief decision (app story uses Vua Plum, not adopted)
+- faq_code_q: kept translator text, both reviewers ok
+- faq_code_a: kept translator text, both reviewers ok

@@ -1,0 +1,183 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Pré",
+  "why": "App title is 'Maire du Pré' and the story says 'dans le pré'"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_h": {
+  "ok": false,
+  "proposed": "Glaces",
+  "why": "Matches 'Capitaine des Glaces', and 'Glace' alone next to Bonbons reads as ice cream"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_p": {
+  "ok": false,
+  "proposed": "Une lave rougeoyante qui ne s'arrête jamais.",
+  "why": "'ne cesse jamais de bouger' is heavy"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_p": {
+  "ok": false,
+  "proposed": "Le dernier monde. Seule une main sûre arrive jusqu'ici.",
+  "why": "More natural than 'Seules les mains sûres y arrivent'"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "King Plum kept in English per BRIEF slime rule. Note for merge: app 1.1 story says le roi Plum."
+ },
+ "feat1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_p": {
+  "ok": false,
+  "proposed": "Envoyez la table du jour à vos proches. Qui s'arrêtera le plus près du bord ?",
+  "why": "'vos proches' as in the app share text, avoids masculine 'amis'"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Le vrai jeu, dans votre navigateur. Jouez à 10 niveaux dans le Pré, puis visitez les 5 autres mondes.",
+  "why": "World name Pré as in app title"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Jouer à {n} niveaux dans le Pré",
+  "why": "World name Pré as in app title"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Oui, à 15 niveaux : 10 dans le Pré, puis 1 dans chacun des 5 autres mondes. Ouvrez la <a href=\"{base}/#play\">démo jouable</a> sur cette page. Le jeu complet, avec tous les niveaux, votre propre monde, la table du jour et les ligues, se trouve dans l'app pour téléphone.",
+  "why": "World name Pré as in app title"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Les skins changent l'apparence de vos slimes pendant la partie. Vous les obtenez dans la Boutique, comme récompenses de monde et, une fois les 6 morceaux de couronne retrouvés, sous la forme de la couronne de King Plum. Chaque monde a aussi un titre, comme « Maire du Pré ». Il s'affiche à côté de votre nom dans le classement.",
+  "why": "App title is 'Maire du Pré'"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ }
+}

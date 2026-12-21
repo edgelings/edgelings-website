@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Jocul adevărat, direct în browser. Jucați 10 niveluri pe pajiște, apoi vizitați celelalte 5 lumi.",
+  "why": "lowercase as in the app (title \"Primarul pajiștii\", story line), world name is a common noun in running text"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Jucați {n} niveluri pe pajiște",
+  "why": "lowercase as in the app (title \"Primarul pajiștii\", story line), world name is a common noun in running text"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Da, 15 niveluri: 10 pe pajiște, apoi câte 1 în fiecare dintre celelalte 5 lumi. Deschideți <a href=\"{base}/#play\">demo-ul jucabil</a> de pe această pagină. Jocul complet, cu toate nivelurile, propria lume, masa zilei și ligile, este în aplicația pentru telefon.",
+  "why": "lowercase as in the app (title \"Primarul pajiștii\", story line), world name is a common noun in running text"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "Fiecare lume are pe hartă locuri unde puteți construi. Alegeți dintre 36 de obiecte, apoi îmbunătățiți fiecare obiect în 3 pași. Obiectele construite aduc inimi. Inimile deblochează plase, ajutoare de țintire, un capitol din poveste, un costum al lumii și un titlu pentru clasament.",
+  "why": "\"-le pe fiecare\" mixes plural clitic with singular fiecare"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Costumele schimbă felul în care arată slime-urile dvs. în timpul jocului. Le obțineți din magazin, ca recompense ale lumilor și, după ce găsiți toate cele 6 bucăți ale coroanei, sub forma coroanei slime-ului King Plum. Fiecare lume are și un titlu, de exemplu Primarul pajiștii. Acesta apare lângă numele dvs. în clasament.",
+  "why": "app title is \"Primarul pajiștii\""
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "ok"
+ },
+ "faq_code_a": {
+  "ok": false,
+  "proposed": "Deschideți magazinul și atingeți „Valorificați un cod”, lângă „Restaurați achizițiile”. Codul se introduce în App Store sau Google Play. Obiectul apare apoi în joc.",
+  "why": "app button is \"Valorificați un cod\""
+ }
+}

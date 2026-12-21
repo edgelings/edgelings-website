@@ -1,0 +1,180 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_h": {
+  "ok": false,
+  "proposed": "Bonbonland",
+  "why": "app title is Bonbonbaron, world name should echo Bonbon"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "matches English and app terms. King Plum kept in English per BRIEF slime-name rule, although the app story says 'König Plum': merge editor to decide"
+ },
+ "feat1_p": {
+  "ok": false,
+  "proposed": "6 Welten, von Leicht bis Verrückt. Wasser fließt, Lava bewegt sich, und Tag und Nacht folgen Ihrer Uhr.",
+  "why": "more natural, clearer than 'mit Ihrer Uhr wird aus Tag Nacht'"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "36 Objekte pro Welt, von Häusern bis zu Läden und Gärten. Verbessern Sie sie, sammeln Sie Herzen und gewinnen Sie Belohnungen.",
+  "why": "app button for Upgrade is 'Verbessern'"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "feat5_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_lead": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "dm_first": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Ja, 15 Level: 10 auf der Wiese, dann je 1 in den anderen 5 Welten. Öffnen Sie die <a href=\"{base}/#play\">spielbare Demo</a> auf dieser Seite. Das komplette Spiel mit allen Leveln, Ihrer eigenen Welt, dem Tagestisch und den Ligen gibt es in der App fürs Handy.",
+  "why": "'je 1 in jeder' is redundant"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "Jede Welt hat auf ihrer Karte Plätze, an denen Sie bauen können. Wählen Sie aus 36 Objekten und verbessern Sie jedes in 3 Stufen. Gebaute Objekte bringen Herzen. Herzen schalten Netze, Zielhilfen, ein Kapitel der Geschichte, einen Welt-Skin und einen Titel für die Rangliste frei.",
+  "why": "app button for Upgrade is 'Verbessern'"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Skins verändern, wie Ihre Slimes beim Spielen aussehen. Sie erhalten sie im Shop, als Weltbelohnung und, sobald alle 6 Kronenteile gefunden sind, als Krone von King Plum. Jede Welt hat außerdem einen Titel, zum Beispiel „Wiesenoberhaupt“. Er steht in der Rangliste neben Ihrem Namen.",
+  "why": "app title is exactly 'Wiesenoberhaupt', app reward label is 'Weltbelohnung'. King Plum kept in English per BRIEF slime-name rule, although the app story says 'König Plum': merge editor to decide"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "matches English and app terms"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "matches English and app terms"
+ }
+}

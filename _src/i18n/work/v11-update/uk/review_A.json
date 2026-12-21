@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_h": {
+  "ok": false,
+  "proposed": "Галявина",
+  "why": "App title «Мер галявини» and story «упав на галявину» both use галявина"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_h": {
+  "ok": false,
+  "proposed": "Цукерки",
+  "why": "App title is Цукерковий барон: Цукерки matches it"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_story": {
+  "ok": false,
+  "proposed": "Корона King Plum упала за край і розбилася на 6 уламків. Знайдіть по 1 у кожному світі.",
+  "why": "App calls the pieces уламки (Усі 6 уламків корони)"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "36 споруд у кожному світі, від будиночків до магазинчиків і садів. Покращуйте їх, збирайте серця, отримуйте нагороди.",
+  "why": "App says серця (Нагорода за {n} сердець), not сердечка"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_lead": {
+  "ok": false,
+  "proposed": "Справжня гра у вашому браузері. Пройдіть 10 рівнів на Галявині, а потім завітайте в інші 5 світів.",
+  "why": "World name Галявина as in app"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK, 2 985 with non-breaking space as live"
+ },
+ "dm_first": {
+  "ok": false,
+  "proposed": "Грати {n} рівнів на Галявині",
+  "why": "World name Галявина as in app"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Так, 15 рівнів: 10 на Галявині і по 1 у кожному з інших 5 світів. Відкрийте <a href=\"{base}/#play\">ігрове демо</a> на цій сторінці. Повна гра з усіма рівнями, власним світом, столом дня і лігами доступна в застосунку для телефона.",
+  "why": "World name Галявина as in app"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "У кожному світі на карті є місця для будівництва. Виберіть одну з 36 споруд, а потім покращте кожну у 3 етапи. Збудовані споруди дають серця. Серця відкривають сітки, приціли, розділ історії, скін світу і титул для рейтингу.",
+  "why": "App term серця, not сердечка"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Скіни змінюють вигляд ваших слаймів під час гри. Їх можна отримати в Крамниці, як нагороди за світи, а коли знайдено всі 6 уламків корони, ще й корону King Plum. Кожен світ також має свій титул, наприклад Мер галявини. Він показується поруч із вашим ім'ям у рейтингу.",
+  "why": "App title is Мер галявини, pieces are уламки"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ }
+}

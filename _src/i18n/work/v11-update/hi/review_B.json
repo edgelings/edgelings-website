@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "घास का मैदान matches the app story line (घास के मैदान में). The title's short मैदान alone would read as any field"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "अंतरिक्ष is natural for Space, तारा from the app title would read as star"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "King Plum kept in Latin letters per brief and glossary, although the app story uses a translated form (राजा प्लम)"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "feat3_p": {
+  "ok": false,
+  "proposed": "ब्रॉन्ज़ से सिल्वर और फिर गोल्ड तक चढ़ें। ऐसी उपाधि जीतें जो आपके नाम के साथ दिखे।",
+  "why": "app calls titles उपाधि (New title = नई उपाधि), not टाइटल. उपाधि is feminine"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "हर दुनिया में 36 चीज़ें, घरों से लेकर दुकानों और बगीचों तक। इन्हें अपग्रेड करें, दिल जमा करें, इनाम जीतें।",
+  "why": "app calls hearts दिल, not हार्ट"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "demo_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "dm_first": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "हर दुनिया के नक्शे पर कुछ जगहें हैं, जहाँ निर्माण किया जा सकता है। 36 चीज़ों में से चुनें, फिर हर एक को 3 चरणों में अपग्रेड करें। बनी हुई चीज़ें दिल देती हैं। दिलों से जाल, निशाना गाइड, कहानी का एक अध्याय, उस दुनिया की एक स्किन और रैंकिंग के लिए एक उपाधि अनलॉक होती है।",
+  "why": "app terms: दिल for hearts, उपाधि for title"
+ },
+ "faq_skins_q": {
+  "ok": false,
+  "proposed": "स्किन और उपाधि क्या हैं?",
+  "why": "app calls titles उपाधि"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "स्किन से खेलते समय आपके स्लाइम का रूप बदल जाता है। ये \"शॉप\" में मिलती हैं, दुनिया के इनाम के रूप में भी, और सभी 6 मुकुट के टुकड़े मिल जाने पर King Plum के मुकुट के रूप में। हर दुनिया की एक उपाधि भी है, जैसे \"मैदान के मेयर\"। यह रैंकिंग में आपके नाम के साथ दिखती है।",
+  "why": "title must be exactly the app's मैदान के मेयर, term उपाधि (feminine, so दिखती)"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "correct, matches English and app terms"
+ }
+}

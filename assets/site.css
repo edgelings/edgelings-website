@@ -158,12 +158,27 @@ a.badge:hover{transform:translateY(-2px);color:#fff}
 .loop h3{font-size:21px;margin:14px 0 2px}
 .loop p{margin:0;font-size:15px;color:#D9CEF0}
 
+/* 6 worlds */
+.worlds{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.wcard{margin:0;background:linear-gradient(180deg,var(--cream),var(--cream2));color:var(--ink);border:4px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:0 7px 0 rgba(20,10,40,.5);transition:transform .2s}
+.wcard:hover{transform:translateY(-4px) rotate(-.6deg)}
+.wcard img{display:block;width:100%;height:auto;aspect-ratio:600/457;object-fit:cover;border-bottom:4px solid var(--ink)}
+.wcard figcaption{padding:14px 18px 18px;text-align:center}
+.wcard h3{color:var(--ink);text-shadow:none;font-size:25px;margin:6px 0 4px}
+.wcard p{margin:0;color:#4b3366}
+.wcard .tier{display:inline-block;padding:3px 12px;border-radius:999px;color:#fff;font-weight:800;font-size:14px;background:var(--wc,#3f9a2a)}
+.w0{--wc:#3f9a2a}.w1{--wc:#e0559a}.w2{--wc:#16805a}.w3{--wc:#2f8fcf}.w4{--wc:#d2451f}.w5{--wc:#6a48d8}
+.story{display:flex;align-items:center;justify-content:center;gap:12px;max-width:720px;margin:26px auto 0;text-align:left;font-size:18px}
+.story img{width:56px;height:56px;object-fit:contain;flex:none}
+@media (max-width:900px){.worlds{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.worlds{grid-template-columns:1fr 1fr;gap:12px}.wcard h3{font-size:19px}.wcard p{font-size:14px}.wcard figcaption{padding:10px 10px 12px}.wcard .tier{font-size:12px}}
+
 /* Screenshots carousel */
 .carousel{position:relative}
 .strip{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 26px;scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
 .shot{flex:0 0 auto;width:230px;scroll-snap-align:center;text-align:center;margin:0}
-.shot .phone{width:100%;border-width:7px;border-radius:28px;outline-width:3px;box-shadow:0 10px 0 rgba(10,5,25,.45)}
+.shot .phone{aspect-ratio:540/1170;width:100%;border-width:7px;border-radius:28px;outline-width:3px;box-shadow:0 10px 0 rgba(10,5,25,.45)}
 .shot figcaption{font:var(--dw) 18px var(--display);margin-top:12px;text-shadow:0 2px 0 var(--ink)}
 .arrow{position:absolute;top:42%;z-index:2;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:linear-gradient(180deg,var(--gold),var(--gold2));color:#fff;font:var(--dw) 26px var(--display);text-shadow:0 2px 0 var(--ink);cursor:pointer;box-shadow:0 4px 0 rgba(20,10,40,.5)}
 .arrow.l{left:-16px}.arrow.r{right:-16px}

@@ -1,0 +1,177 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_lead": {
+  "ok": false,
+  "proposed": "Elke wereld heeft een eigen moeilijkheidsgraad, van Makkelijk tot Waanzinnig. Haal genoeg levels om de volgende te openen.",
+  "why": "'moeilijkheidsgraad' is the natural word"
+ },
+ "world1_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world1_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world2_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_t": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "world6_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "worlds_story": {
+  "ok": true,
+  "why": "King Plum kept in English per BRIEF slime rule. Note for merge: app 1.1 story says Koning Plum."
+ },
+ "feat1_p": {
+  "ok": false,
+  "proposed": "6 werelden, van Makkelijk tot Waanzinnig. Water stroomt, lava beweegt en dag en nacht volgen uw klok.",
+  "why": "'met uw klok wordt het dag en nacht' is awkward"
+ },
+ "feat3_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat4_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_h": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "feat5_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_free": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_lead": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_first": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "dm_tour": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Skins veranderen hoe uw slijmpjes eruitzien tijdens het spelen. U krijgt ze in de winkel, als wereldbeloning en, zodra alle 6 kroonstukken gevonden zijn, als de kroon van King Plum. Elke wereld heeft ook een titel, zoals ‘Weideburgemeester’. Die staat in de ranglijst naast uw naam.",
+  "why": "App title is 'Weideburgemeester', app term 'Wereldbeloning'"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "why": "Matches English, app terms and live wording"
+ }
+}

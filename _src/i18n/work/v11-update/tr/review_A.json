@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK, Uzay natural (app title Yıldız Amirali)"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK. King Plum tacını düşürdü is slightly active (English: crown fell), acceptable since King Plum takes no suffix. App story uses Kral Plum'un"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat4_p": {
+  "ok": false,
+  "proposed": "Her dünyada evlerden dükkânlara ve bahçelere kadar 36 yapı. Onları yükseltin, kalp toplayın, ödüller kazanın.",
+  "why": "App upgrade button is Yükselt"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "dm_first": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_browser_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_world_a": {
+  "ok": false,
+  "proposed": "Her dünyanın haritasında inşa edebileceğiniz yerler var. 36 yapı arasından seçin, sonra her birini 3 adımda yükseltin. Kurulan yapılar kalp verir. Kalpler ağ, nişan yardımı, bir hikâye bölümü, bir dünya kostümü ve sıralama için bir unvan açar.",
+  "why": "App upgrade button is Yükselt"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Kostümler, oynarken jölelerinizin görünüşünü değiştirir. Onları \"Market\" bölümünden, dünya ödülü olarak ve 6 taç parçasının tamamı bulununca King Plum tacı olarak edinirsiniz. Her dünyanın ayrıca bir unvanı vardır, örneğin \"Çayır Başkanı\". Unvan, sıralamada adınızın yanında görünür.",
+  "why": "App title is Çayır Başkanı, not Çayır Muhtarı. edinirsiniz fits buying in the shop better than kazanırsınız"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ }
+}

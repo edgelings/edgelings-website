@@ -1,0 +1,217 @@
+{
+ "fact_worlds": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_h2": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world2_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK, Luar Angkasa natural (app title Laksamana Bintang)"
+ },
+ "world6_t": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "world6_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "worlds_story": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK, keping matches app. King Plum kept in English per brief (app story uses Raja Plum)"
+ },
+ "feat1_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat3_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat4_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat4_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat5_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "feat5_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_free": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "demo_end_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "dm_first": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "dm_tour": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_browser_a": {
+  "ok": false,
+  "proposed": "Ya, 15 level: 10 di Padang Rumput, lalu masing-masing 1 level di 5 dunia lainnya. Buka <a href=\"{base}/#play\">demo yang bisa dimainkan</a> di halaman ini. Game lengkap dengan semua level, dunia Anda sendiri, meja harian, dan liga tersedia di aplikasi ponsel.",
+  "why": "Smoother than di setiap 5 dunia lainnya"
+ },
+ "faq_release_a_ios": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_release_a_all": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "get_demo_live": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_world_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_world_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_skins_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_skins_a": {
+  "ok": false,
+  "proposed": "Skin mengubah tampilan slime Anda saat bermain. Anda bisa mendapatkannya di Toko, sebagai hadiah dunia, dan setelah ke-6 keping mahkota ditemukan, berupa mahkota King Plum. Setiap dunia juga punya gelar, misalnya \"Lurah Padang Rumput\". Gelar ini tampil di samping nama Anda di peringkat.",
+  "why": "App title is Lurah Padang Rumput, not Wali Kota Padang Rumput"
+ },
+ "faq_code_q": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ },
+ "faq_code_a": {
+  "ok": true,
+  "proposed": "",
+  "why": "OK"
+ }
+}
