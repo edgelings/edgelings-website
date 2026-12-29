@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "press_content_v": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "press_long3": {
+  "ok": false,
+  "proposed": "「草原」から「宇宙」まで、6つのワールドに3,000レベルを収録。プレイヤーは各ワールドで36個のアイテムから選んで建て、King Plumの失われた王冠のかけらを1つずつ探します。デイリーテーブルでは世界中のプレイヤーが同じ課題に挑み、ウィークリーリーグではプレイヤーがブロンズ、シルバー、ゴールドの間を昇格・降格します。すべてのレベルをオフラインで遊べます。",
+  "why": "Style, not an error: ワールド 3 times within 2 sentences, and では + プレイヤーが is repeated in the next sentence. New text is tighter and reuses the live faq_world_a wording (36個のアイテムから選んで建て)."
+ }
+}

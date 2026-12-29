@@ -1,0 +1,3 @@
+- video_lead: kept new.json, correct, reuses live wording.
+- press_content_v: kept new.json, correct, reuses live wording.
+- press_long3: accepted A over B, removes a calque, players choose what to build from 36.

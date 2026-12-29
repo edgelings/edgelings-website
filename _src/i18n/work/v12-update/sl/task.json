@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "Pravo igranje iz prvih stopenj. Brez zrežiranih posnetkov."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3000 stopenj v 6 svetovih, dnevna miza, tedenske lige, lestvice"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "Igra ima 3000 stopenj v 6 svetovih, od Lahko do Noro. Dnevna miza vsem igralcem na svetu postavi enak izziv, tedenske lige pa igralce premikajo med ligami Bronasta, Srebrna in Zlata. Celotno igro lahko igrate brez povezave."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "Krona sluzka King Plum je padla čez rob in se razbila na 6 koščkov. Poiščite po 1 v vsakem svetu."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "Travnik"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "Vesolje"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 svetov"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "Zgradite svoj svet"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "36 objektov v vsakem svetu, od hiš do trgovin in vrtov. Nadgradite jih, zbirajte srca, osvajajte nagrade."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "Vsak svet ima na svojem zemljevidu mesta za gradnjo. Izbirate lahko med 36 objekti, vsakega pa nadgradite v 3 korakih. Zgrajeni objekti prinašajo srca. Srca odklenejo mreže, ciljnike, poglavje zgodbe, preobleko sveta in naziv za lestvice."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "Da, 15 stopenj: 10 na travniku, nato po 1 v vsakem od ostalih 5 svetov. Na tej strani odprite <a href=\"{base}/#play\">demo različico za igranje</a>. Celotna igra z vsemi stopnjami, lastnim svetom, dnevno mizo in ligami je v aplikaciji za telefon."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "Da. Vse stopnje lahko igrate brez povezave, zato igra deluje tudi na vlaku ali letalu. Dnevna miza, lestvice in lige potrebujejo povezavo. Rezultati se pošljejo, ko je naprava spet povezana s spletom."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings je sproščena igra o tem, kako se ustaviti natanko v pravem trenutku. Sluzka povlečete nazaj v frači in ga spustite čez mizo. Sluzek blizu skrajnega roba prinese do 3-krat več točk. Sluzek, ki pade čez rob, ne dobi nobene točke."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2 sluzka iste vrste se združita v večjega, od malega sluzka Blip do sluzka King Plum. Poznejše mize prinesejo med, led, pesek, trampoline, količke, veter in posebneže, kot so Magnet, Duh, Težkač in Iskrica."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "Prenesi napovednik (MP4, 38 sekund, 540 x 960)"
+  }
+ }
+}

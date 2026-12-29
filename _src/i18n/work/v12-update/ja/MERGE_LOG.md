@@ -1,0 +1,3 @@
+- video_lead: kept new.json, correct, reuses live wording.
+- press_content_v: kept new.json, correct, reuses live wording.
+- press_long3: accepted B, live wording "choose from 36". A rejected, it says players build all 36. "1つずつ" kept, as in live worlds_story.

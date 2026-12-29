@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "ภาพการเล่นจริงจากด่านแรกๆ ไม่มีการจัดฉาก"
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3,000 ด่านใน 6 โลก โต๊ะประจำวัน ลีกรายสัปดาห์ อันดับ"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "มีทั้งหมด 3,000 ด่านใน 6 โลก ตั้งแต่ง่ายจนถึงบ้าคลั่ง โต๊ะประจำวันมอบความท้าทายเดียวกันให้ผู้เล่นทุกคนทั่วโลก และลีกรายสัปดาห์จะย้ายผู้เล่นระหว่างลีกทองแดง เงิน และทอง ทั้งเกมเล่นแบบออฟไลน์ได้"
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "มงกุฎของ King Plum ตกขอบและแตกเป็น 6 ชิ้น ตามหาให้เจอโลกละ 1 ชิ้น"
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "ทุ่งหญ้า"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "อวกาศ"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 โลก"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "สร้างโลกของคุณ"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "สิ่งก่อสร้างโลกละ 36 แบบ ตั้งแต่บ้านเรือน ร้านรวง ไปจนถึงสวน อัปเกรด สะสมหัวใจ แล้วรับรางวัล"
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "แผนที่ของทุกโลกมีจุดให้คุณสร้างสิ่งต่างๆ เลือกสิ่งก่อสร้างได้ 36 แบบ แล้วอัปเกรดแต่ละชิ้นได้ 3 ขั้น สิ่งที่สร้างแล้วจะให้หัวใจ หัวใจใช้ปลดล็อกตาข่าย ตัวช่วยเล็ง ตอนหนึ่งของเรื่องราว สกินประจำโลก และฉายาที่แสดงในอันดับ"
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "ได้ เล่นได้ 15 ด่าน คือ 10 ด่านในทุ่งหญ้า และโลกละ 1 ด่านในอีก 5 โลกที่เหลือ เปิด<a href=\"{base}/#play\">เดโมที่เล่นได้</a>บนหน้านี้ ส่วนเกมเต็มที่มีครบทุกด่าน โลกของคุณเอง โต๊ะประจำวัน และลีก อยู่ในแอปบนโทรศัพท์"
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "ได้ ทุกด่านเล่นแบบออฟไลน์ได้ จึงเล่นบนรถไฟหรือบนเครื่องบินได้สบาย ส่วนโต๊ะประจำวัน อันดับ และลีก ต้องเชื่อมต่ออินเทอร์เน็ต ผลการเล่นของคุณจะถูกส่งเมื่อกลับมาออนไลน์"
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings เป็นเกมแคชวลที่ว่าด้วยการหยุดให้ตรงจังหวะพอดี ผู้เล่นดึงสไลม์ในหนังสติ๊กไปด้านหลังแล้วปล่อยให้ไถลไปบนโต๊ะ สไลม์ที่หยุดใกล้ขอบด้านไกลจะได้คะแนนสูงสุด 3 เท่า ส่วนสไลม์ที่ตกขอบจะได้ 0 คะแนน"
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "สไลม์ชนิดเดียวกัน 2 ตัวจะรวมร่างเป็นตัวที่ใหญ่ขึ้น ตั้งแต่ Blip ตัวจิ๋วไปจนถึง King Plum โต๊ะในช่วงหลังมีน้ำผึ้ง น้ำแข็ง ทราย แทรมโพลีน หมุด ลม และสไลม์พิเศษ เช่น แม่เหล็ก ผี ตัวหนัก และพลุ"
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "ดาวน์โหลดตัวอย่างเกม (MP4, 38 วินาที, 540 x 960)"
+  }
+ }
+}

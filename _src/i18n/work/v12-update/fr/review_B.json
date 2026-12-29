@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reuses live wording."
+ },
+ "press_content_v": {
+  "ok": true,
+  "proposed": "",
+  "why": "'votre propre monde' as in the live FAQ."
+ },
+ "press_long3": {
+  "ok": true,
+  "proposed": "",
+  "why": "Pré, Espace, éléments, morceau as live. 'vous' matches press_long1."
+ }
+}

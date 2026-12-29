@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ },
+ "press_content_v": {
+  "ok": false,
+  "proposed": "3000 niveles en 6 mundos, su propio mundo para construir, mesa diaria, ligas semanales, ranking",
+  "why": "'propio para construir' can be read as 'suitable for building'. 'su propio mundo' is the live wording in faq_browser_a."
+ },
+ "press_long3": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ }
+}

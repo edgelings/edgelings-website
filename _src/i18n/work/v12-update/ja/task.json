@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "最初のレベルの実際のプレイ映像です。演出なしのありのままをどうぞ。"
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "6つのワールドに3,000レベル、デイリーテーブル、ウィークリーリーグ、ランキング"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "「かんたん」から「クレイジー」まで、6つのワールドに3,000レベルを収録。デイリーテーブルでは世界中のプレイヤーが同じ課題に挑み、ウィークリーリーグではプレイヤーがブロンズ、シルバー、ゴールドの間を昇格・降格します。ゲームはすべてオフラインで遊べます。"
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "King Plumの王冠がふちから落ちて、6つのかけらに割れてしまいました。各ワールドで1つずつ見つけましょう。"
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "草原"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "宇宙"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6つのワールド"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "自分だけのワールドづくり"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "1つのワールドに、家やお店、庭など36個のアイテム。アップグレードしてハートを集め、報酬を手に入れましょう。"
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "各ワールドのマップには、建物を建てられる場所があります。36個のアイテムから選んで建て、それぞれ3段階でアップグレードできます。建てたアイテムからはハートがもらえます。ハートを集めると、ネット、ねらいガイド、ストーリーの1章、ワールドのスキン、ランキング用の称号が解放されます。"
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "はい、15レベルを遊べます。「草原」で10レベル、そのあとほかの5つのワールドで1レベルずつです。このページの<a href=\"{base}/#play\">プレイできるデモ</a>を開いてください。すべてのレベル、自分だけのワールド、デイリーテーブル、リーグがそろった完全版は、スマホアプリで遊べます。"
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "はい。すべてのレベルをオフラインで遊べるので、電車や飛行機の中でも楽しめます。デイリーテーブル、ランキング、リーグにはインターネット接続が必要です。結果はオンラインに戻ったときに送信されます。"
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelingsは、ちょうどいい瞬間にピタリと止めるカジュアルゲームです。スリングでスライムを引っぱり、テーブルの上に送り出します。奥のふちの近くで止まったスライムは、最大3倍のポイントを獲得します。ふちから落ちたスライムは0点です。"
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "同じ種類のスライム2匹は合体して、もっと大きなスライムになります。小さなBlipから、最後はKing Plumまで。先のテーブルでは、ハチミツ、氷、砂、トランポリン、ピン、風に加え、マグネット、ゴースト、ヘビー、花火などのスペシャルスライムが登場します。"
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "トレーラーをダウンロード（MP4、38秒、540×960）"
+  }
+ }
+}

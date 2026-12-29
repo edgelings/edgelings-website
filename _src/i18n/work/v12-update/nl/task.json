@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "Echte gameplay uit de eerste levels. Niets in scène gezet."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3000 levels in 6 werelden, dagtafel, wekelijkse divisies, ranglijsten"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "Er zijn 3000 levels in 6 werelden, van Makkelijk tot Waanzinnig. Een dagtafel geeft elke speler ter wereld dezelfde uitdaging, en in wekelijkse divisies stijgen en dalen spelers tussen Brons, Zilver en Goud. De hele game is offline te spelen."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "De kroon van King Plum viel over de rand en brak in 6 stukken. Vind er 1 in elke wereld."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "Weide"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "Ruimte"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 werelden"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "Bouw uw eigen wereld"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "36 items per wereld, van huizen tot winkels en tuinen. Upgrade ze, verzamel hartjes en win beloningen."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "Elke wereld heeft plekken op de kaart waar u kunt bouwen. Kies uit 36 items en upgrade elk item in 3 stappen. Gebouwde items leveren hartjes op. Met hartjes ontgrendelt u netten, richthulpen, een hoofdstuk van het verhaal, een wereldskin en een titel voor de ranglijst."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "Ja, 15 levels: 10 in de Weide en daarna 1 in elk van de andere 5 werelden. Open de <a href=\"{base}/#play\">speelbare demo</a> op deze pagina. De volledige game met alle levels, uw eigen wereld, de dagtafel en de divisies vindt u in de app voor uw telefoon."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "Ja. Alle levels zijn offline te spelen, dus ook in de trein of in het vliegtuig. Voor de dagtafel, de ranglijsten en de divisies is een verbinding nodig. Uw resultaten worden verstuurd zodra u weer online bent."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings is een casual game die draait om stoppen op precies het juiste moment. De speler trekt een slijmpje terug in een katapult en laat het los over een tafel. Een slijmpje vlak bij de rand aan de overkant scoort tot 3 keer zoveel punten. Een slijmpje dat over de rand gaat, scoort niets."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2 slijmpjes van dezelfde soort fuseren tot 1 groter slijmpje, van kleine Blip tot King Plum. Latere tafels brengen honing, ijs, zand, trampolines, pinnen, wind en speciale slijmpjes zoals Magneet, Spook, Zwaargewicht en Vuurwerk."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "Download de trailer (MP4, 38 seconden, 540 bij 960)"
+  }
+ }
+}

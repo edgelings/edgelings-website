@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ },
+ "press_content_v": {
+  "ok": false,
+  "proposed": "3.000 livelli in 6 mondi, un mondo personale da costruire, tavolo del giorno, leghe settimanali, classifiche",
+  "why": "'il proprio mondo' has no subject to refer to in a list of features and is the only item with a definite article."
+ },
+ "press_long3": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "Cảnh chơi thật từ những màn đầu tiên. Không dàn dựng."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3.000 màn chia thành 6 thế giới, bàn hằng ngày, hạng đấu hằng tuần, bảng xếp hạng"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "Game có 3.000 màn chia thành 6 thế giới, từ Dễ đến Điên rồ. Bàn hằng ngày mang đến cùng một thử thách cho mọi người chơi trên toàn cầu, còn các hạng đấu hằng tuần đưa người chơi lên xuống giữa hạng Đồng, Bạc và Vàng. Toàn bộ game đều chơi được khi không có mạng."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "Vương miện của King Plum rơi khỏi mép bàn và vỡ thành 6 mảnh. Hãy tìm 1 mảnh ở mỗi thế giới."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "Đồng Cỏ"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "Vũ Trụ"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 thế giới"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "Xây thế giới của bạn"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "36 công trình ở mỗi thế giới, từ nhà cửa, cửa tiệm đến khu vườn. Nâng cấp, thu thập tim, nhận phần thưởng."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "Bản đồ của mỗi thế giới có những vị trí để bạn xây dựng. Chọn trong 36 công trình, rồi nâng cấp từng công trình qua 3 bậc. Công trình đã xây mang lại tim. Tim mở khóa lưới, trợ ngắm, một chương truyện, một trang phục của thế giới và một danh hiệu trên bảng xếp hạng."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "Có, 15 màn: 10 màn ở Đồng Cỏ, rồi 1 màn ở mỗi thế giới trong 5 thế giới còn lại. Hãy mở <a href=\"{base}/#play\">bản demo chơi được</a> trên trang này. Bản đầy đủ với tất cả các màn, thế giới riêng của bạn, bàn hằng ngày và các hạng đấu có trong ứng dụng điện thoại."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "Có. Tất cả các màn đều chơi được khi không có mạng, nên bạn có thể chơi trên tàu hay trên máy bay. Bàn hằng ngày, bảng xếp hạng và các hạng đấu thì cần kết nối mạng. Kết quả của bạn sẽ được gửi đi ngay khi bạn có mạng trở lại."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings là game giải trí xoay quanh việc dừng lại đúng lúc. Bạn kéo một viên slime lùi lại trên ná rồi thả cho nó trượt trên mặt bàn. Slime dừng gần mép bàn phía xa có thể nhận tới gấp 3 lần điểm. Slime rơi khỏi mép sẽ không được điểm nào."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2 slime cùng loại gộp thành 1 slime lớn hơn, từ Blip bé nhỏ cho tới King Plum. Các bàn về sau có thêm mật ong, băng, cát, bạt nhún, cọc, gió và những slime đặc biệt như Nam châm, Bóng ma, Nặng ký và Pháo hoa."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "Tải trailer (MP4, 38 giây, 540 x 960)"
+  }
+ }
+}

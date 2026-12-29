@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reuses live wording, fits 'Echtes Gameplay' line."
+ },
+ "press_content_v": {
+  "ok": true,
+  "proposed": "",
+  "why": "Compact fact row, 'eigene Welt zum Bauen' is natural."
+ },
+ "press_long3": {
+  "ok": true,
+  "proposed": "",
+  "why": "Objekte, Wiese, Weltall and Krone as live. 'man' matches press_long1."
+ }
+}

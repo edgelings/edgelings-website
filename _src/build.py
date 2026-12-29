@@ -139,13 +139,13 @@ def jsonld(code, file, desc):
                    'inLanguage': [l[2] for l in LANGS]}]
     if file == 'index.html':
         game = {'@type': ['VideoGame', 'MobileApplication'], '@id': SITE + '/#game', 'name': 'Edgelings', 'url': url_of(code, file), 'description': desc,
-                'image': SITE + '/og-image.png', 'screenshot': [SITE + f'/media/{s}.webp' for s in ('shot-edge', 'shot-merge', 'shot-honey', 'shot-ice', 'shot-king')],
+                'image': SITE + '/og-image.png', 'screenshot': [SITE + f'/media/shots/{code.lower()}/{s}.webp' for s in ('1-home', '2-play-meadow', '3-map', '4-play-candy', '5-skins', '6-play-space')],
                 'gamePlatform': ['iOS', 'Android'], 'operatingSystem': 'iOS, Android', 'applicationCategory': 'GameApplication',
                 'genre': ['Casual', 'Puzzle', 'Arcade'], 'playMode': 'SinglePlayer', 'inLanguage': hl, 'availableLanguage': [l[2] for l in LANGS],
                 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'},
                 'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'},
                 'trailer': {'@type': 'VideoObject', 'name': 'Edgelings trailer', 'description': 'Gameplay trailer of Edgelings.', 'thumbnailUrl': SITE + '/media/trailer.webp',
-                            'contentUrl': SITE + '/media/trailer.mp4', 'uploadDate': '2026-12-21T12:00:00+01:00', 'duration': 'PT44S'}}
+                            'contentUrl': SITE + '/media/trailer.mp4', 'uploadDate': '2026-12-29T12:00:00+01:00', 'duration': 'PT45S'}}
         same = [u for u in STORES.values() if u]
         if same:
             game['sameAs'] = same
@@ -332,7 +332,7 @@ def build():
     (ROOT / 'demo' / 'strings.json').write_text(json.dumps(demo, ensure_ascii=False), encoding='utf-8')
     # Press kit zip: logo, icon, key art, screenshots, trailer and slime renders.
     with zipfile.ZipFile(ROOT / 'media' / 'edgelings-press-kit.zip', 'w', zipfile.ZIP_DEFLATED) as z:
-        for p in ['img/logo.webp', 'img/icon-512.png', 'og-image.png', 'media/trailer.mp4'] + [f'media/{n}.webp' for n in ('shot-edge', 'shot-merge', 'shot-honey', 'shot-ice', 'shot-king', 'shot-complete', 'shot-demo')] \
+        for p in ['img/logo.webp', 'img/icon-512.png', 'og-image.png', 'media/trailer.mp4'] \
                 + [f'media/shots/en/{n}.webp' for n in ('1-home', '2-play-meadow', '3-map', '4-play-candy', '5-skins', '6-play-space')] + [f'media/world{i}.webp' for i in range(6)] \
                 + [f'img/{n}.webp' for n in ('slime1', 'slime2', 'slime3', 'slime4', 'slime5', 'mag', 'ghost', 'heavy', 'boom', 'myst')]:
             if (ROOT / p).exists():

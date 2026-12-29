@@ -1,0 +1,3 @@
+- video_lead: kept new.json, correct, reuses live wording.
+- press_content_v: accepted A, "il proprio" had nothing to refer to in a list.
+- press_long3: 'build with 36 items' could read as using all 36, or as materials. Now 'choose from 36', as in live faq_world_a.

@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ },
+ "press_content_v": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ },
+ "press_long3": {
+  "ok": false,
+  "proposed": "「草原」から「宇宙」まで、6つのワールドに3,000レベルを収録。プレイヤーは各ワールドで36個のアイテムを建て、King Plumの失われた王冠のかけらを1つ探します。デイリーテーブルでは世界中のプレイヤーが同じ課題に挑み、ウィークリーリーグではプレイヤーがブロンズ、シルバー、ゴールドの間を昇格・降格します。すべてのレベルをオフラインで遊べます。",
+  "why": "After '進めながら', '1つずつ' reads as collecting several pieces one after another inside a world; there is 1 per world. Also removes the 'ワールドでは...ワールドづくり' echo. '建てる' is the live verb (faq_world_a)."
+ }
+}

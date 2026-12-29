@@ -1,0 +1,3 @@
+- video_lead: kept new.json, correct, reuses live wording.
+- press_content_v: kept new.json, correct, reuses live wording.
+- press_long3: took plain verbs from A, but "choose from 36" as in live faq_world_a instead of "build with 36".

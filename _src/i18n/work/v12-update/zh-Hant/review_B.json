@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "press_content_v": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "press_long3": {
+  "ok": false,
+  "proposed": "遊戲共有3000關，分為6個世界，從「草原」到「太空」。每個世界都有36件物品可供玩家建造，還有1塊 King Plum 失落的王冠碎片等待找回。每日挑戰讓全世界的玩家面對相同的關卡，每週聯賽則讓玩家在青銅、白銀和黃金之間升降。所有關卡都能離線遊玩。",
+  "why": "'用36件物品進行建造' is translationese and makes the items sound like materials; they are what is built (live: 建好的物品). 找回 as in worlds_story."
+ }
+}

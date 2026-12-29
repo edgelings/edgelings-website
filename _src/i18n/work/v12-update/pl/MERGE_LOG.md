@@ -1,0 +1,3 @@
+- video_lead: kept new.json, correct, reuses live wording.
+- press_content_v: kept new.json, correct, reuses live wording.
+- press_long3: accepted B, lighter active wording, players choose from 36.

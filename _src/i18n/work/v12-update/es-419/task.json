@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "Partidas reales de los primeros niveles. Nada de escenas preparadas."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3000 niveles en 6 mundos, mesa diaria, ligas semanales, ranking"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "Hay 3000 niveles en 6 mundos, de Fácil a Locura. La mesa diaria plantea el mismo desafío a todos los jugadores del mundo, y las ligas semanales mueven a los jugadores entre Bronce, Plata y Oro. Todo el juego funciona sin conexión."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "La corona de King Plum se cayó por el borde y se rompió en 6 pedazos. Encuentre 1 en cada mundo."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "Prado"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "Espacio"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 mundos"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "Construya su mundo"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "36 elementos por mundo, desde casas hasta tiendas y jardines. Mejórelos, junte corazones y gane premios."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "Cada mundo tiene en su mapa lugares donde puede construir. Elija entre 36 elementos y mejore cada uno en 3 pasos. Lo que construye le da corazones. Los corazones desbloquean redes, guías de tiro, un capítulo de la historia, un aspecto del mundo y un título para el ranking."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "Sí, 15 niveles: 10 en el Prado y después 1 en cada uno de los otros 5 mundos. Abra la <a href=\"{base}/#play\">demo jugable</a> en esta página. El juego completo, con todos los niveles, su propio mundo, la mesa diaria y las ligas, está en la app para celular."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "Sí. Todos los niveles se juegan sin conexión, así que puede jugar en el tren o en el avión. La mesa diaria, el ranking y las ligas necesitan conexión. Sus resultados se envían en cuanto vuelva a estar en línea."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings es un juego casual que consiste en frenar en el momento justo. Se tira de un slime hacia atrás en una honda y se suelta para que se deslice por una mesa. Un slime cerca del borde del fondo puede multiplicar hasta por 3 sus puntos. Un slime que se pasa del borde no suma nada."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2 slimes del mismo tipo se fusionan en uno más grande, desde el pequeño Blip hasta King Plum. Las mesas posteriores suman miel, hielo, arena, trampolines, postes, viento y slimes especiales como Imán, Fantasma, Pesado y Petardo."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "Descargar el tráiler (MP4, 38 segundos, 540 por 960)"
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "Echtes Gameplay aus den ersten Leveln. Nichts gestellt."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3.000 Level in 6 Welten, Tagestisch, wöchentliche Ligen, Ranglisten"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "Es gibt 3.000 Level in 6 Welten, von Leicht bis Verrückt. Ein Tagestisch stellt alle weltweit vor dieselbe Herausforderung, und in wöchentlichen Ligen geht es zwischen Bronze, Silber und Gold auf und ab. Das gesamte Spiel ist offline spielbar."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "Die Krone von King Plum ist über die Kante gefallen und in 6 Teile zerbrochen. Finden Sie 1 Teil in jeder Welt."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "Wiese"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "Weltall"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 Welten"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "Die eigene Welt bauen"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "36 Objekte pro Welt, von Häusern bis zu Läden und Gärten. Verbessern Sie sie, sammeln Sie Herzen und gewinnen Sie Belohnungen."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "Jede Welt hat auf ihrer Karte Plätze, an denen Sie bauen können. Wählen Sie aus 36 Objekten und verbessern Sie jedes in 3 Stufen. Gebaute Objekte bringen Herzen. Herzen schalten Netze, Zielhilfen, ein Kapitel der Geschichte, einen Welt-Skin und einen Titel für die Rangliste frei."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "Ja, 15 Level: 10 auf der Wiese, dann je 1 in den anderen 5 Welten. Öffnen Sie die <a href=\"{base}/#play\">spielbare Demo</a> auf dieser Seite. Das komplette Spiel mit allen Leveln, Ihrer eigenen Welt, dem Tagestisch und den Ligen gibt es in der App fürs Handy."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "Ja. Alle Level lassen sich offline spielen, also auch im Zug oder im Flugzeug. Der Tagestisch, die Ranglisten und die Ligen brauchen eine Internetverbindung. Ihre Ergebnisse werden gesendet, sobald Sie wieder online sind."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings ist ein Casual Game, bei dem es darum geht, genau im richtigen Moment zu stoppen. Man zieht einen Slime in einer Schleuder zurück und lässt ihn über einen Tisch gleiten. Ein Slime nah an der hinteren Kante bringt bis zu 3-fache Punkte. Ein Slime, der über die Kante rutscht, bringt keine Punkte."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2 Slimes der gleichen Art verschmelzen zu einem größeren, vom kleinen Blip bis hin zu King Plum. Spätere Tische bringen Honig, Eis, Sand, Trampoline, Pins, Wind und Spezial-Slimes wie Magnet, Geist, Brocken und Knaller."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "Trailer herunterladen (MP4, 38 Sekunden, 540 x 960)"
+  }
+ }
+}

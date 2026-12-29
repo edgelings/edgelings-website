@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ },
+ "press_content_v": {
+  "ok": false,
+  "proposed": "6 दुनियाओं में 3,000 लेवल, अपनी दुनिया बनाने की सुविधा, डेली टेबल, वीकली लीग, रैंकिंग",
+  "why": "Calque of 'your own world to build', stiff in a fact list. Reuses feat4_h 'अपनी दुनिया बनाएँ' as a noun phrase."
+ },
+ "press_long3": {
+  "ok": false,
+  "proposed": "इसमें 3,000 लेवल हैं, जो घास के मैदान से अंतरिक्ष तक 6 दुनियाओं में बँटे हैं। हर दुनिया में खिलाड़ी 36 चीज़ें बनाते हैं और King Plum के खोए हुए मुकुट का 1 टुकड़ा ढूँढते हैं। डेली टेबल दुनिया भर के हर खिलाड़ी को एक जैसी चुनौती देती है, और वीकली लीग खिलाड़ियों को ब्रॉन्ज़, सिल्वर और गोल्ड के बीच ऊपर-नीचे करती हैं। सभी लेवल ऑफ़लाइन खेले जा सकते हैं।",
+  "why": "'चीज़ों से निर्माण' reads as building out of 36 materials. The items are what gets built (live: 'बनी हुई चीज़ें')."
+ }
+}

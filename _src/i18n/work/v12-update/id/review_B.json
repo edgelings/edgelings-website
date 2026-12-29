@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "press_content_v": {
+  "ok": false,
+  "proposed": "3.000 level dalam 6 dunia, dunia Anda sendiri yang bisa dibangun, meja harian, liga mingguan, peringkat",
+  "why": "'untuk dibangun' is a literal calque of 'to build'"
+ },
+ "press_long3": {
+  "ok": false,
+  "proposed": "Ada 3.000 level dalam 6 dunia, dari Padang Rumput sampai Luar Angkasa. Di setiap dunia, pemain memilih dari 36 bangunan untuk didirikan dan mencari 1 keping mahkota King Plum yang hilang. Meja harian memberi semua pemain di seluruh dunia tantangan yang sama, dan liga mingguan memindahkan pemain di antara liga Perunggu, Perak, dan Emas. Semua level bisa dimainkan offline.",
+  "why": "'membangun dengan ... bangunan' is a calque and repetitive; '1 keping' matches worlds_story and makes clear it is 1 piece per world"
+ }
+}

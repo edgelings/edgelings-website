@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "press_content_v": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "press_long3": {
+  "ok": false,
+  "proposed": "Jocul are 3.000 de niveluri în 6 lumi, de la Pajiște la Cosmos. În fiecare lume, jucătorii aleg ce să construiască dintre 36 de obiecte și caută o bucată din coroana pierdută a slime-ului King Plum. Masa zilei le oferă tuturor jucătorilor din întreaga lume aceeași provocare, iar ligile săptămânale îi mută pe jucători între Bronz, Argint și Aur. Toate nivelurile se joacă offline.",
+  "why": "\"construiesc cu 36 de obiecte\" is a calque of \"build with\" and reads as if the items were tools. The live FAQ says \"Alegeți dintre 36 de obiecte\"."
+ }
+}

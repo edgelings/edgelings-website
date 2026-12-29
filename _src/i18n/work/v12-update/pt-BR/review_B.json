@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reuses live wording."
+ },
+ "press_content_v": {
+  "ok": true,
+  "proposed": "",
+  "why": "'seu próprio mundo' as in the live FAQ."
+ },
+ "press_long3": {
+  "ok": true,
+  "proposed": "",
+  "why": "Prado, Espaço, itens, pedaço as live. 'você' matches press_long1."
+ }
+}

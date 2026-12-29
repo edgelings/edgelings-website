@@ -1,0 +1,3 @@
+- video_lead: kept new.json, correct, reuses live wording.
+- press_content_v: accepted B, removes a calque.
+- press_long3: accepted B over A, says players choose from 36 and 1 piece per world.

@@ -1,0 +1,17 @@
+{
+ "video_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ },
+ "press_content_v": {
+  "ok": true,
+  "proposed": "",
+  "why": "Accurate, natural, matches live wording and glossary."
+ },
+ "press_long3": {
+  "ok": false,
+  "proposed": "Game có 3.000 màn chia thành 6 thế giới, từ Đồng Cỏ đến Vũ Trụ. Ở mỗi thế giới, người chơi xây dựng với 36 công trình và đi tìm 1 mảnh vương miện thất lạc của King Plum. Bàn hằng ngày mang đến cùng một thử thách cho mọi người chơi trên toàn cầu, còn các hạng đấu hằng tuần đưa người chơi lên xuống giữa hạng Đồng, Bạc và Vàng. Tất cả các màn đều chơi được khi không có mạng.",
+  "why": "'có ... 1 mảnh ... để tìm' is a calque and first reads as if the player already has the piece. Plain verbs are natural."
+ }
+}

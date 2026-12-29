@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "前幾關的真實遊戲畫面，沒有任何擺拍。"
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "6個世界共3000關、每日挑戰、每週聯賽、排行榜"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "遊戲共有3000關，分為6個世界，從「簡單」到「瘋狂」。每日挑戰讓全世界的玩家面對相同的關卡，每週聯賽則讓玩家在青銅、白銀和黃金之間升降。整個遊戲都能離線遊玩。"
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "King Plum 的王冠掉出桌邊，碎成6塊。在每個世界找回1塊。"
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "草原"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "太空"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6個世界"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "打造專屬世界"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "每個世界36件物品，從房屋到商店和花園。升級它們、收集愛心、贏得獎勵。"
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "每個世界的地圖上都有可以建造的地點。從36件物品中挑選，再分3個階段升級每一件。建好的物品會帶來愛心。愛心可以解鎖安全網、瞄準輔助、1章故事、世界造型，以及排行榜稱號。"
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "可以，能玩15關：先在「草原」玩10關，再到其他5個世界各玩1關。請開啟本頁的<a href=\"{base}/#play\">線上試玩</a>。包含所有關卡、專屬世界、每日挑戰和聯賽的完整版，請使用手機 App。"
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "可以。所有關卡都能離線遊玩，在火車或飛機上也沒問題。每日挑戰、排行榜和聯賽需要連線。恢復連線後，您的成績會自動上傳。"
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings 是一款講究在最恰當時機停下來的休閒遊戲。您要把彈弓上的史萊姆往後拉，再放手讓它滑過桌面。停在另一頭桌邊附近的史萊姆最多可拿到3倍分數，衝出桌邊的史萊姆一分都拿不到。"
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2隻同種的史萊姆會合體成更大的1隻，從小小的 Blip 一路合到 King Plum。後面的桌子還會加入蜂蜜、冰面、沙地、彈跳床、木樁、風，以及磁鐵、幽靈、重量級和煙火等特殊史萊姆。"
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "下載預告片（MP4，38秒，540 x 960）"
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "शुरुआती लेवल का असली गेमप्ले। कोई बनावटी फ़ुटेज नहीं।"
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "6 दुनियाओं में 3,000 लेवल, डेली टेबल, वीकली लीग, रैंकिंग"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "इसमें 3,000 लेवल हैं, जो आसान से क्रेज़ी तक 6 दुनियाओं में बँटे हैं। डेली टेबल दुनिया भर के हर खिलाड़ी को एक जैसी चुनौती देती है, और वीकली लीग खिलाड़ियों को ब्रॉन्ज़, सिल्वर और गोल्ड के बीच ऊपर-नीचे करती हैं। पूरा गेम ऑफ़लाइन खेला जा सकता है।"
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "King Plum का मुकुट किनारे के पार गिरकर 6 टुकड़ों में टूट गया। हर दुनिया में 1 टुकड़ा ढूँढें।"
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "घास का मैदान"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "अंतरिक्ष"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 दुनियाएँ"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "अपनी दुनिया बनाएँ"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "हर दुनिया में 36 चीज़ें, घरों से लेकर दुकानों और बगीचों तक। इन्हें अपग्रेड करें, दिल जमा करें, इनाम जीतें।"
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "हर दुनिया के नक्शे पर कुछ जगहें हैं, जहाँ निर्माण किया जा सकता है। 36 चीज़ों में से चुनें, फिर हर एक को 3 चरणों में अपग्रेड करें। बनी हुई चीज़ें दिल देती हैं। दिलों से जाल, निशाना गाइड, कहानी का एक अध्याय, उस दुनिया की एक स्किन और रैंकिंग के लिए एक उपाधि अनलॉक होते हैं।"
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "हाँ, 15 लेवल: घास के मैदान में 10, फिर बाकी 5 दुनियाओं में से हर एक में 1। इसके लिए इसी पेज पर <a href=\"{base}/#play\">ब्राउज़र डेमो</a> खोलें। सभी लेवल, आपकी अपनी दुनिया, डेली टेबल और लीग वाला पूरा गेम फ़ोन ऐप में है।"
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "हाँ। सभी लेवल ऑफ़लाइन खेले जा सकते हैं, इसलिए ट्रेन या प्लेन में भी गेम चलता है। डेली टेबल, रैंकिंग और लीग के लिए इंटरनेट कनेक्शन ज़रूरी है। दोबारा ऑनलाइन होते ही आपके नतीजे भेज दिए जाते हैं।"
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings एक कैज़ुअल गेम है, जिसमें सारा खेल बिल्कुल सही पल पर रुकने का है। गुलेल में स्लाइम को पीछे खींचकर टेबल पर छोड़ा जाता है। दूर वाले किनारे के पास रुकने वाले स्लाइम को 3 गुना तक पॉइंट मिलते हैं। किनारे के पार जाने वाले स्लाइम को कोई पॉइंट नहीं मिलता।"
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "एक ही किस्म के 2 स्लाइम मर्ज होकर बड़ा स्लाइम बनते हैं, नन्हे Blip से लेकर King Plum तक। आगे की टेबल पर शहद, बर्फ़, रेत, ट्रैम्पोलिन, खूँटियाँ, हवा और चुंबक, भूत, भारी और फुलझड़ी जैसे स्पेशल स्लाइम जुड़ते हैं।"
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "ट्रेलर डाउनलोड करें (MP4, 38 सेकंड, 540 x 960)"
+  }
+ }
+}

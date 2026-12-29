@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "초반 레벨의 실제 플레이 영상이에요. 연출 화면은 없어요."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "6개 월드의 3,000개 레벨, 오늘의 테이블, 주간 리그, 랭킹"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "쉬움부터 크레이지까지 6개 월드에 걸쳐 3,000개 레벨이 있어요. 오늘의 테이블은 전 세계 모든 플레이어에게 같은 도전을 주고, 주간 리그에서는 플레이어들이 브론즈, 실버, 골드 사이를 오가요. 게임 전체를 오프라인으로 플레이할 수 있어요."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "King Plum의 왕관이 테이블 끝 너머로 떨어져 6조각으로 부서졌어요. 월드마다 1조각씩 찾아보세요."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "초원"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "우주"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6개 월드"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "나만의 월드 만들기"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "월드마다 아이템 36개. 집부터 상점, 정원까지. 업그레이드하고, 하트를 모으고, 보상을 받으세요."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "월드마다 지도에 건설할 수 있는 자리가 있어요. 아이템 36개 중에서 골라 짓고, 각각 3단계로 업그레이드할 수 있어요. 지은 아이템은 하트를 줘요. 하트를 모으면 그물, 조준 도우미, 스토리 챕터, 월드 스킨, 랭킹 칭호가 열려요."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "네, 15개 레벨을 플레이할 수 있어요. 초원에서 10개, 나머지 5개 월드에서 1개씩이에요. 이 페이지에서 <a href=\"{base}/#play\">플레이 가능한 데모</a>를 열어 보세요. 모든 레벨, 나만의 월드, 오늘의 테이블, 리그가 포함된 정식 게임은 휴대폰 앱에서 즐길 수 있어요."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "네. 모든 레벨을 오프라인으로 플레이할 수 있어서 기차나 비행기에서도 즐길 수 있어요. 오늘의 테이블, 랭킹, 리그는 인터넷 연결이 필요해요. 기록은 다시 온라인에 연결되면 전송돼요."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings는 딱 알맞은 순간에 멈추는 것이 핵심인 캐주얼 게임이에요. 새총에 건 슬라임을 뒤로 당겼다가 놓아 테이블 위로 보내요. 반대편 끝 가까이 멈춘 슬라임은 최대 3배 점수를 얻어요. 끝을 넘어간 슬라임은 0점이에요."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "같은 종류의 슬라임 2마리는 합체해 더 큰 슬라임이 되고, 작은 Blip부터 King Plum까지 커져요. 이후 테이블에는 꿀, 얼음, 모래, 트램펄린, 말뚝, 바람, 그리고 자석, 유령, 묵직이, 폭죽 같은 스페셜 슬라임이 추가돼요."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "트레일러 다운로드(MP4, 38초, 540x960)"
+  }
+ }
+}

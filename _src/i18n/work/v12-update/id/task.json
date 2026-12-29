@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "Gameplay asli dari level awal. Tanpa rekayasa."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3.000 level dalam 6 dunia, meja harian, liga mingguan, peringkat"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "Ada 3.000 level dalam 6 dunia, dari Mudah sampai Gila. Meja harian memberi semua pemain di seluruh dunia tantangan yang sama, dan liga mingguan memindahkan pemain di antara liga Perunggu, Perak, dan Emas. Seluruh game bisa dimainkan offline."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "Mahkota King Plum jatuh dari tepi dan pecah menjadi 6 keping. Temukan 1 keping di setiap dunia."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "Padang Rumput"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "Luar Angkasa"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 dunia"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "Bangun dunia Anda"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "36 bangunan di setiap dunia, dari rumah sampai kedai dan taman. Tingkatkan, kumpulkan hati, raih hadiah."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "Setiap dunia punya lokasi di petanya untuk membangun. Pilih dari 36 bangunan, lalu tingkatkan masing-masing dalam 3 tahap. Bangunan yang selesai memberi hati. Hati membuka jaring, bantuan bidik, satu bab cerita, skin dunia, dan gelar untuk peringkat."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "Ya, 15 level: 10 di Padang Rumput, lalu masing-masing 1 level di 5 dunia lainnya. Buka <a href=\"{base}/#play\">demo yang bisa dimainkan</a> di halaman ini. Game lengkap dengan semua level, dunia Anda sendiri, meja harian, dan liga tersedia di aplikasi ponsel."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "Ya. Semua level bisa dimainkan offline, jadi Anda tetap bisa main di kereta atau pesawat. Meja harian, peringkat, dan liga memerlukan koneksi internet. Hasil Anda dikirim begitu Anda kembali online."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings adalah game kasual tentang berhenti tepat pada saatnya. Anda menarik slime ke belakang di ketapel, lalu melepaskannya melintasi meja. Slime yang berhenti di dekat tepi seberang mendapat poin hingga 3 kali lipat. Slime yang melewati tepi tidak mendapat poin sama sekali."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2 slime sejenis bergabung menjadi slime yang lebih besar, dari Blip yang mungil hingga King Plum. Meja berikutnya menghadirkan madu, es, pasir, trampolin, pasak, angin, dan slime spesial seperti Magnet, Hantu, Berat, dan Kembang Api."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "Unduh trailer (MP4, 38 detik, 540 x 960)"
+  }
+ }
+}

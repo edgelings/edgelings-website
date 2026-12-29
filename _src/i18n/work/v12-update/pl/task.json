@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "Prawdziwa rozgrywka z pierwszych poziomów. Bez reżyserowanych ujęć."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3000 poziomów w 6 światach, stół dnia, cotygodniowe ligi, rankingi"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "Gra oferuje 3000 poziomów w 6 światach, od „Łatwy” po „Szalony”. Stół dnia stawia przed każdym graczem na świecie to samo wyzwanie, a w cotygodniowych rozgrywkach gracze przechodzą między ligami: Brąz, Srebro i Złoto. Cała gra działa offline."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "Korona glutka King Plum spadła za krawędź i rozpadła się na 6 kawałków. W każdym świecie czeka 1 z nich."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "Łąka"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "Kosmos"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 światów"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "Zbuduj własny świat"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "36 obiektów w każdym świecie, od domów po sklepy i ogrody. Można je ulepszać, zbierać serca i zdobywać nagrody."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "Na mapie każdego świata są miejsca do zabudowy. Do wyboru jest 36 obiektów, a każdy można ulepszyć w 3 krokach. Zbudowane obiekty dają serca. Serca odblokowują siatki, celowniki, rozdział historii, skórkę świata i tytuł do rankingu."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "Tak, 15 poziomów: 10 na łące, a potem po 1 w każdym z pozostałych 5 światów. Wystarczy otworzyć <a href=\"{base}/#play\">grywalne demo</a> na tej stronie. Pełna gra ze wszystkimi poziomami, własnym światem, stołem dnia i ligami jest dostępna w aplikacji na telefon."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "Tak. Wszystkie poziomy działają offline, więc można grać w pociągu czy w samolocie. Stół dnia, rankingi i ligi wymagają połączenia z internetem. Wyniki zostają wysłane po powrocie do sieci."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings to casualowa gra o zatrzymaniu się dokładnie w odpowiednim momencie. Glutka odciąga się w procy i puszcza po stole. Glutek przy dalszej krawędzi zdobywa nawet 3 razy więcej punktów. Glutek, który spadnie za krawędź, nie zdobywa nic."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2 glutki tego samego rodzaju łączą się w większego, od małego glutka Blip aż po King Plum. Na kolejnych stołach pojawiają się miód, lód, piasek, trampoliny, kołki, wiatr i glutki specjalne, takie jak Magnes, Duch, Ciężki i Petarda."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "Pobierz zwiastun (MP4, 38 sekund, 540 na 960)"
+  }
+ }
+}

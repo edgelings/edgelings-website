@@ -1,0 +1,69 @@
+{
+ "task": {
+  "video_lead": {
+   "en_new": "Real gameplay from the current version. No staged footage.",
+   "en_old": "Real gameplay from the first levels. No staged footage.",
+   "live_old": "Справжній геймплей перших рівнів. Жодних постановочних кадрів."
+  },
+  "press_content_v": {
+   "en_new": "3,000 levels in 6 worlds, your own world to build, daily table, weekly leagues, rankings",
+   "en_old": "3,000 levels in 6 tiers, daily table, weekly leagues, rankings",
+   "live_old": "3 000 рівнів у 6 світах, стіл дня, щотижневі ліги, рейтинги"
+  },
+  "press_long3": {
+   "en_new": "There are 3,000 levels in 6 worlds, from the Meadow to Space. In every world, players build with 36 items and look for a piece of King Plum's lost crown. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. All levels play offline.",
+   "en_old": "There are 3,000 levels in 6 tiers, from Easy to Crazy. A daily table gives every player in the world the same challenge, and weekly leagues move players between Bronze, Silver and Gold. The whole game plays offline.",
+   "live_old": "У грі 3 000 рівнів у 6 світах, від світу Легкий до світу Шалений. Стіл дня дає всім гравцям в усьому світі однакове випробування, а щотижневі ліги переміщують гравців між Бронзою, Сріблом і Золотом. Уся гра працює офлайн."
+  }
+ },
+ "live_context": {
+  "worlds_story": {
+   "en": "King Plum's crown fell over the edge and broke into 6 pieces. Find 1 in every world.",
+   "live": "Корона King Plum упала за край і розбилася на 6 уламків. Знайдіть по 1 у кожному світі."
+  },
+  "world1_h": {
+   "en": "Meadow",
+   "live": "Галявина"
+  },
+  "world6_h": {
+   "en": "Space",
+   "live": "Космос"
+  },
+  "fact_worlds": {
+   "en": "6 worlds",
+   "live": "6 світів"
+  },
+  "feat4_h": {
+   "en": "Build your world",
+   "live": "Будуйте свій світ"
+  },
+  "feat4_p": {
+   "en": "36 items per world, from houses to shops and gardens. Upgrade them, collect hearts, win rewards.",
+   "live": "36 споруд у кожному світі, від будиночків до магазинчиків і садів. Покращуйте їх, збирайте серця, отримуйте нагороди."
+  },
+  "faq_world_a": {
+   "en": "Every world has spots on its map where you can build. Choose from 36 items, then upgrade each one in 3 steps. Built items give hearts. Hearts unlock nets, aim helpers, a story chapter, a world costume and a title for the rankings.",
+   "live": "У кожному світі на карті є місця для будівництва. Виберіть одну з 36 споруд, а потім покращте кожну у 3 етапи. Збудовані споруди дають серця. Серця відкривають сітки, приціли, розділ історії, скін світу і титул для рейтингу."
+  },
+  "faq_browser_a": {
+   "en": "Yes, 15 levels: 10 in the Meadow, then 1 in each of the other 5 worlds. Open the <a href=\"{base}/#play\">playable demo</a> on this page. The full game with all levels, your own world, the daily table and leagues is in the phone app.",
+   "live": "Так, 15 рівнів: 10 на Галявині і по 1 у кожному з інших 5 світів. Відкрийте <a href=\"{base}/#play\">ігрове демо</a> на цій сторінці. Повна гра з усіма рівнями, власним світом, столом дня і лігами доступна в застосунку для телефона."
+  },
+  "faq_offline_a": {
+   "en": "Yes. All levels play offline, so it works on a train or a plane. The daily table, rankings and leagues need a connection. Your results are sent once you are back online.",
+   "live": "Так. Усі рівні можна проходити офлайн, тож грати можна в потязі чи літаку. Для столу дня, рейтингів і ліг потрібне з'єднання з інтернетом. Ваші результати буде надіслано, щойно ви знову будете онлайн."
+  },
+  "press_long1": {
+   "en": "Edgelings is a casual game about stopping at exactly the right moment. You pull a slime back in a sling and let it go across a table. A slime near the far edge scores up to 3 times the points. A slime that goes over the edge scores nothing.",
+   "live": "Edgelings є казуальною грою про те, як зупинитися точно в потрібний момент. Ви відтягуєте слайма в рогатці й запускаєте його по столу. Слайм біля дальнього краю приносить до 3 разів більше балів. Слайм, який падає за край, не приносить нічого."
+  },
+  "press_long2": {
+   "en": "2 slimes of the same kind merge into a bigger one, from little Blip up to King Plum. Later tables add honey, ice, sand, trampolines, pegs, wind and special slimes such as Magnet, Ghost, Heavy and Sparkler.",
+   "live": "2 однакові слайми зливаються в одного більшого, від маленького Blip аж до King Plum. На наступних столах з'являються мед, лід, пісок, батути, кілочки, вітер і особливі слайми, як-от Магніт, Привид, Важкий та Іскорка."
+  },
+  "press_trailer_dl": {
+   "en": "Download the trailer (MP4, 38 seconds, 540 by 960)",
+   "live": "Завантажити трейлер (MP4, 38 секунд, 540 на 960)"
+  }
+ }
+}

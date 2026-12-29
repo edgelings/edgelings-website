@@ -1,0 +1,3 @@
+- video_lead: kept new.json, correct, reuses live wording.
+- press_content_v: accepted A, removes a calque.
+- press_long3: merged A and B: items are not materials. A rejected as worded, it says players build all 36. "Choose from 36" as in live faq_world_a.
