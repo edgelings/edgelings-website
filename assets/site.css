@@ -127,9 +127,11 @@ a.badge:hover{transform:translateY(-2px);color:#fff}
 .steps b{flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:3px solid var(--ink);background:linear-gradient(180deg,var(--gold),var(--gold2));font:var(--dw) 20px var(--display);color:#fff;text-shadow:0 2px 0 var(--ink)}
 .overlay{position:fixed;inset:0;z-index:100;background:#1b1233;display:none}
 .overlay.on{display:block}
-.overlay iframe{width:100%;height:100%;border:0}
-.overlay .close{position:absolute;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:2}
+/* The Close button never covers the game: upright it has its own strip below, sideways it sits in the empty corner. */
+.overlay iframe{display:block;width:100%;height:calc(100% - 68px - env(safe-area-inset-bottom));border:0}
+.overlay .close{position:absolute;bottom:calc(12px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:2}
 .overlay .close:hover{transform:translateX(-50%)}
+@media (orientation:landscape){.overlay iframe{height:100%}.overlay .close,.overlay .close:hover{top:12px;bottom:auto;left:auto;right:calc(12px + env(safe-area-inset-right));transform:none}}
 
 /* Scoring strip */
 .score{max-width:880px;margin:0 auto;background:linear-gradient(180deg,var(--cream),var(--cream2));border:4px solid var(--ink);border-radius:28px;padding:24px;box-shadow:0 8px 0 rgba(10,5,25,.5);color:var(--ink)}
@@ -297,7 +299,7 @@ footer button.linkish:hover{color:var(--gold)}
   .steps{max-width:420px;margin:0 auto 24px}
   .cards{grid-template-columns:1fr 1fr}
   .cast{grid-template-columns:repeat(3,1fr)}
-  .loops{grid-template-columns:repeat(3,1fr);gap:10px}
+  .loops{grid-template-columns:repeat(3,1fr);gap:18px;width:100%;max-width:660px}
   footer .grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:620px){
@@ -306,7 +308,10 @@ footer button.linkish:hover{color:var(--gold)}
   section.block{padding:48px 0}
   .cards{grid-template-columns:1fr}
   .cast{grid-template-columns:1fr 1fr}
-  .loop h3{font-size:16px}.loop p{display:none}
+  /* Phones: the 3 clips are a row to swipe, large enough to follow the game. */
+  .loops{display:flex;gap:18px;max-width:none;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 8px 22px;scrollbar-width:none}
+  .loops::-webkit-scrollbar{display:none}
+  .loop{flex:0 0 62%;max-width:240px;scroll-snap-align:center}
   .badge{min-width:0;flex:1 1 140px;padding:9px 12px}
   .badge b{font-size:18px}
   .heroart .f1{left:-26px;width:76px}
