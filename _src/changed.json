@@ -1,0 +1,298 @@
+{
+ "https://edgelings.com/": {
+  "hash": "277f88dfe122044cf0de6be30b959e2b",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/id/": {
+  "hash": "2cd20013f60514d8efe167a41f6d4fad",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/de/": {
+  "hash": "183049b197a5f4695d0f27b97668bb96",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/es/": {
+  "hash": "72627b942be5e9e1d9a06069178fb26c",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/es-419/": {
+  "hash": "dba525e4df44f978913315ff2881a4fa",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/fr/": {
+  "hash": "139580464e0b41b7ceef41ed96ccc8b0",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/hr/": {
+  "hash": "738db11d34811ede6ecaa0e15ecd9ef5",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/it/": {
+  "hash": "443389839bda25a4fa791fb6b0bc2a22",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/nl/": {
+  "hash": "81642d02e38a649cebd7068d2dde6fed",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pl/": {
+  "hash": "3b19ea7a891d74074d50642be62d3b5a",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pt/": {
+  "hash": "be9539ce1e4eeef37a7c5239e097c09d",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pt-br/": {
+  "hash": "fb45a76d021296446c79b6a48dfafa2a",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ro/": {
+  "hash": "d3891e7bd8de169c40827cdf37cbe478",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/sl/": {
+  "hash": "4927a18251cf2a62bd981f718b17393b",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/vi/": {
+  "hash": "5ad68496bd3f1e0805b017b1cda75c66",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/tr/": {
+  "hash": "3c8977c9d2eff3aea27ea28d958fa4bf",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ru/": {
+  "hash": "39c294a661579fcc04a5d32a725c91c1",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/uk/": {
+  "hash": "447f1c027b418c428cb595f1dc0ad8d1",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/hi/": {
+  "hash": "5f6bc4b1351e80f905b6145cf26c0611",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/th/": {
+  "hash": "8ef48f5f6ab77ea68b2d5c6068e315be",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ja/": {
+  "hash": "867411765195e520ef0c2f87c812161b",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ko/": {
+  "hash": "88fb394208e4d3c5da8bf5ee47ec002b",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/zh-hans/": {
+  "hash": "62d2a573241d0fdc52ab678b1cc043b7",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/zh-hant/": {
+  "hash": "e8bd5b0dff6aa6b0e2f8d0fd4c83b933",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/support.html": {
+  "hash": "8ec58876e244d7ba9f1e726e47c42ac4",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/id/support.html": {
+  "hash": "d13d575fc091c33a75c17730c1d0ec79",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/de/support.html": {
+  "hash": "9336ae1970d05ab789a4d3fccd6c5c3a",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/es/support.html": {
+  "hash": "b91370f5e82380327289d536c1043a67",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/es-419/support.html": {
+  "hash": "0bbfd82da229ef8a8eb2d8153782fb40",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/fr/support.html": {
+  "hash": "0db631724da18b2c9b93cc4287c32b8a",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/hr/support.html": {
+  "hash": "bdb80681545531933e2e84aa08a59c96",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/it/support.html": {
+  "hash": "ec2cbb352e4a02f2fe87e8f47e3c8aed",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/nl/support.html": {
+  "hash": "beafd552073bfc0db8c8dad8b43b89a1",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pl/support.html": {
+  "hash": "8f479ffa062f3b83dbea1ba216b3a4a5",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pt/support.html": {
+  "hash": "3ee7476e0c695b5f6b4451cacc8a61bb",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pt-br/support.html": {
+  "hash": "afa295315c2b0f6efef34c5524ff3bcd",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ro/support.html": {
+  "hash": "7cb40034569852916988f25663fe1cd6",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/sl/support.html": {
+  "hash": "beaf2d788ec9f08e46656bf64edd157b",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/vi/support.html": {
+  "hash": "247f3d27e242dde4e23c678372626de7",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/tr/support.html": {
+  "hash": "ed8db9881696a0075d055663cbf04ee4",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ru/support.html": {
+  "hash": "59ad11cab30df7817c53e39fd9bd5395",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/uk/support.html": {
+  "hash": "632d9552416f5c8e4657cd32d22fff78",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/hi/support.html": {
+  "hash": "78b90b40830018430cced83d99d2a43c",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/th/support.html": {
+  "hash": "d7d59b38a9b87ce391ba487efee016ff",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ja/support.html": {
+  "hash": "c1cd30c960e426ad8aad419a518f4c82",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ko/support.html": {
+  "hash": "3595bfc9f0aeb176e97e8eb357e33bd9",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/zh-hans/support.html": {
+  "hash": "a6587bd7d9cb90da356d754ce042635d",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/zh-hant/support.html": {
+  "hash": "e021cd7a860f7a9189d79efbbf459584",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/press.html": {
+  "hash": "40370e0966934ff059c46d6c7e864a8e",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/id/press.html": {
+  "hash": "d9ab0941fc577e38a2378604811e3a78",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/de/press.html": {
+  "hash": "0e3e302aa97ac9a4d2f0e127c8412951",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/es/press.html": {
+  "hash": "7175e4163ba29bb75a295cf5bd1e575a",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/es-419/press.html": {
+  "hash": "803e4c63627e3723760b3cb1943650e9",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/fr/press.html": {
+  "hash": "b6bd451e337560b6f7083a33672503d1",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/hr/press.html": {
+  "hash": "ab9059205d005739b36f4dd893d7a7ab",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/it/press.html": {
+  "hash": "a80509f74145140e32412a71398beaf8",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/nl/press.html": {
+  "hash": "0eb57286b30289ed0062bc75649bc9c1",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pl/press.html": {
+  "hash": "3f0a4dded16e0f78d4ef983dc4dec66c",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pt/press.html": {
+  "hash": "b4a0532aef727c894e41c203f6780f74",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/pt-br/press.html": {
+  "hash": "2d84c5a148d6972334d9e72961f9d56c",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ro/press.html": {
+  "hash": "0e65859ff8b6e9c5d2da3f3b212a1b9c",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/sl/press.html": {
+  "hash": "65f3c89149a1a905647e3f8198ac6c40",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/vi/press.html": {
+  "hash": "b3c11499d4c1514b051175a1de8352ad",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/tr/press.html": {
+  "hash": "f46cca0b879e6690adc44d418dc04260",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ru/press.html": {
+  "hash": "754fda5d99b0b72ad0700be8975a4bf5",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/uk/press.html": {
+  "hash": "8fe8ffcfc1ede79ec6086572d0e5bde0",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/hi/press.html": {
+  "hash": "67e021e61e0791c0e078eb41a993e624",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/th/press.html": {
+  "hash": "0056bfdecd0a26d1b8718ec4326f5ef8",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ja/press.html": {
+  "hash": "7841daa7e675fcd150cbea649b314ff5",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/ko/press.html": {
+  "hash": "e6475ba69c9fbfb7a82d7bdc5c0cbc50",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/zh-hans/press.html": {
+  "hash": "0f9c9df2bdbc513e83ebfa9715809c06",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/zh-hant/press.html": {
+  "hash": "96f7d3edac2c72ffcc52109d5d02bf59",
+  "date": "2026-12-30"
+ },
+ "https://edgelings.com/privacy.html": {
+  "hash": "23f2068f7e9cbd48e2429cb81f0c3fcb",
+  "date": "2026-11-26"
+ },
+ "https://edgelings.com/terms.html": {
+  "hash": "2a0435e4c1aa5e3ce3be26662358af5c",
+  "date": "2026-11-26"
+ }
+}

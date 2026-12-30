@@ -59,8 +59,11 @@
   $$('a[data-store]').forEach(function (a) {
     a.addEventListener('click', function () { track('store_click', { store: a.getAttribute('data-store'), placement: a.getAttribute('data-place') || '' }); });
   });
-  $$('a[href="/get"]').forEach(function (a) {
-    a.addEventListener('click', function () { track('get_click', { placement: a.getAttribute('data-place') || '' }); });
+  /* On a phone or tablet every Get button opens the right store at once, without the /get page in between. */
+  var mine = ios ? 'ios' : android ? 'android' : '', store = mine && C.stores && C.stores[mine];
+  $$('a[href$="/get"]').forEach(function (a) {
+    if (store) { a.href = store; a.rel = 'noopener'; }
+    a.addEventListener('click', function () { track('get_click', { placement: a.getAttribute('data-place') || '', store: store ? mine : '' }); });
   });
 
   /* ---------- Hero loop: pause button, reduced motion, off-screen pause ---------- */

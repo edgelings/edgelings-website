@@ -9,14 +9,18 @@
   Work files, briefs and glossaries: _src/i18n/work/.
 GitHub Pages does not publish folders that start with an underscore, so _src never goes live.
 """
-import hashlib, html, json, pathlib, re, zipfile
+import datetime, hashlib, html, json, pathlib, re, sys, zipfile
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from pagehash import page_hash
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / '_src'
 SITE = 'https://edgelings.com'
-# Real date of the last content change, for the sitemap. Set UPDATED with every release that changes page content.
-UPDATED = '2026-12-30'
-UPDATED_FILE = {'privacy.html': '2026-11-26', 'terms.html': '2026-11-26'}
+# Date of the last real content change per page, kept by the build itself. The sitemap and indexnow.py read it.
+CHANGED_FILE = pathlib.Path(__file__).resolve().parent / 'changed.json'
+CHANGED = json.loads(CHANGED_FILE.read_text(encoding='utf-8')) if CHANGED_FILE.exists() else {}
 CFG = json.loads((SRC / 'config.json').read_text(encoding='utf-8'))
 STORES = CFG['stores']
 
@@ -192,7 +196,7 @@ def shell(code, file, title, desc, key, body, translated):
         head += '\n<link rel="preload" href="/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>'
     app_banner = f'<meta name="apple-itunes-app" content="app-id={CFG["appStoreId"]}">' if CFG.get('appStoreId') and CFG.get('smartBanner') else ''
     edg = json.dumps({'sb': CFG['supabaseUrl'], 'sbKey': CFG['supabaseKey'], 'ph': CFG['posthogKey'], 'phHost': CFG['posthogHost'],
-                      'lang': code, 'get': b + '/get', 'suggest': SUGGEST if translated else {}}, ensure_ascii=False)
+                      'lang': code, 'get': b + '/get', 'stores': STORES, 'suggest': SUGGEST if translated else {}}, ensure_ascii=False)
     # Language menu: same page in every language. English-only pages offer the home page of each language.
     target = file if translated else 'index.html'
     menu = ''.join(f'<a href="{url_of(l[0], target).replace(SITE, "")}" hreflang="{l[2]}" lang="{l[2]}" data-setlang="{l[0]}"{cur if l[0] == code else ""}>{l[3]}</a>' for l in LANGS)
@@ -279,7 +283,7 @@ def sitemap():
             alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l[2]}" href="{url_of(l[0], file)}"/>' for l in LANGS) if translated else ''
             if translated:
                 alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{url_of("en", file)}"/>'
-            out.append(f'<url><loc>{url_of(code, file)}</loc><lastmod>{UPDATED_FILE.get(file, UPDATED)}</lastmod>{alts}</url>')
+            out.append(f'<url><loc>{url_of(code, file)}</loc><lastmod>{CHANGED[url_of(code, file)]['date']}</lastmod>{alts}</url>')
     out.append('</urlset>')
     return '\n'.join(out) + '\n'
 
@@ -315,7 +319,7 @@ def llms():
 def build():
     global SUGGEST
     SUGGEST = suggest_map()
-    count = 0
+    count, changed = 0, []
     for file, tk, dk, key, translated in PAGES:
         tpl = (SRC / 'pages' / file).read_text(encoding='utf-8')
         for code, folder, *_ in (LANGS if translated else LANGS[:1]):
@@ -324,8 +328,16 @@ def build():
             body = fill(code, tpl)
             out = ROOT / folder / file if folder else ROOT / file
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(shell(code, file, title, desc, key, body, translated), encoding='utf-8', newline='\n')
+            page = shell(code, file, title, desc, key, body, translated)
+            out.write_text(page, encoding='utf-8', newline='\n')
             count += 1
+            if file in INDEXED:
+                u, h = url_of(code, file), page_hash(page)
+                if CHANGED.get(u, {}).get('hash') != h:
+                    CHANGED[u] = {'hash': h, 'date': datetime.date.today().isoformat()}
+                    changed.append(u)
+    CHANGED_FILE.write_text(json.dumps(CHANGED, indent=1), encoding='utf-8', newline='\n')
+    print('pages with new content:', len(changed))
     (ROOT / 'sitemap.xml').write_text(sitemap(), encoding='utf-8')
     (ROOT / 'llms.txt').write_text(llms(), encoding='utf-8', newline='\n')
     # Texts of the demo's own menu screens, in every language. Read by /demo/ at start.
