@@ -2,7 +2,7 @@
   "_note": "Public settings for the website. Paste the store links into stores once the game is live, then run python _src/build.py. Set smartBanner to true once the App Store page is public.",
   "stores": {
     "ios": "https://apps.apple.com/app/id6836491444",
-    "android": ""
+    "android": "https://play.google.com/store/apps/details?id=com.edgelings.app"
   },
   "appStoreId": "6836491444",
   "smartBanner": true,

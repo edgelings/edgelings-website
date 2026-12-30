@@ -14,7 +14,9 @@ import hashlib, html, json, pathlib, re, zipfile
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / '_src'
 SITE = 'https://edgelings.com'
-UPDATED = '2026-11-19'
+# Real date of the last content change, for the sitemap. Set UPDATED with every release that changes page content.
+UPDATED = '2026-12-30'
+UPDATED_FILE = {'privacy.html': '2026-11-26', 'terms.html': '2026-11-26'}
 CFG = json.loads((SRC / 'config.json').read_text(encoding='utf-8'))
 STORES = CFG['stores']
 
@@ -277,7 +279,7 @@ def sitemap():
             alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l[2]}" href="{url_of(l[0], file)}"/>' for l in LANGS) if translated else ''
             if translated:
                 alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{url_of("en", file)}"/>'
-            out.append(f'<url><loc>{url_of(code, file)}</loc><lastmod>{UPDATED}</lastmod>{alts}</url>')
+            out.append(f'<url><loc>{url_of(code, file)}</loc><lastmod>{UPDATED_FILE.get(file, UPDATED)}</lastmod>{alts}</url>')
     out.append('</urlset>')
     return '\n'.join(out) + '\n'
 

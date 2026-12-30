@@ -12,7 +12,7 @@ Edgelings is a casual mobile game for iPhone, iPad and Android, made by Matej Me
 - Modes: levels, a daily table that is the same for every player, weekly leagues (Bronze, Silver, Gold), rankings
 - Offline: all levels play offline
 - Languages: English, Bahasa Indonesia, Deutsch, Español (ES), Español (LatAm), Français, Hrvatski, Italiano, Nederlands, Polski, Português (PT), Português (BR), Română, Slovenščina, Tiếng Việt, Türkçe, Русский, Українська, हिन्दी, ไทย, 日本語, 한국어, 简体中文, 繁體中文
-- Status: out now on the App Store (iPhone, iPad), coming soon to Google Play
+- Status: out now on the App Store and Google Play
 - Developer: Matej Mesko, Slovenia. Contact: info@edgelings.com
 
 ## Pages
@@ -69,7 +69,7 @@ iPhone and iPad from the App Store, and Android phones and tablets from Google P
 
 ### When does Edgelings come out?
 
-Edgelings is out now on the App Store for iPhone and iPad. It is coming soon to Google Play for Android phones and tablets. You can also play 15 levels in your browser.
+Edgelings is out now on the App Store and Google Play. You can also play 15 levels in your browser.
 
 ### Can I play in my browser?
 
