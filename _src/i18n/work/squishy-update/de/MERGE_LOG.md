@@ -1,0 +1,4 @@
+- meta_index_desc (editor): A and B combined: "stoppen" kept, "Satisfying Game" instead of the broken "Satisfying Spiel", "Weiche" dropped for length because squishy says soft.
+- play_h1 (review B): Exact search phrase, usual German form without article.
+- play_about_h (editor): New from A and B: predicative "satisfying" is correct German, "Spiel" stays in the heading.
+- play_more_p (review B): Verb last, natural word order.

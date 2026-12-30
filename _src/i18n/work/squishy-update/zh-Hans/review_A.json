@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "捏捏乐手感 is natural, says 'feel' and does not promise squeezing. 解压 is the natural word for satisfying."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "把软乎乎的Q弹史莱姆弹向桌边，两两合成，敢停多近就停多近。冲过头，就没了。适用于 iPhone、iPad 和 Android 的解压游戏。",
+  "why": "'一道桌边' as a sentence of its own is translated English and does not read as Chinese. One flowing sentence, same meaning."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "像捏捏乐一样软弹的史莱姆游戏，在线就能玩，无需下载。把史莱姆往后拉，松手，看看您敢停得多靠近桌边。6 个世界共 15 关。",
+  "why": "The open comparison makes clear that this is not a squeezing game and avoids repeating the title. '敢停得离桌边多近' is clumsy, 停得多靠近桌边 follows the live 停得越靠近."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "无需下载。把史莱姆往后拉，松手，看看您敢停得多靠近桌边。",
+  "why": "Clumsy word order in '敢停得离桌边多近'."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Facts and terms right (金色区, 合成, 只)."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ }
+}

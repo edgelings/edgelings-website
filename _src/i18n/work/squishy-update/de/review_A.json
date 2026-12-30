@@ -1,0 +1,48 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "why": "Squishy-Spiel is right: the hyphenated compound is correct German and still matches \"squishy spiele\". Pipe follows the live title."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Squishy Slimes, eine Tischkante. Schnippen, verschmelzen, stoppen. Wie nah trauen Sie sich? Zu weit, und weg. Einfach satisfying. Das Spiel für iPhone, iPad und Android.",
+  "why": "\"Satisfying Spiel\" has no article and an uninflected loan adjective before a noun, which is broken German. \"Einfach satisfying\" is how German speakers use it. Never \"befriedigend\" (school grade, sexual). \"Zu weit, und weg\" reads better than \"Zu weit, schon weg\". \"Weiche\" is dropped for length, squishy already says soft."
+ },
+ "hero_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_h1": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_h": {
+  "ok": false,
+  "proposed": "Squishy Slimes, einfach satisfying",
+  "why": "\"Ein satisfying Spiel\" is an uninflected adjective before a noun. The predicative use is natural and repeats the wording of the description."
+ },
+ "play_about_p": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_more_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_more_p": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ }
+}

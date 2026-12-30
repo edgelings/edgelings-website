@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": "«satisfying» is the everyday loanword, «memuaskan» would sound like a service review. «Kelewatan» is fine for too far."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": "«tanpa download» is the measured phrase, fine beside the live «Tanpa unduhan»."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Slime lembut meluncur, bertabrakan, dan bergabung. 2 slime sejenis menjadi 1 slime yang lebih besar. Hentikan di zona emas dekat tepi untuk poin 3 kali lipat. Lewat tepi, slime pun hilang.",
+  "why": "«sejenis» is precise for 2 of a kind. «Berhenti» tells the player to stop, «Hentikan» stops the slime, as in play_lead."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

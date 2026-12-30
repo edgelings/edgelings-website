@@ -1,0 +1,43 @@
+{
+ "meta_index_title": {
+  "ok": true
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "말랑말랑 슬라임을 튕기고 합치고. 테이블 끝, 어디까지 가 볼래요? 넘어가면 안녕. iPhone, iPad, Android용 손맛 좋은 게임.",
+  "why": "\"테이블 끝 하나\" reads as a literal translation and the dare was lost. A question brings the dare back."
+ },
+ "hero_lead": {
+  "ok": true
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "말랑말랑 슬라임 게임 온라인 플레이 | Edgelings",
+  "why": "Puts 말랑말랑, 슬라임 and 게임 together at the front, as people search. The old title had no 슬라임."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "말랑이 같은 슬라임 게임을 다운로드 없이 온라인으로. 당겼다 놓고, 테이블 끝에 아슬아슬하게 멈춰 보세요. 6개 월드, 레벨 15개.",
+  "why": "\"끝에\" alone is unclear in a search result, and \"멈출지 도전해 보세요\" is an awkward combination. Now shorter and clearer."
+ },
+ "play_h1": {
+  "ok": true
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "다운로드 없이 바로 즐기세요. 슬라임을 뒤로 당겼다 놓고, 테이블 끝에 얼마나 가까이 멈출 수 있는지 도전해 보세요.",
+  "why": "\"다운로드 필요 없어요\" is flat and drops a particle. The new line invites to play and says which edge."
+ },
+ "play_about_h": {
+  "ok": true
+ },
+ "play_about_p": {
+  "ok": true
+ },
+ "play_more_h": {
+  "ok": true
+ },
+ "play_more_p": {
+  "ok": true
+ }
+}

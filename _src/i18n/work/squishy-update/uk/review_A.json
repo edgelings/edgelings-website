@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "«сквіш-гра» is correct (like «фітнес-клуб») and is the measured search phrase. Keep it for the game."
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "«сквіші-слаймів» follows the store texts. The mix is acceptable because each pair is used the same way everywhere: game = сквіш-гра, slimes = сквіші-слайми."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Сквіш-гра онлайн, без завантаження. Відтягніть слайма, відпустіть і зупиніть його біля самого краю, якщо вистачить сміливості. 15 рівнів у 6 світах.",
+  "why": "«так близько, як наважитеся» is a calque and leaves the verb without its infinitive."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Без завантаження. Відтягніть слайма, відпустіть і зупиніть його біля самого краю, якщо вистачить сміливості.",
+  "why": "Same calque as in meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "«Гра-антистрес» is the natural term for satisfying game."
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "М'які слайми ковзають, стикаються і зливаються. 2 однакові стають одним більшим. Зупиніть слайма в золотій зоні біля краю й отримайте в 3 рази більше балів. Вилетить за край, і слайма більше немає.",
+  "why": "Euphony rule: «в» after a vowel before «т» (три). The digit 3 is kept and «в 3 рази більше» is correct."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

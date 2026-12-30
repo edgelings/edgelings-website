@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: joc cu slime squishy, cu lansări și fuziuni",
+  "why": "'de lansat și fuzionat' is stiff. 'joc cu slime' is the phrase people type."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slime-uri squishy la marginea mesei. Lansați, fuzionați. Cât de aproape îndrăzniți? Prea departe și s-au dus. Joc plin de satisfacții pe iPhone, iPad și Android.",
+  "why": "'o margine de masă' is not natural and the first line was a chopped list. 'moi' dropped for length, squishy already says soft."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "Joc online cu slime squishy: jucați Edgelings în browser",
+  "why": "Order people type: 'jocuri online cu squishy'."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Joc online cu slime squishy, fără descărcare. Trageți slime-ul înapoi, dați-i drumul și opriți-l cât de aproape de margine îndrăzniți. 15 niveluri în 6 lumi.",
+  "why": "Same natural search order as the title."
+ },
+ "play_h1": {
+  "ok": false,
+  "proposed": "Joc online cu slime squishy",
+  "why": "Short headline that matches the title. 'Jucați online jocul' is clumsy."
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Natural, search word first, รวมร่าง as in the glossary."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "สไลม์นุ่มนิ่มเหมือนสกุชชี่ กับขอบโต๊ะที่รออยู่ ดีด รวมร่าง แล้วหยุดให้ใกล้ขอบที่สุดเท่าที่กล้า ถ้าเลยไปก็หายวับ เกมคลายเครียดบน iPhone, iPad และ Android",
+  "why": "Grammar: 'as close as you dare' needs ที่สุดเท่าที่. ใกล้ขอบเท่าที่กล้า sounds cut off."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "เล่นเกมสกุชชี่ออนไลน์ ไม่ต้องดาวน์โหลด ดึงสไลม์ไปด้านหลัง ปล่อยมือ แล้วหยุดให้ใกล้ขอบที่สุดเท่าที่คุณกล้า มี 15 ด่าน ใน 6 โลก",
+  "why": "Same ที่สุดเท่าที่ correction."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "ไม่ต้องดาวน์โหลด แค่ดึงสไลม์ไปด้านหลัง ปล่อยมือ แล้วหยุดให้ใกล้ขอบที่สุดเท่าที่คุณกล้า",
+  "why": "Same ที่สุดเท่าที่ correction."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "เล่นเพลินคลายเครียด carries satisfying well."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ }
+}

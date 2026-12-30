@@ -1,0 +1,6 @@
+- meta_index_title (review A): Both reviewers propose the same text: verbs with an object.
+- meta_index_desc (editor): Same verb aspect throughout (A and B), "en sam" kept because "en rob" is weaker, comma for length.
+- meta_play_title (review B): "igrica" is the searched word for browser games.
+- meta_play_desc (editor): "Igrajte" from A, "igrico" from B, double "ga in ga" removed with 1 shared object.
+- play_h1 (editor): "Igrajte" from A, "igrico" from B.
+- play_lead (editor): Double "ga in ga" removed, as in meta_play_desc.

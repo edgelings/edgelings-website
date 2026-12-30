@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Weiche, squishy Slimes und eine Tischkante. Schnippen, verschmelzen. Wie nah trauen Sie sich? Zu weit und weg. Satisfying Game für iPhone, iPad und Android.",
+  "why": "'Satisfying Spiel' sounds wrong in German, 'Satisfying Game' is what people say. Fits 160 characters."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_h1": {
+  "ok": false,
+  "proposed": "Squishy-Spiel online spielen",
+  "why": "Shorter, exact search phrase, and the infinitive without article is how German game sites write it."
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_about_h": {
+  "ok": false,
+  "proposed": "Ein satisfying Game mit squishy Slimes",
+  "why": "'satisfying Game' is an idiomatic loan pair, 'satisfying Spiel' sounds half translated."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_p": {
+  "ok": false,
+  "proposed": "Die Vollversion bietet 3.000 Level in 6 Welten, jeden Tag einen neuen Tisch und eine eigene Welt zum Bauen. Jetzt für iPhone, iPad und Android holen.",
+  "why": "Natural word order, verb last."
+ }
+}

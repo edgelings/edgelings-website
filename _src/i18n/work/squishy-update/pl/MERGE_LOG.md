@@ -1,0 +1,5 @@
+- meta_index_title (editor): B's search word "slime" kept, nouns replaced by verbs, correct instrumental after "pstrykać".
+- meta_index_desc (editor): B with 1 fix: "przy niej" could point at "fuzja", now "jak najbliżej".
+- meta_play_title (review B): No repeated "w", shorter.
+- meta_play_desc (review B): "tak blisko, jak starczy odwagi" is a calque.
+- play_lead (review B): Same calque removed.

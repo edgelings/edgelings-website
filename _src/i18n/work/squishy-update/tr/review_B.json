@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Keep «slime» here. «slime oyunu» stands as an exact phrase, and it matches the store name."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Yumuşak squishy jöleler, tek bir masa kenarı. Fırlatın, birleştirin, cesurca yaklaşın. Fazla giden düşer. iPhone, iPad ve Android için rahatlatıcı slime oyunu.",
+  "why": "«Cesaretiniz kadar yaklaşın» is not idiomatic. Ending on «slime oyunu» adds the searched phrase and tells the reader that jöle and slime are the same thing."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Keep «jöle» for the character: it takes Turkish suffixes, «slime» does not take them well."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": false,
+  "proposed": "Squishy jölelerle rahatlatıcı bir slime oyunu",
+  "why": "Without this the visible texts of /play never say «slime», a main search word. Jöle stays the name of the character, «slime oyunu» names the genre."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": false,
+  "proposed": "Tam oyunda sizi 6 dünyada 3.000 seviye, her gün yeni bir masa ve kuracağınız bir dünya bekliyor. iPhone, iPad ve Android için indirin.",
+  "why": "«Var» makes a flat inventory list. «Sizi bekliyor» is the usual warm game wording."
+ }
+}

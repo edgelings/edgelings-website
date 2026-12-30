@@ -1,0 +1,5 @@
+- meta_index_title (editor): B's search phrase "joc cu slime", verbs instead of stiff nouns.
+- meta_index_desc (editor): B, with a full verb in the question as A asked.
+- meta_play_title (review B): Order people type.
+- meta_play_desc (review B): Same order as the title.
+- play_h1 (review B): Short, matches the title.

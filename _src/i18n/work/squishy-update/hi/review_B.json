@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Latin letters are right in titles and play_h1: people type them so. Devanagari «स्क्विशी स्लाइम» is right in running text, so both spellings are on the site."
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": "Latin search phrase inside the Hindi sentence is normal in Indian search results."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

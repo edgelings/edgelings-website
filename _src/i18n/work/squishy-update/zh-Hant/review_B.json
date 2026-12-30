@@ -1,0 +1,45 @@
+{
+ "meta_index_title": {
+  "ok": true
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "又軟又Q彈的史萊姆，一彈就滑向桌邊。兩兩合體，敢停多近就停多近。衝過頭，就沒了。iPhone、iPad 與 Android 都能玩的紓壓遊戲。",
+  "why": "\"一道桌邊\" is a literal translation, and 軟綿綿 (limp, cottony) clashes with Q彈."
+ },
+ "hero_lead": {
+  "ok": true
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "捏捏樂手感的史萊姆遊戲，線上玩 Edgelings",
+  "why": "Adds 史萊姆 遊戲 (Trends 20), missing before. 線上玩 already says it runs in the browser."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "線上玩捏捏樂手感的史萊姆遊戲，不用下載。把史萊姆往後拉，放手，看您敢停在離桌邊多近的地方。6個世界共15關。",
+  "why": "\"敢停得離桌邊多近\" is clumsy word order."
+ },
+ "play_h1": {
+  "ok": true
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "不用下載。把史萊姆往後拉，放手，看您敢停在離桌邊多近的地方。",
+  "why": "Same clumsy word order as in meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": true
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "軟Q的史萊姆會滑行、碰撞、合體。2隻同種的史萊姆會合體成1隻更大的。停在桌邊附近的黃金區，分數3倍。衝出桌邊，這隻史萊姆就沒了。",
+  "why": "軟Q is the Taiwanese word for this feel. 軟綿綿 suggests limp or cottony."
+ },
+ "play_more_h": {
+  "ok": true
+ },
+ "play_more_p": {
+  "ok": true
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Yumuşak squishy jöleler, bir masa kenarı. Fırlatın, birleştirin, cesaretiniz varsa yaklaşın. Kenarı aşan gider. iPhone, iPad ve Android için rahatlatıcı oyun.",
+  "why": "«cesaretiniz kadar yaklaşın» is not idiomatic. «Kenarı aşan gider» restores both halves: too far, and gone."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "«rahatlatıcı» is relaxing rather than satisfying, but «tatmin edici oyun» sounds like a review, and it is the measured search word."
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Yumuşacık jöleler kayar, çarpışır ve birleşir. Aynı türden 2 jöle, daha büyük bir jöleye dönüşür. Kenara yakın altın bölgede durdurun, 3 kat puan alın. Kenarı aşan jöleyi kaybedersiniz.",
+  "why": "«oyundan çıkar» is the phrase for quitting the game. The proposal says plainly that the slime is lost."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": false,
+  "proposed": "Tam oyunda 6 dünyaya yayılan 3.000 seviye, her gün yeni bir masa ve kuracağınız bir dünya var. iPhone, iPad ve Android için indirin.",
+  "why": "Avoids 2 locatives in a row («Tam oyunda 6 dünyada»)."
+ }
+}

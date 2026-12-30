@@ -1,0 +1,46 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "why": "\"Za daleko i po nich\" is idiomatic and playful (they are done for), not morbid. \"Satysfakcjonująca gra\" reads as rewarding, as in \"satysfakcjonujące filmiki\", not as adequate."
+ },
+ "hero_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_h1": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_p": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_more_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_more_p": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ }
+}

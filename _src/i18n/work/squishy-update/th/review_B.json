@@ -1,0 +1,43 @@
+{
+ "meta_index_title": {
+  "ok": true
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "ดีดสไลม์นุ่มนิ่มเหมือนสกุชชี่ไปที่ขอบโต๊ะ จับรวมร่าง แล้วหยุดให้ใกล้ขอบที่สุดเท่าที่กล้า ถ้าเลยไปก็หายวับ เกมคลายเครียดบน iPhone, iPad และ Android",
+  "why": "\"กับขอบโต๊ะที่รออยู่\" is vague and reads as translated. Starting with the action is clearer, and ใกล้ขอบที่สุดเท่าที่กล้า is the natural phrase."
+ },
+ "hero_lead": {
+  "ok": true
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "เกมสกุชชี่ออนไลน์ ดีดสไลม์บนเบราว์เซอร์ | Edgelings",
+  "why": "Keeps เกมสกุชชี่ออนไลน์ in front and adds สไลม์ and the action, so there is a reason to click."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "เล่นเกมสกุชชี่ออนไลน์ ไม่ต้องดาวน์โหลด ดึงสไลม์ไปด้านหลัง ปล่อยมือ แล้วหยุดให้ใกล้ขอบที่สุดเท่าที่กล้า มี 15 ด่าน ใน 6 โลก",
+  "why": "ใกล้ขอบที่สุดเท่าที่กล้า is the natural phrase, and the pronoun is not needed."
+ },
+ "play_h1": {
+  "ok": true
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "ไม่ต้องดาวน์โหลด แค่ดึงสไลม์ไปด้านหลัง ปล่อยมือ แล้วหยุดให้ใกล้ขอบที่สุดเท่าที่กล้า",
+  "why": "Same phrase as in meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": true
+ },
+ "play_about_p": {
+  "ok": true
+ },
+ "play_more_h": {
+  "ok": true
+ },
+ "play_more_p": {
+  "ok": true
+ }
+}

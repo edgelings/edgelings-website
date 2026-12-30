@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slimes moelleux et squishy au bord d'une table. Lancez, fusionnez, osez frôler le vide. Trop loin, c'est perdu. Un jeu satisfaisant sur iPhone, iPad et Android.",
+  "why": "170 characters, the platforms would be cut. 'moelleux' is what French people say of a squishy, 'doux' is only soft to the touch."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Un jeu squishy en ligne, sans téléchargement. Tirez le slime en arrière, relâchez et arrêtez-le tout près du bord, si vous osez. 15 niveaux dans 6 mondes.",
+  "why": "'aussi près du bord que vous l'osez' is a calque of English. More natural and shorter."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Sans téléchargement. Tirez un slime en arrière, relâchez et arrêtez-le tout près du bord, si vous osez.",
+  "why": "Same calque as in meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Tout moelleux, les slimes glissent, se cognent et fusionnent. 2 slimes identiques en forment un plus gros. Arrêtez-les dans la zone d'or, près du bord, pour 3 fois plus de points. Par-dessus bord, le slime est perdu.",
+  "why": "'Tout doux' at the start reads as the idiom 'easy now'."
+ },
+ "play_more_h": {
+  "ok": false,
+  "proposed": "La démo vous a ouvert l'appétit ?",
+  "why": "'vous a mis en appétit' assumes a male reader (mise for a woman). This idiom is neutral and more common."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

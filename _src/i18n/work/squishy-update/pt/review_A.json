@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"juntar\" stays for what the player does: the approved store texts use it (\"Lance, junte\"). \"fundir\" stays for what the slimes do (play_about_p), as in the glossary."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slimes fofos e squishy na borda de uma mesa. Lance, junte e arrisque até onde se atrever. Longe demais, e adeus. Um jogo que dá gosto jogar, no iPhone, iPad e Android.",
+  "why": "\"que dá gosto\" needs its verb here to read as a complete phrase. \"satisfatório\" would be wrong in Portugal, where it mostly means \"adequate\"."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "Jogo de squishy online: jogue o Edgelings no seu browser",
+  "why": "Glossary: article before Edgelings in sentences."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": false,
+  "proposed": "Um jogo que dá gosto jogar, com slimes squishy",
+  "why": "\"relaxante\" shifts the meaning too far: the English says satisfying, and the game is about daring and risk. Same wording as meta_index_desc. Cost: the search phrase \"jogos relaxantes\" is lost."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"se fundem\" is the glossary term and describes what the slimes do."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

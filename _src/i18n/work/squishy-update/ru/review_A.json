@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Hyphen is correct: indeclinable first part, like «онлайн-игра». Keep «сквиши-игра» and «сквиши-слаймы» everywhere."
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": "«Игра-антистресс» is the natural term for satisfying game."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Сквиши-игра онлайн, без скачивания. Оттяните слайма, отпустите и остановите его у самого края, если хватит смелости. 15 уровней в 6 мирах.",
+  "why": "«так близко, как только осмелитесь» is a calque, and «как только» first reads as «as soon as»."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Без скачивания. Оттяните слайма, отпустите и остановите его у самого края, если хватит смелости.",
+  "why": "Same calque as in meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": false,
+  "proposed": "Игра-антистресс со сквиши-слаймами",
+  "why": "«Залипательная» also suggests addictive. «Игра-антистресс» matches meta_index_desc and the measured search word."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

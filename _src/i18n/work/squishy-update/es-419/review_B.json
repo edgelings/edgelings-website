@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "Juego de squishy online: juegue Edgelings en su navegador",
+  "why": "Google suggestions for Mexico and Argentina complete 'juegos de squishy online'. 'en línea' does not appear with squishy."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Juego de squishy online, sin descargar nada. Tire del slime hacia atrás, suéltelo y deténgalo tan cerca del borde como se atreva. 15 niveles en 6 mundos.",
+  "why": "Same search phrase as the title: online."
+ },
+ "play_h1": {
+  "ok": false,
+  "proposed": "Juego de squishy online para jugar ahora",
+  "why": "Same search phrase as the title: online. Also shorter."
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

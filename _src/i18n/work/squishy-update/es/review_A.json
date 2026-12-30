@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"satisfactorio\" stays: \"juegos satisfactorios\" is a measured local search phrase for this genre."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"satisfactorio\" stays, same reason. \"relajante\" would change the meaning."
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Slimes blanditos que se deslizan, chocan y se fusionan. 2 iguales forman uno más grande. Párelos en la zona dorada, cerca del borde, y multiplique por 3 los puntos. Si un slime cae por el borde, lo pierde.",
+  "why": "\"Los slimes, blanditos, se deslizan\" has an adjective cut off between commas, which reads as bookish and translated."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

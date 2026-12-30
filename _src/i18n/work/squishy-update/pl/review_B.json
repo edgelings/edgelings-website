@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: gra squishy slime, pstrykanie glutkami i fuzje",
+  "why": "Adds the search word 'slime' ('gry slime online'). 'glutki do pstrykania i łączenia' sounds like a product spec."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Miękkie glutki squishy i krawędź stołu. Pstryk, fuzja, stop tuż przy niej. Starczy odwagi? Za daleko i po nich. Satysfakcjonująca gra na iPhone, iPad i Android.",
+  "why": "Was 168. 'tak blisko, jak starczy odwagi' is not good Polish, the question keeps the dare and invites the click."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "Gra squishy online: Edgelings prosto w przeglądarce",
+  "why": "Avoids 'w ... w', shorter, keeps the search phrase first."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Zagraj w grę squishy online, bez pobierania. Odciągnij glutka, puść i zatrzymaj go jak najbliżej krawędzi. Starczy odwagi? 15 poziomów w 6 światach.",
+  "why": "'tak blisko, jak starczy odwagi' is a calque, fixed as a dare."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Bez pobierania. Odciągnij glutka, puść i zatrzymaj go jak najbliżej krawędzi, o ile starczy odwagi.",
+  "why": "Same calque fixed, still 2 sentences."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ }
+}

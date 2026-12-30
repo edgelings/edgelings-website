@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "スクイーズ感覚 is natural and honest (feels like, not is). はじいて is right here: it matches the store subtitle and the physical flick."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "ぷにぷにスライムをはじいて合体。テーブルのふちギリギリ、どこまで攻められる？行きすぎたらサヨナラ。iPhone、iPad、Androidで気持ちよく遊べるゲーム。",
+  "why": "'Androidの気持ちいいゲーム' joins loosely with の, and 気持ちいいゲーム on its own can be read suggestively. 気持ちよく遊べる keeps 'satisfying' and is clean."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Only the adjective changed. 飛ばそう stays as in the live text and glossary."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "ダウンロードなしで遊べる、スクイーズ感覚のスライムゲーム。引っぱって、離して、どれだけふちギリギリで止められるか。6つのワールドで15レベル。",
+  "why": "Grammar: どこまで (how far) does not fit ギリギリで止める. どれだけ (how closely) does."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "ダウンロード不要。スライムを引っぱって離し、どれだけふちギリギリで止められるか、試してみましょう。",
+  "why": "Same どこまで to どれだけ correction."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "気持ちよくすべる is concrete, no double meaning."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ }
+}

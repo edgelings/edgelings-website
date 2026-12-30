@@ -1,0 +1,48 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: squishy game | Slijmpjes schieten en samenvoegen",
+  "why": "\"fuseren\" is intransitive and corporate: \"slijmpjes fuseert\" is wrong with an object. \"samenvoegen\" is the usual word for merge games and is in the approved store subtitle. \"waarin u\" was heavy. Pipe follows the live title."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Zachte, squishy slijmpjes en één tafelrand. Schiet, voeg samen en stop zo dichtbij als u durft. Te ver en ze zijn weg. Een satisfying game voor iPhone, iPad en Android.",
+  "why": "Imperative \"fuseer\" is unnatural, same reason as the title. \"satisfying\" is right, \"bevredigend\" would be sexual."
+ },
+ "hero_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_h1": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_p": {
+  "ok": true,
+  "why": "\"botsen en fuseren\" stays: the slimes are the subject, so the glossary verb is correct here."
+ },
+ "play_more_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_more_p": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: gioco squishy con slime da lanciare e unire",
+  "why": "'slime da fondere' alone reads as slimes to melt. 'unire' is the word of the approved store texts and of merge games. 'si fondono' stays fine in play_about_p."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slime morbidi e squishy sul bordo di un tavolo. Li lanci, li unisca e sfidi il vuoto. Troppo in là, e addio. Un gioco rilassante per iPhone, iPad e Android.",
+  "why": "'li fonda' reads as melting, 'osi avvicinarsi' leaves open to what. 'appagante' is bookish and not searched, 'giochi rilassanti' is, and it matches play_about_h."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Un gioco squishy online, senza download. Tiri indietro lo slime, lo lasci andare e lo fermi a un soffio dal bordo, se osa. 15 livelli in 6 mondi.",
+  "why": "'vicino al bordo, fin dove osa' is stiff. 'a un soffio dal bordo, se osa' is natural and more tempting."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Nessun download. Tiri indietro uno slime, lo lasci andare e lo fermi a un soffio dal bordo, se osa.",
+  "why": "Same as meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Slime morbidi che scivolano, si urtano e si fondono. 2 uguali ne formano uno più grande. Li fermi nella zona d'oro, vicino al bordo, per avere 3 volte i punti. Oltre il bordo, lo slime è perso.",
+  "why": "'Morbidi, gli slime scivolano' is an awkward inversion."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

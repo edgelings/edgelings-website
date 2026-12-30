@@ -1,0 +1,41 @@
+{
+ "meta_index_title": {
+  "ok": true
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "软乎乎的Q弹史莱姆，一弹就滑向桌边。两两合成，敢停多近就停多近。冲过头，就没了。适用于 iPhone、iPad 和 Android 的解压游戏。",
+  "why": "\"一道桌边\" is a literal translation. The new opening shows the action at once."
+ },
+ "hero_lead": {
+  "ok": true
+ },
+ "meta_play_title": {
+  "ok": true
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "在线玩捏捏乐手感的史莱姆游戏，无需下载。把史莱姆往后拉，松手，看您敢停在离桌边多近的地方。6 个世界共 15 关。",
+  "why": "\"敢停得离桌边多近\" is clumsy word order."
+ },
+ "play_h1": {
+  "ok": true
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "无需下载。把史莱姆往后拉，松手，看您敢停在离桌边多近的地方。",
+  "why": "Same clumsy word order as in meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": true
+ },
+ "play_about_p": {
+  "ok": true
+ },
+ "play_more_h": {
+  "ok": true
+ },
+ "play_more_p": {
+  "ok": true
+ }
+}

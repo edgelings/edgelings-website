@@ -1,0 +1,49 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: squishy slime igra, gurnite i spojite sluziće",
+  "why": "\"igra guranja i spajanja\" (a game of shoving and joining) has no object, is unclear and can sound suggestive. The imperative with \"sluziće\" follows the live texts."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Mekani squishy sluzići i jedan rub stola. Gurnite ih, spojite i zaustavite što bliže, ako se usudite. Predaleko i više ih nema. Igra koja godi, za iPhone, iPad i Android.",
+  "why": "\"stanite\" tells the player to stop, it is the slime that must stop: \"zaustavite\". \"Igra koja godi\" is right for satisfying, \"zadovoljavajuća\" would mean adequate."
+ },
+ "hero_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_h1": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Mekani sluzići klize, sudaraju se i spajaju. Od 2 ista nastaje veći. Zaustavite sluzića u zlatnoj zoni blizu ruba za 3 puta više bodova. Prijeđe li preko ruba, više ga nema.",
+  "why": "\"jedan\" is superfluous and is a number written as a word next to a digit."
+ },
+ "play_more_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_more_p": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ }
+}

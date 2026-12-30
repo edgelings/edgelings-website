@@ -113,7 +113,7 @@
     overlay.classList.remove('on'); document.body.style.overflow = '';
     if (iframe) { iframe.remove(); iframe = null; }
   }
-  $$('[data-demo]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); if (frameBox) frameBox.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); startDemo(); }); });
+  if (frameBox) $$('[data-demo]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); frameBox.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); startDemo(); }); });
   var startBtn = frameBox && $('.start', frameBox);
   startBtn && startBtn.addEventListener('click', startDemo);
   var closeBtn = overlay && $('.close', overlay);

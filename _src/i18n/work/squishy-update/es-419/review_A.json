@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slimes suaves y squishy al borde de una mesa. Lance, fusione y acérquese hasta donde se atreva. Si se pasan, adiós. Un juego satisfactorio para iPhone, iPad y Android.",
+  "why": "\"acérquese si se atreve\" loses \"as close as you dare\", the core of the game."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"en línea\" stays: standard and neutral across Latin America. The measured search words list neither \"en línea\" nor \"online\" for this market, so no data argues for a change. Keep the same form in all 3 texts."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"satisfactorio\" stays: understood in this sense across the region. The measured phrase \"para relajarse\" means something else."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": false,
+  "proposed": "¿Se quedó con ganas de más?",
+  "why": "\"saber a poco\" is mainly an idiom of Spain. The proposal is neutral across Latin America and does not mark gender."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

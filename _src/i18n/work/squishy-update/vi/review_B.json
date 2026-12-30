@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slime squishy mềm dẻo và một mép bàn. Búng, gộp rồi dừng thật sát mép, nếu bạn dám. Lố một chút là mất luôn. Game thư giãn cực đã cho iPhone, iPad và Android.",
+  "why": "«Đến mức bạn dám» is a calque. «Nếu bạn dám» is the natural dare."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Chơi game squishy online, không cần tải. Kéo slime lùi lại, thả tay và dừng thật sát mép, nếu bạn dám. 15 màn trong 6 thế giới.",
+  "why": "Same calque as in meta_index_desc."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Không cần tải về. Kéo slime lùi lại, thả tay và dừng thật sát mép, nếu bạn dám.",
+  "why": "Same calque as in meta_index_desc."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": false,
+  "proposed": "Chơi demo vẫn chưa đã?",
+  "why": "«Chưa đủ với bạn» sounds translated. «Chưa đã» is what players say and echoes «cực đã» above."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

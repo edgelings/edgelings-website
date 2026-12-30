@@ -38,10 +38,13 @@ LANGS = [
 OG_LOCALE = {'en': 'en_GB', 'id': 'id_ID', 'de': 'de_DE', 'es': 'es_ES', 'es-419': 'es_MX', 'fr': 'fr_FR', 'hr': 'hr_HR', 'it': 'it_IT', 'nl': 'nl_NL', 'pl': 'pl_PL',
              'pt': 'pt_PT', 'pt-BR': 'pt_BR', 'ro': 'ro_RO', 'sl': 'sl_SI', 'vi': 'vi_VN', 'tr': 'tr_TR', 'ru': 'ru_RU', 'uk': 'uk_UA', 'hi': 'hi_IN', 'th': 'th_TH',
              'ja': 'ja_JP', 'ko': 'ko_KR', 'zh-Hans': 'zh_CN', 'zh-Hant': 'zh_TW'}
+# The name in the App Store and on Google Play, per language. Helps search engines connect the website with both stores.
+STORE_NAMES = json.loads((SRC / 'i18n' / 'store_names.json').read_text(encoding='utf-8'))
 FAQ_IDS = ['what', 'how', 'free', 'devices', 'release', 'browser', 'offline', 'levels', 'slimes', 'world', 'skins', 'daily', 'leagues', 'ads', 'phone', 'restore', 'code', 'kids', 'data', 'delete', 'who']
 # file, title key, description key, nav key, translated
 PAGES = [
     ('index.html', 'meta_index_title', 'meta_index_desc', 'home', True),
+    ('play.html', 'meta_play_title', 'meta_play_desc', 'play', True),
     ('support.html', 'meta_support_title', 'meta_support_desc', 'support', True),
     ('press.html', 'meta_press_title', 'meta_press_desc', 'press', True),
     ('get.html', 'meta_get_title', 'meta_get_desc', 'get', True),
@@ -49,7 +52,7 @@ PAGES = [
     ('terms.html', 'Terms and Conditions | Edgelings', 'Terms and Conditions for the Edgelings game, including player names, fair play, coins and in-app purchases.', 'terms', False),
     ('404.html', 'Page not found | Edgelings', 'Page not found on edgelings.com.', '', False),
 ]
-INDEXED = {'index.html', 'support.html', 'press.html', 'privacy.html', 'terms.html'}
+INDEXED = {'index.html', 'play.html', 'support.html', 'press.html', 'privacy.html', 'terms.html'}
 
 EN = json.loads((SRC / 'i18n' / 'en.json').read_text(encoding='utf-8'))
 TEXTS = {'en': EN}
@@ -100,8 +103,8 @@ def url_of(code, file):
     b = base_of(code)
     if file == 'index.html':
         return SITE + b + '/'
-    if file == 'get.html':
-        return SITE + b + '/get'
+    if file in ('get.html', 'play.html'):
+        return SITE + b + '/' + file[:-5]
     return SITE + b + '/' + file
 
 
@@ -143,10 +146,10 @@ def jsonld(code, file, desc):
            'founder': {'@type': 'Person', 'name': 'Matej Mesko'}, 'address': {'@type': 'PostalAddress', 'addressCountry': 'SI'}}
     graph = [org, {'@type': 'WebSite', '@id': SITE + '/#site', 'name': 'Edgelings', 'url': SITE + '/', 'publisher': {'@id': SITE + '/#org'},
                    'inLanguage': [l[2] for l in LANGS]}]
-    if file == 'index.html':
-        game = {'@type': ['VideoGame', 'MobileApplication'], '@id': SITE + '/#game', 'name': 'Edgelings', 'url': url_of(code, file), 'description': desc,
+    if file in ('index.html', 'play.html'):
+        game = {'@type': ['VideoGame', 'MobileApplication'], '@id': SITE + '/#game', 'name': 'Edgelings', 'alternateName': STORE_NAMES[code], 'url': url_of(code, file), 'description': desc,
                 'image': SITE + '/og-image.png', 'screenshot': [SITE + f'/media/shots/{code.lower()}/{s}.webp' for s in ('1-home', '2-play-meadow', '3-map', '4-play-candy', '5-skins', '6-play-space')],
-                'gamePlatform': ['iOS', 'Android'], 'operatingSystem': 'iOS, Android', 'applicationCategory': 'GameApplication',
+                'gamePlatform': ['iOS', 'Android', 'Web browser'], 'operatingSystem': 'iOS, Android', 'applicationCategory': 'GameApplication',
                 'genre': ['Casual', 'Puzzle', 'Arcade'], 'playMode': 'SinglePlayer', 'inLanguage': hl, 'availableLanguage': [l[2] for l in LANGS],
                 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'},
                 'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'},
@@ -181,7 +184,7 @@ def shell(code, file, title, desc, key, body, translated):
     home = file == 'index.html'
     pre = '' if home else b + '/'
     nav = ''.join(f'<a href="{h}"{cur if key == k else ""}>{t(code, n)}</a>' for k, h, n in (
-        ('home', b + '/', 'nav_home'), ('play', pre + '#play', 'nav_play'), ('video', pre + '#video', 'nav_video'),
+        ('home', b + '/', 'nav_home'), ('play', '#play' if home else b + '/play', 'nav_play'), ('video', pre + '#video', 'nav_video'),
         ('features', pre + '#features', 'nav_features'), ('slimes', pre + '#slimes', 'nav_slimes'), ('support', b + '/support.html', 'nav_support')))
     noindex = file not in INDEXED
     head = '<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{url}">'
@@ -253,7 +256,7 @@ def shell(code, file, title, desc, key, body, translated):
 <div class="social" id="social" hidden aria-label="{html.escape(t(code, 'social_label'))}"></div>
 </div>
 <div><h2 class="fh">{t(code, 'foot_game')}</h2><ul>
-<li><a href="{b}/">{t(code, 'nav_home')}</a></li><li><a href="{b}/#play">{t(code, 'foot_demo')}</a></li><li><a href="{b}/#video">{t(code, 'foot_trailer')}</a></li><li><a href="{b}/#faq">{t(code, 'foot_faq')}</a></li><li><a href="{b}/press.html">{t(code, 'foot_press')}</a></li><li><a href="{b}/get" data-place="footer">{t(code, 'get_btn')}</a></li>
+<li><a href="{b}/">{t(code, 'nav_home')}</a></li><li><a href="{b}/play">{t(code, 'foot_demo')}</a></li><li><a href="{b}/#video">{t(code, 'foot_trailer')}</a></li><li><a href="{b}/#faq">{t(code, 'foot_faq')}</a></li><li><a href="{b}/press.html">{t(code, 'foot_press')}</a></li><li><a href="{b}/get" data-place="footer">{t(code, 'get_btn')}</a></li>
 </ul></div>
 <div><h2 class="fh">{t(code, 'foot_help')}</h2><ul>
 <li><a href="{b}/support.html">{t(code, 'nav_support')}</a></li><li><a href="{b}/support.html#delete">{t(code, 'foot_delete')}</a></li><li><a href="/privacy.html">{legal_p}</a></li><li><a href="/terms.html">{legal_t}</a></li>
@@ -263,7 +266,7 @@ def shell(code, file, title, desc, key, body, translated):
 <nav class="langs" aria-label="{html.escape(t(code, 'lang_label'))}">{flangs}</nav>
 <p class="op">{t(code, 'foot_operated')}</p>
 </div></footer>
-<div class="bottombar"><a class="pill purple" href="{b}/#play" data-demo>{t(code, 'bar_demo')}</a><a class="pill" href="{b}/get" data-place="bar">{t(code, 'get_btn')}</a></div>
+<div class="bottombar"><a class="pill purple" href="{b}/{"#play" if home else "play"}" data-demo>{t(code, 'bar_demo')}</a><a class="pill" href="{b}/get" data-place="bar">{t(code, 'get_btn')}</a></div>
 <div class="consent" id="consent" role="dialog" aria-labelledby="c-h" aria-live="polite">
 <h3 id="c-h">{t(code, 'cookie_h')}</h3>
 <p>{t(code, 'cookie_p')} <a href="/privacy.html#website">{t(code, 'cookie_more')}</a></p>
@@ -290,7 +293,7 @@ def sitemap():
 
 def llms():
     lines = ['# Edgelings', '', f'> {plain(EN["meta_index_desc"])}', '',
-             'Edgelings is a casual mobile game for iPhone, iPad and Android, made by Matej Mesko in Slovenia. '
+             'Edgelings is a squishy slime game for iPhone, iPad and Android, made by Matej Mesko in Slovenia. In the stores it is called "Edgelings: Squishy Slime Game". '
              'Players pull a slime back in a sling and let go. Slimes that stop close to the far edge of the table score the most. A slime that goes over the edge scores nothing. '
              '2 slimes of the same kind merge into a bigger one: Blip, Mossy, Sunny, Pomme and finally King Plum.', '',
              '## Key facts', '',
@@ -304,6 +307,7 @@ def llms():
              '- Developer: Matej Mesko, Slovenia. Contact: info@edgelings.com', '',
              '## Pages', '',
              f'- [Home]({SITE}/): what the game is, playable demo, trailer, screenshots, features, slimes, FAQ',
+             f'- [Playable demo]({SITE}/play): the game in the browser, 15 levels in 6 worlds, no download',
              f'- [Support and FAQ]({SITE}/support.html): help, progress on a new phone, purchases, account deletion',
              f'- [Press kit]({SITE}/press.html): fact sheet, descriptions, logos, screenshots, trailer',
              f'- [Privacy Policy]({SITE}/privacy.html)',

@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Latin search words in the title and Devanagari in running text is acceptable."
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "«सुकून भरा» is natural for satisfying. «संतोषजनक» would mean adequate."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": false,
+  "proposed": "पूरे गेम में 6 दुनियाओं के 3,000 लेवल हैं, रोज़ 1 नई टेबल है और बनाने के लिए आपकी अपनी दुनिया भी। iPhone, iPad और Android के लिए डाउनलोड करें।",
+  "why": "«में हैं ... में» follows English order and repeats में. Verb moved to its Hindi place."
+ }
+}

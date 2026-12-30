@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: сквиши-игра. Бросайте и объединяйте слаймов",
+  "why": "«Слаймов бросают» also reads as 'slimes get abandoned', and the passive is flat. A direct call to play earns more clicks. Search words stay in front."
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "Игра сквиши онлайн: Edgelings прямо в браузере",
+  "why": "«Игра... играйте» and «в... в» repeat. Shorter, same search phrase first."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Сквиши-игра онлайн, без скачивания. Оттяните слайма, отпустите и остановите его у самого края, если хватит смелости. 15 уровней в 6 мирах.",
+  "why": "«Так близко, как только осмелитесь» is a calque of 'as close as you dare'. This is how a Russian speaker makes the dare."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": "Hyphen is correct Russian and Google splits on it, so it matches «сквиши игра»."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Без скачивания. Оттяните слайма, отпустите и остановите его у самого края, если хватит смелости.",
+  "why": "Same calque as in meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Keep «Залипательная»: warm, common word for a satisfying, hard to put down game, and a light pun on sticky slime. The search word «антистресс» is already in meta_index_desc, so both are covered. If the editor wants a safer tone: «Игра-антистресс со сквиши-слаймами»."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": false,
+  "proposed": "Одного демо мало?",
+  "why": "«Больше, чем демо» follows the English. Shorter and idiomatic."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

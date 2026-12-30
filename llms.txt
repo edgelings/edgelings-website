@@ -1,8 +1,8 @@
 # Edgelings
 
-> A casual game for iPhone, iPad and Android. Flick glossy slimes across the table. The closer they stop to the edge, the more they score. Over the edge scores nothing.
+> Soft, squishy slimes and one table edge. Flick, merge and stop as close as you dare. Too far, and they are gone. A satisfying game for iPhone, iPad and Android.
 
-Edgelings is a casual mobile game for iPhone, iPad and Android, made by Matej Mesko in Slovenia. Players pull a slime back in a sling and let go. Slimes that stop close to the far edge of the table score the most. A slime that goes over the edge scores nothing. 2 slimes of the same kind merge into a bigger one: Blip, Mossy, Sunny, Pomme and finally King Plum.
+Edgelings is a squishy slime game for iPhone, iPad and Android, made by Matej Mesko in Slovenia. In the stores it is called "Edgelings: Squishy Slime Game". Players pull a slime back in a sling and let go. Slimes that stop close to the far edge of the table score the most. A slime that goes over the edge scores nothing. 2 slimes of the same kind merge into a bigger one: Blip, Mossy, Sunny, Pomme and finally King Plum.
 
 ## Key facts
 
@@ -18,6 +18,7 @@ Edgelings is a casual mobile game for iPhone, iPad and Android, made by Matej Me
 ## Pages
 
 - [Home](https://edgelings.com/): what the game is, playable demo, trailer, screenshots, features, slimes, FAQ
+- [Playable demo](https://edgelings.com/play): the game in the browser, 15 levels in 6 worlds, no download
 - [Support and FAQ](https://edgelings.com/support.html): help, progress on a new phone, purchases, account deletion
 - [Press kit](https://edgelings.com/press.html): fact sheet, descriptions, logos, screenshots, trailer
 - [Privacy Policy](https://edgelings.com/privacy.html)

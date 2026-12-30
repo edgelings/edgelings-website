@@ -1,0 +1,6 @@
+- meta_index_title (review B): Verbs with an object, search word "igrica".
+- meta_index_desc (editor): A's "zaustavite" (the slime stops, not the player), shortened as B asked.
+- meta_play_desc (review B): Lighter and shorter.
+- play_lead (review B): Same as meta_play_desc.
+- play_about_h (review B): 1 idea instead of 2 joined items, "game" first.
+- play_about_p (review A): "jedan" was superfluous and a number written as a word.

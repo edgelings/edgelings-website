@@ -1,0 +1,39 @@
+{
+ "meta_index_title": {
+  "ok": true
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "ぷにぷにスライムをはじいて合体。テーブルのふちギリギリ、どこまで攻められる？行きすぎたらサヨナラ。iPhone、iPad、Android対応のクセになるゲーム。",
+  "why": "気持ちいいゲーム sounds odd in a search result and can be read with a double meaning. クセになる is the usual game copy for \"satisfying\"."
+ },
+ "hero_lead": {
+  "ok": true
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "スクイーズ感覚のスライムゲームをブラウザで｜Edgelings",
+  "why": "Adds スライム ゲーム, the second strongest search phrase, and keeps スクイーズ, ゲーム and ブラウザ."
+ },
+ "meta_play_desc": {
+  "ok": true
+ },
+ "play_h1": {
+  "ok": true
+ },
+ "play_lead": {
+  "ok": true
+ },
+ "play_about_h": {
+  "ok": true
+ },
+ "play_about_p": {
+  "ok": true
+ },
+ "play_more_h": {
+  "ok": true
+ },
+ "play_more_p": {
+  "ok": true
+ }
+}

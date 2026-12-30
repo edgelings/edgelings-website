@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slimes blanditos y squishy al borde de una mesa. Lance, fusione y apure si se atreve. Si se pasan, adiós. Un juego satisfactorio para iPhone, iPad y Android.",
+  "why": "166 characters, Google would cut 'Android'. Shorter and the dare hits harder."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Slimes blanditos que se deslizan, chocan y se fusionan. 2 iguales forman uno más grande. Párelos en la zona dorada, cerca del borde, y multiplique por 3 los puntos. Si un slime cae por el borde, lo pierde.",
+  "why": "'Los slimes, blanditos, se deslizan' is a stiff opening, this flows like a native game page."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

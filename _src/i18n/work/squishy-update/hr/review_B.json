@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: squishy slime igrica, gurajte i spajajte sluziće",
+  "why": "'igra guranja' sounds like a pushing game and is flat. Verbs invite, 'igrica' is the search word."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Mekani squishy sluzići i jedan rub stola. Gurnite, spojite i stanite što bliže. Usudite se? Predaleko i nema ih više. Igra koja godi, za iPhone, iPad i Android.",
+  "why": "Was 164. Livelier dare, natural order 'nema ih više'."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Zaigrajte squishy igricu online, bez preuzimanja. Povucite sluzića unatrag, pustite ga i zaustavite što bliže rubu, ako se usudite. 15 razina u 6 svjetova.",
+  "why": "'onoliko blizu ruba koliko se usudite' is heavy and too long."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Bez preuzimanja. Povucite sluzića unatrag, pustite ga i zaustavite što bliže rubu, ako se usudite.",
+  "why": "Same fix as meta_play_desc."
+ },
+ "play_about_h": {
+  "ok": false,
+  "proposed": "Igra koja godi, puna squishy sluzića",
+  "why": "One idea instead of 2 items joined by 'i'."
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Mekani sluzići klize, sudaraju se i spajaju. Od 2 ista nastaje 1 veći. Zaustavite sluzića u zlatnoj zoni blizu ruba za 3 puta više bodova. Prijeđe li preko ruba, više ga nema.",
+  "why": "Digits rule: '1 veći', not 'jedan veći'."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ }
+}

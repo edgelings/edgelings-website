@@ -1,0 +1,47 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slime-uri squishy la marginea mesei. Lansați, fuzionați, opriți-le cât de aproape îndrăzniți. Prea departe și s-au dus. Joc plin de satisfacții pe iPhone, iPad și Android.",
+  "why": "\"o margine de masă\" is not natural Romanian, and \"Cât de aproape îndrăzniți?\" lacks a verb. \"plin de satisfacții\" is right for satisfying, \"satisfăcător\" would mean adequate."
+ },
+ "hero_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_h1": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_lead": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_about_p": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_more_h": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ },
+ "play_more_p": {
+  "ok": true,
+  "why": "Meaning, grammar and terms are correct."
+ }
+}

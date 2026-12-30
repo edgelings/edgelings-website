@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: squishy slime game, schiet en fuseer slijmpjes",
+  "why": "Adds the real search word 'slime' ('slijmpjes' does not match 'slime spelletjes'). 'waarin u ... fuseert' reads like a manual."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Zachte, squishy slijmpjes en één tafelrand. Schiet, fuseer en stop zo dichtbij als u durft. Te ver en ze zijn weg. Satisfying game voor iPhone, iPad en Android.",
+  "why": "'Een' dropped: fits 160, so Android is not cut off."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_h1": {
+  "ok": false,
+  "proposed": "Speel dit squishy spelletje online",
+  "why": "'dit' points at the game on the page, 'het' sounds as if the reader already knows it."
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_h": {
+  "ok": false,
+  "proposed": "Zin in meer dan de demo?",
+  "why": "Warmer and more usual than the formal 'Wilt u'."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ }
+}

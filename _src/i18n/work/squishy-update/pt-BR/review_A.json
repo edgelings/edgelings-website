@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"juntar\" stays: matches the approved store texts."
+ },
+ "meta_index_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"satisfatório\" stays: \"jogos satisfatórios\" is a measured search phrase in Brazil."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "Jogo de squishy online: jogue o Edgelings no navegador",
+  "why": "Glossary: \"o Edgelings\", as in \"Baixe o Edgelings\"."
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"satisfatório\" stays, same reason as in meta_index_desc."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

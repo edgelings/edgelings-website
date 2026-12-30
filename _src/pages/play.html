@@ -1,0 +1,45 @@
+<section class="block" id="play">
+<div class="demo">
+<div class="phone" id="demo-frame" data-lang="{{LANG}}" data-title="{{demo_frame_title}}">
+<img class="poster" src="{{SHOTS}}/0-demo.webp" alt="{{demo_poster_alt}}" fetchpriority="high" width="540" height="960">
+<button class="start" type="button" aria-label="{{demo_start_aria}}"><span class="pill">{{demo_play_now}}</span><span>{{demo_free}}</span></button>
+<div class="end" id="demo-end" role="dialog" aria-label="{{demo_end_h}}">
+<img src="/img/slime5.webp" alt="" width="90">
+<h3>{{demo_end_h}}</h3>
+<p>{{demo_end_p}}</p>
+{{BADGES_DEMO}}
+<a class="pill small purple" href="{{base}}/get" data-place="demo-end">{{get_btn}}</a>
+<button class="pill small blue" type="button" data-again>{{demo_keep}}</button>
+</div>
+</div>
+<div class="side">
+<h1 class="big">{{play_h1}}</h1>
+<p class="lead2">{{play_lead}}</p>
+<ol class="steps">
+<li><b>1</b>{{step1}}</li>
+<li><b>2</b>{{step2}}</li>
+<li><b>3</b>{{step3}}</li>
+<li><b>4</b>{{step4}}</li>
+</ol>
+<div class="cta"><a class="pill green" href="#play" data-demo>{{demo_play_now}}</a><a class="pill small purple" href="{{base}}/get" data-place="demo-side">{{demo_get_full}}</a></div>
+</div>
+</div>
+</section>
+<div class="overlay" id="demo-overlay" aria-label="{{demo_frame_title}}"><button class="pill small close" type="button">{{demo_close}}</button></div>
+
+<section class="block" id="about">
+<h2 class="big rv">{{play_about_h}}</h2>
+<p class="lead2 rv">{{play_about_p}}</p>
+<div class="loops wide">
+<div class="loop rv"><div class="phone"><video data-loop autoplay muted loop playsinline preload="none" poster="/media/loop-merge.webp" aria-label="{{loop_merge_aria}}"><source src="/media/loop-merge.mp4" type="video/mp4"></video></div><h3>{{loop_merge_h}}</h3><p>{{loop_merge_p}}</p></div>
+<div class="loop rv"><div class="phone"><video data-loop autoplay muted loop playsinline preload="none" poster="/media/loop-honey.webp" aria-label="{{loop_honey_aria}}"><source src="/media/loop-honey.mp4" type="video/mp4"></video></div><h3>{{loop_honey_h}}</h3><p>{{loop_honey_p}}</p></div>
+<div class="loop rv"><div class="phone"><video data-loop autoplay muted loop playsinline preload="none" poster="/media/loop-ice.webp" aria-label="{{loop_ice_aria}}"><source src="/media/loop-ice.mp4" type="video/mp4"></video></div><h3>{{loop_ice_h}}</h3><p>{{loop_ice_p}}</p></div>
+</div>
+</section>
+
+<section class="band" id="full">
+<div class="row" aria-hidden="true"><img src="/img/slime1.webp" alt=""><img src="/img/slime2.webp" alt=""><img src="/img/slime3.webp" alt=""><img src="/img/slime4.webp" alt=""><img src="/img/slime5.webp" alt=""></div>
+<h2>{{play_more_h}}</h2>
+<p>{{play_more_p}}</p>
+<div class="cta">{{BADGES_BAND}}</div>
+</section>

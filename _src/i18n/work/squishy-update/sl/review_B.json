@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": false,
+  "proposed": "Edgelings: squishy slime igra, frcajte in združujte sluzke",
+  "why": "'igra frcanja' is stiff. Verbs invite and 'sluzke' says what is flicked."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Mehki squishy sluzki in en rob mize. Frcnite jih, združite in ustavite tako blizu, kot si upate. Predaleč, pa adijo. Igra, ki prija, za iPhone, iPad in Android.",
+  "why": "'Predaleč, pa adijo' is how a Slovenian says it. Verbs now in the same aspect."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "Squishy igrica online: igrajte Edgelings v brskalniku",
+  "why": "Players type 'igrice', and a browser game is 'igrica' in everyday Slovenian."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Zaigrajte squishy igrico online, brez prenosa. Povlecite sluzka nazaj, spustite in ga ustavite tako blizu roba, kot si upate. 15 stopenj v 6 svetovih.",
+  "why": "'igrico' as searched, and the clumsy double 'ga in ga' removed."
+ },
+ "play_h1": {
+  "ok": false,
+  "proposed": "Zaigrajte squishy igrico online",
+  "why": "Same phrase as the Google title."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Brez prenosa. Povlecite sluzka nazaj, spustite in ga ustavite tako blizu roba, kot si upate.",
+  "why": "Double 'ga in ga' removed."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Reads naturally, keep."
+ }
+}

@@ -1,0 +1,4 @@
+- meta_index_title (editor): A and B combined: search words "slime game" from B, "voeg samen" from A and the store text, because "fuseren" takes no object.
+- meta_index_desc (editor): A and B combined: "voeg samen" from A, shortened as B asked.
+- play_h1 (review B): "dit" points at the game on the page.
+- play_more_h (review B): Warmer, less stiff.

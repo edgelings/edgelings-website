@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Keep «gộp»: app and live site term. «ghép» in the stores also means to piece together. Do not mix them on the site."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slime squishy mềm dẻo và một mép bàn. Búng, gộp rồi dừng sát mép hết mức bạn dám. Lố một chút là mất luôn. Game thư giãn cực đã cho iPhone, iPad và Android.",
+  "why": "«đến mức» introduces a result. «hết mức bạn dám» means as far as you dare."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "Chơi game squishy online, không cần tải. Kéo slime lùi lại, thả tay và dừng sát mép hết mức bạn dám. 15 màn trong 6 thế giới.",
+  "why": "Same phrase as in meta_index_desc."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "Không cần tải về. Kéo slime lùi lại, thả tay và dừng sát mép hết mức bạn dám.",
+  "why": "Same phrase as in meta_index_desc."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "«cực đã» is the right casual word for satisfying."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

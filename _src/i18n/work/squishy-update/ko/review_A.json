@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "합치는 matches the store subtitle, 합체 stays the term in the body text."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "말랑말랑 슬라임을 튕겨 합치고, 테이블 끝에 아슬아슬 멈춰 보세요. 너무 가면 사라져요. iPhone, iPad, Android용 손맛 좋은 게임.",
+  "why": "'테이블 끝 하나' is translated English and the 4 clipped fragments leave the 해요체 of the site. Full sentences, same facts. 손맛 좋은 stays: it is the native game word for a satisfying feel."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "말랑이처럼 말랑한 슬라임 게임을 다운로드 없이 온라인으로 즐기세요. 당겼다 놓고, 끝에 아슬아슬하게 멈춰 보세요. 6개 월드, 레벨 15개.",
+  "why": "'말랑이 같은 게임' compares the game with a toy. Now the softness is compared, which is honest, and the first sentence has its verb. 말랑이 stays."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "다운로드는 필요 없어요. 슬라임을 뒤로 당겼다 놓고, 끝에 얼마나 가까이 멈출 수 있는지 도전해 보세요.",
+  "why": "Minor: the particle 는 completes the sentence."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "손맛 좋은 is the natural word for satisfying."
+ },
+ "play_about_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ }
+}

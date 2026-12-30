@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Des slimes moelleux et squishy au bord d'une table. Lancez, fusionnez, osez frôler le vide. Trop loin, c'est perdu. Un jeu satisfaisant sur iPhone, iPad et Android.",
+  "why": "\"si vous l'osez\" is stiff, \"osez frôler le vide\" keeps the dare and is shorter. \"moelleux\" says soft to squeeze, \"doux\" says smooth or gentle. \"satisfaisant\" stays: \"jeux satisfaisants\" is a measured search phrase."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "\"satisfaisant\" stays, same reason as in meta_index_desc."
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Des slimes moelleux qui glissent, se cognent et fusionnent. 2 slimes identiques en forment un plus gros. Arrêtez-les dans la zone d'or, près du bord, pour 3 fois plus de points. Par-dessus bord, le slime est perdu.",
+  "why": "\"Tout doux,\" at the start of a sentence reads as the idiom \"easy now\"."
+ },
+ "play_more_h": {
+  "ok": false,
+  "proposed": "La démo vous a ouvert l'appétit ?",
+  "why": "Rule: gender never guessed. \"vous a mis en appétit\" would need \"mise\" for a woman. \"ouvert\" does not agree with the player."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

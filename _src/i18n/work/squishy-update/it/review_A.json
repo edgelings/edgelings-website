@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "Slime morbidi e squishy sul bordo di un tavolo. Li lanci, li fonda e si avvicini fin dove osa. Troppo in là, e addio. Un gioco appagante per iPhone, iPad e Android.",
+  "why": "\"osi avvicinarsi\" loses \"as close as you dare\". \"appagante\" is right for satisfying."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_title": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "meta_play_desc": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_about_h": {
+  "ok": false,
+  "proposed": "Un gioco appagante con slime squishy",
+  "why": "\"rilassante\" shifts the meaning too far: the English says satisfying, and the game is about daring and risk. \"appagante\" is already used in meta_index_desc. Cost: the search phrase \"giochi rilassanti\" is lost."
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "Slime morbidi che scivolano, si urtano e si fondono. 2 uguali ne formano uno più grande. Li fermi nella zona d'oro, vicino al bordo, per avere 3 volte i punti. Oltre il bordo, lo slime è perso.",
+  "why": "\"Morbidi, gli slime scivolano\" is a literary construction, not game copy."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": ""
+ }
+}

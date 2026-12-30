@@ -1,0 +1,57 @@
+{
+ "meta_index_title": {
+  "ok": true,
+  "proposed": "",
+  "why": "捏捏樂手感 is natural in Taiwan and says 'feel', so it is honest."
+ },
+ "meta_index_desc": {
+  "ok": false,
+  "proposed": "把軟Q的史萊姆彈向桌邊，兩兩合體，敢停多近就停多近。衝過頭，就沒了。iPhone、iPad 與 Android 都能玩的紓壓遊戲。",
+  "why": "'一道桌邊' is translated English. 軟綿綿 (cottony, limp) contradicts Q彈. 軟Q is the Taiwan word for soft and bouncy."
+ },
+ "hero_lead": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "meta_play_title": {
+  "ok": false,
+  "proposed": "捏捏樂手感的史萊姆遊戲：用瀏覽器線上玩 Edgelings",
+  "why": "In Taiwan 線上遊戲 suggests a multiplayer online game. 線上玩 is correct, and 史萊姆遊戲 is a measured search word."
+ },
+ "meta_play_desc": {
+  "ok": false,
+  "proposed": "像捏捏樂一樣軟Q的史萊姆遊戲，線上就能玩，不用下載。把史萊姆往後拉，放手，看看您敢停得多靠近桌邊。6個世界共15關。",
+  "why": "The open comparison is clearer and more honest, and avoids repeating the title. '敢停得離桌邊多近' is clumsy."
+ },
+ "play_h1": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_lead": {
+  "ok": false,
+  "proposed": "不用下載。把史萊姆往後拉，放手，看看您敢停得多靠近桌邊。",
+  "why": "Clumsy word order in '敢停得離桌邊多近'."
+ },
+ "play_about_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "紓壓 is the right Taiwan word for satisfying here."
+ },
+ "play_about_p": {
+  "ok": false,
+  "proposed": "軟Q的史萊姆會滑行、碰撞、合體。2隻同種的史萊姆會合體成1隻更大的。停在桌邊附近的黃金區，分數3倍。衝出桌邊，這隻史萊姆就沒了。",
+  "why": "軟綿綿 (cottony, limp) does not fit a bouncy slime. Only this word changes."
+ },
+ "play_more_h": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ },
+ "play_more_p": {
+  "ok": true,
+  "proposed": "",
+  "why": "Meaning, grammar and terms right."
+ }
+}
