@@ -148,7 +148,7 @@ def jsonld(code, file, desc):
                    'inLanguage': [l[2] for l in LANGS]}]
     if file in ('index.html', 'play.html'):
         game = {'@type': ['VideoGame', 'MobileApplication'], '@id': SITE + '/#game', 'name': 'Edgelings', 'alternateName': STORE_NAMES[code], 'url': url_of(code, file), 'description': desc,
-                'image': SITE + '/og-image.png', 'screenshot': [SITE + f'/media/shots/{code.lower()}/{s}.webp' for s in ('1-home', '2-play-meadow', '3-map', '4-play-candy', '5-skins', '6-play-space')],
+                'image': SITE + '/og-image.jpg', 'screenshot': [SITE + f'/media/shots/{code.lower()}/{s}.webp' for s in ('1-home', '2-play-meadow', '3-map', '4-play-candy', '5-skins', '6-play-space')],
                 'gamePlatform': ['iOS', 'Android', 'Web browser'], 'operatingSystem': 'iOS, Android', 'applicationCategory': 'GameApplication',
                 'genre': ['Casual', 'Puzzle', 'Arcade'], 'playMode': 'SinglePlayer', 'inLanguage': hl, 'availableLanguage': [l[2] for l in LANGS],
                 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'},
@@ -223,7 +223,7 @@ def shell(code, file, title, desc, key, body, translated):
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/og-image.png">
+<meta property="og:image" content="{SITE}/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{html.escape(t(code, 'meta_og_alt'))}">
@@ -231,7 +231,7 @@ def shell(code, file, title, desc, key, body, translated):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(title)}">
 <meta name="twitter:description" content="{html.escape(desc)}">
-<meta name="twitter:image" content="{SITE}/og-image.png">
+<meta name="twitter:image" content="{SITE}/og-image.jpg">
 <link rel="stylesheet" href="/assets/site.css?v={V}">
 {jsonld(code, file, desc)}
 <script>window.EDG={edg}</script>
@@ -350,7 +350,7 @@ def build():
     (ROOT / 'demo' / 'strings.json').write_text(json.dumps(demo, ensure_ascii=False), encoding='utf-8')
     # Press kit zip: logo, icon, key art, screenshots, trailer and slime renders.
     with zipfile.ZipFile(ROOT / 'media' / 'edgelings-press-kit.zip', 'w', zipfile.ZIP_DEFLATED) as z:
-        for p in ['img/logo.webp', 'img/icon-512.png', 'og-image.png', 'media/trailer.mp4'] \
+        for p in ['img/logo.webp', 'img/icon-512.png', 'og-image.png', 'og-image.jpg', 'media/trailer.mp4'] \
                 + [f'media/shots/en/{n}.webp' for n in ('1-home', '2-play-meadow', '3-map', '4-play-candy', '5-skins', '6-play-space')] + [f'media/world{i}.webp' for i in range(6)] \
                 + [f'img/{n}.webp' for n in ('slime1', 'slime2', 'slime3', 'slime4', 'slime5', 'mag', 'ghost', 'heavy', 'boom', 'myst')]:
             if (ROOT / p).exists():

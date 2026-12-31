@@ -7,26 +7,36 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
-  /* ---------- Statistics with consent (PostHog, EU) ---------- */
+  /* ---------- Statistics (PostHog, EU): anonymous and without cookies until the visitor accepts ---------- */
   var CKEY = 'edg.consent';
   var choice = null;
   try { choice = localStorage.getItem(CKEY); } catch (e) { /* storage blocked */ }
   var queue = [];
-  var ph = null;
+  var ph = null, loading = false;
   function track(ev, props) {
     props = props || {};
     props.site = 'web'; props.lang = C.lang || 'en';
-    if (ph) ph.capture(ev, props); else if (!choice) queue.push([ev, props]);
+    if (ph) ph.capture(ev, props); else if (queue.length < 50) queue.push([ev, props]);
   }
   window.edgTrack = track;
-  function loadStats(mode) {
-    if (!C.ph || ph) return;
+  /* No cookies wanted: remove what an earlier Accept left behind. */
+  function clearStats() {
+    try { Object.keys(localStorage).concat(Object.keys(sessionStorage)).forEach(function (k) { if (/^(ph_|__ph)/.test(k)) { localStorage.removeItem(k); sessionStorage.removeItem(k); } }); } catch (e) { /* storage blocked */ }
+    document.cookie.split(';').forEach(function (c) {
+      var n = c.split('=')[0].trim();
+      if (/^(ph_|__ph)/.test(n)) ['', '; domain=.' + location.hostname.replace(/^www\./, '')].forEach(function (d) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d; });
+    });
+  }
+  function loadStats() {
+    if (!C.ph || loading) return;
+    loading = true;
+    if (choice === 'no') clearStats();
     var s = document.createElement('script');
     s.async = true; s.src = (C.phAssets || 'https://eu-assets.i.posthog.com') + '/static/array.js';
     s.onload = function () {
       if (!window.posthog || !window.posthog.init) return;
       var opts = { api_host: C.phHost || 'https://eu.i.posthog.com', autocapture: false, capture_pageview: false, capture_pageleave: true, disable_session_recording: true, disable_surveys: true, person_profiles: 'identified_only' };
-      if (mode === 'yes') opts.persistence = 'localStorage+cookie';
+      if (choice === 'yes') opts.persistence = 'localStorage+cookie';
       else { opts.cookieless_mode = 'always'; opts.persistence = 'memory'; }
       window.posthog.init(C.ph, opts);
       ph = window.posthog;
@@ -37,15 +47,17 @@
     document.head.appendChild(s);
   }
   function setChoice(v) {
+    var before = choice;
     choice = v;
     try { localStorage.setItem(CKEY, v); } catch (e) { /* storage blocked */ }
     $('#consent') && $('#consent').classList.remove('on');
-    if (ph) { location.reload(); return; }
-    loadStats(v);
+    /* Cookies start with the next page after Accept, so a running demo is not interrupted. */
+    if (before === 'yes' && v === 'no') location.reload();
   }
   var banner = $('#consent');
   if (banner) {
-    if (!choice) banner.classList.add('on'); else loadStats(choice);
+    if (!choice) banner.classList.add('on');
+    loadStats();
     $('#c-yes').addEventListener('click', function () { setChoice('yes'); });
     $('#c-no').addEventListener('click', function () { setChoice('no'); });
   }

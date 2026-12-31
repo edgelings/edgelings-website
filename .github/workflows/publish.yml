@@ -1,10 +1,7 @@
-# Publishes the website to GitHub Pages. Replaces GitHub's own "pages build and deployment".
-# Needed once: Settings, Pages, Build and deployment, Source: GitHub Actions.
-# If no machine is free, start it by hand (Actions, Publish website, Run workflow) and pick another runner.
+# Backup only. Every push is published by GitHub's own "pages build and deployment" (Settings, Pages, Source: Deploy from a branch).
+# If that one hangs: set Source to GitHub Actions, then Actions, Publish website, Run workflow, and pick a machine.
 name: Publish website
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
     inputs:
       runner:
